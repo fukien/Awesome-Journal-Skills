@@ -2,22 +2,19 @@ name: Automatic Fork Sync
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Runs every day at midnight
-  workflow_dispatch: # Allows you to trigger it manually
+    - cron: '0 0 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
-  pull-requests: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - name: Sync upstream changes
-        uses: tgymnich/fork-sync@v2.0.10
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          base: main         # The branch in your fork you want to update
-          head: main         # The branch in the original repo you are pulling from
-          owner: brycewang-stanford
-          repo: Awesome-Journal-Skills
+      - name: Sync upstream
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/merge-upstream" \
+            -f branch=main
