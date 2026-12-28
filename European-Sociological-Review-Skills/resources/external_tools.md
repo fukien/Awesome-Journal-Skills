@@ -72,7 +72,8 @@ licenses and current access terms before use, and verify any ESR-specific policy
 ## 5. Writing, references & reproducibility
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to OUP/ESR **author-date** style
 - Prepare a **completely anonymous** manuscript (no author identity, no identifying acknowledgments)
-- Repositories for the **replication package**: OSF, Zenodo, GESIS Data Archive (citable DOI)
+- Repositories for the **replication package**: Dataverse, Zenodo, GESIS Data Archive (citable DOI). ESR itself names OSF,
+  Dataverse and the CESSDA archives, but OSF no longer takes new deposits: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28)
 - Master script + pinned versions + seeds + archived harmonization code (see `resources/code/`)
 
 ## 6. Process & portal
@@ -81,16 +82,17 @@ licenses and current access terms before use, and verify any ESR-specific policy
 | Submission portal | **ScholarOne Manuscripts**, `mc.manuscriptcentral.com/esr` |
 | Owner / publisher | **ECSR** (European Consortium for Sociological Research) / **Oxford University Press** |
 | Review model | **Double-blind** — completely anonymous manuscript |
-| Article length | Articles **~8,000 words** incl. endnotes + references (tables/figures excluded); longer with justification (待核实 on any stricter cap) |
+| Article length | Articles **~8,000 words** incl. endnotes + references (tables/figures excluded); longer with justification; a guideline, not a hard cap |
 | Abstract | **≤200 words**, non-identifying |
+| First submission | Any common format (a single PDF or Word file is safest); separate title page, cover letter, keywords, 50-100 word biography per author |
 | Data policy | **Data Availability Statement required** (from 5 Sep 2022); **replication package** for statistical/computational work (submissions from 1 Jan 2025), qualitative exempt |
 | Article types | research Articles, Comments/Replies, **Data Briefs** |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editor and term, exact caps, policy dates, OA charges) on the official
-   OUP/ECSR pages — they change. Unverified items are 待核实.
-2. **Establish measurement equivalence** before any cross-national latent comparison — it is ESR's most
-   common fatal design flaw.
+   OUP/ECSR pages — they change. Unverified items are 需复核.
+2. **Establish measurement equivalence** before any cross-national latent comparison — non-equivalent
+   scales can sink the whole comparison.
 3. **Handle few clusters honestly** — ~20-30 countries cannot support strong macro-level inference with
    naive SEs; use df-aware or Bayesian methods.
 4. **Plan the replication package early** — for statistical/computational work it is a condition of

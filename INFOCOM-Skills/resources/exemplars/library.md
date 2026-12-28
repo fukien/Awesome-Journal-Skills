@@ -1,6 +1,7 @@
 # IEEE INFOCOM Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; citations rechecked against Crossref, awards against
+> archived INFOCOM award pages, and an unsupported award claim in the omitted list removed, 2026-12-28.** Every paper below was checked against
 > **dblp** (`db/conf/infocom`) and IEEE Xplore / IEEE INFOCOM award pages to confirm it appeared at
 > **IEEE INFOCOM** — matching title, author list, year, and venue string. Papers that could not be
 > cleanly confirmed as INFOCOM (as opposed to SIGCOMM, NSDI, MobiCom, an IEEE journal, or IEEE
@@ -77,9 +78,9 @@ Several rows are **IEEE INFOCOM Test of Time Paper Award** honorees, so they als
 ### Analytical — freshness / Age of Information
 
 - **Sun, Uysal-Biyikoglu, Yates, Koksal & Shroff, "Update or Wait: How to Keep Your Data Fresh,"
-  IEEE INFOCOM (2015/2016 — 待核实 exact edition; INFOCOM Test of Time 2026 honoree).** Verified as
-  an INFOCOM paper via the INFOCOM Test of Time 2026 award citation; confirm the exact edition on
-  dblp before citing. Introduced principles for optimizing Age of Information (data freshness) in
+  IEEE INFOCOM (2016, pp. 1-9; INFOCOM Test of Time 2026 honoree).** Edition confirmed 2026-12-27
+  from Crossref metadata for DOI 10.1109/infocom.2016.7524524; a journal version is in IEEE Trans.
+  Information Theory (2017). Introduced principles for optimizing Age of Information (data freshness) in
   networked systems.
   - **Why it is an exemplar:** it defines and **optimizes a metric** (AoI) with clean analysis, then
     shows the counter-intuitive "sometimes wait before updating" result — a formulation-first
@@ -96,7 +97,7 @@ Several rows are **IEEE INFOCOM Test of Time Paper Award** honorees, so they als
 | Analytical / scheduling | McKeown, Anantharam & Walrand, "Achieving 100% Throughput..." | INFOCOM 1996 | Model + max-weight matching proof |
 | Wireless + optimization | Golrezaei et al., "FemtoCaching" | INFOCOM 2012 | Optimization + algorithm |
 | Mobile systems | Kosta et al., "ThinkAir" | INFOCOM 2012 | Built system + evaluation |
-| Analytical / freshness | Sun et al., "Update or Wait" | INFOCOM 2015/2016 (待核实) | AoI analysis + policy |
+| Analytical / freshness | Sun et al., "Update or Wait" | INFOCOM 2016 | AoI analysis + policy |
 
 > Four verified papers across four contribution shapes. The 1996 switch result and the AoI paper
 > show INFOCOM's analytical spine; FemtoCaching and ThinkAir show its wireless and systems wings —
@@ -114,9 +115,9 @@ exactly the sibling-venue confusions the header warns about:
   guardrail.
 - **Bianchi, "Performance Analysis of the IEEE 802.11 Distributed Coordination Function"** — **IEEE
   JSAC (2000)**, a journal, not INFOCOM. Omitted.
-- **Dina Katabi's "seeing through walls" Wi-Fi sensing line** — the INFOCOM **Achievement Award**
-  honors her body of work, but the wall-sensing papers themselves appeared at **SIGCOMM/NSDI**, not
-  INFOCOM. Do not cite them as INFOCOM placements.
+- **Dina Katabi's "seeing through walls" Wi-Fi sensing line** — the wall-sensing papers appeared at
+  **SIGCOMM** (Adib & Katabi, "See Through Walls with WiFi!", 2013) and **NSDI** ("3D Tracking via Body
+  Radio Reflections", 2014), not INFOCOM. Do not cite them as INFOCOM placements.
 - **Any well-known SIGCOMM/NSDI/MobiCom system** — surface similarity to INFOCOM's systems wing is
   not proof; confirm the venue string.
 

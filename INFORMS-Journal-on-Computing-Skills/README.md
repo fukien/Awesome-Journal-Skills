@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **INFORMS Journal on Computing (IJOC)**. The pack is tuned to operations research and computing, algorithms, optimization, machine learning, simulation, and computational decision systems; it keeps the manuscript distinct from Operations Research, Management Science, Manufacturing & Service Operations Management, and ACM/IEEE computing venues and emphasizes computational OR contribution with transparent algorithms, benchmarks, and reproducibility.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** from archived copies and search renderings of the official pages (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -59,13 +59,14 @@ ijoc-workflow → ijoc-topic-selection → ijoc-theory-development → ijoc-lite
 - [`resources/official-source-map.md`](resources/official-source-map.md) — official URLs and volatile checks
 - [`resources/external_tools.md`](resources/external_tools.md) — databases, methods, and software aids
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — fictional before/after introduction
-- [`resources/exemplars/library.md`](resources/exemplars/library.md) — real-paper slots with source discipline
+- [`resources/exemplars/library.md`](resources/exemplars/library.md) — five Crossref-checked IJOC papers with source discipline
 - [`resources/code/`](resources/code/) — empirical code kit where applicable
 
 ## Related Links
 
 - https://pubsonline.informs.org/journal/ijoc
 - https://pubsonline.informs.org/page/ijoc/submission-guidelines
+- https://informsjoc.github.io/ (IJOC software and data repositories)
 
 ## License
 

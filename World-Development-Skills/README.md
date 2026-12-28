@@ -10,7 +10,7 @@ English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **World Development (World Development)**. The pack is tuned to development studies and development economics across poverty, institutions, sustainability, and policy implementation; it keeps the manuscript distinct from Journal of Development Economics, World Bank Economic Review, Economic Development and Cultural Change, and World Development Perspectives and emphasizes development evidence that connects identification to implementation, equity, and institutions.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -65,7 +65,7 @@ worlddev-workflow → worlddev-topic-selection → worlddev-literature-positioni
 ## Related Links
 
 - https://www.sciencedirect.com/journal/world-development
-- https://www.elsevier.com/journals/world-development/0305-750X/guide-for-authors
+- https://www.sciencedirect.com/journal/world-development/publish/guide-for-authors
 
 ## License
 

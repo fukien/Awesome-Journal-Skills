@@ -6,7 +6,7 @@
 
 面向 **Journal of Consumer Psychology（JCP）** 投稿的 12 个 agent skills。本包围绕 consumer psychology, judgment and decision-making, persuasion, emotion, identity, and consumption behavior 设计，帮助稿件区别于 Journal of Consumer Research, Journal of Marketing Research, Marketing Science, and Psychological Science，并强调 psychological mechanism evidence tied to consumer behavior and marketing theory。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
@@ -15,7 +15,7 @@
 | 范围 | 主张必须服务于 consumer psychology, judgment and decision-making, persuasion, emotion, identity, and consumption behavior |
 | 同门边界 | 说明为什么不是 Journal of Consumer Research, Journal of Marketing Research, Marketing Science, and Psychological Science |
 | 证据标准 | 设计、模型、综述或质性证据必须匹配 psychological mechanism evidence tied to consumer behavior and marketing theory |
-| 来源纪律 | 当前流程事实必须有来源，或明确标记 待核实 |
+| 来源纪律 | 当前流程事实必须有来源；缺口列在来源图中 |
 
 ## 快速开始
 

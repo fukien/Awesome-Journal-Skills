@@ -21,6 +21,9 @@ The three failure modes the fixtures below are drawn from:
 
 from __future__ import annotations
 
+import contextlib
+import io
+import tempfile
 import unittest
 import unittest.mock
 from pathlib import Path
@@ -65,6 +68,10 @@ class TestCleanTitle(unittest.TestCase):
             fvt.clean_title("The Effect of Education Policy on Crime:\n"
                             "                    An Intergenerational Perspective"),
             "The Effect of Education Policy on Crime: An Intergenerational Perspective")
+
+    def test_a_title_escaped_twice_leaves_no_entity_names_behind(self):
+        self.assertEqual(fvt.clean_title("China&amp;rsquo;s <i>firms</i>"),
+                         "China\u2019s firms")
 
 
 class TestDblpRules(unittest.TestCase):
@@ -319,6 +326,27 @@ class TestIssnVeto(unittest.TestCase):
         found = {**self.CROSSREF, "issns": []}
         self.assertIsNone(self.veto({"region": "international"}, found, {"1002-7246"}))
 
+    BORROWED = {"provider": "crossref", "key": "1003-2053", "issns": ["1003-2053"],
+                "name": "Studies in Science of Science", "rule": "crossref-issn",
+                "publisher": "Future Research Domain", "works": 13}
+
+    def test_a_publisher_that_borrows_issns_is_refused_though_the_issn_matches(self):
+        # The real case: 《科学学研究》 is 1003-2053, and Crossref holds English articles
+        # under that number from a publisher that is not the journal's.
+        refusal = self.veto({"region": "china"}, self.BORROWED, {"1003-2053"})
+        self.assertIn("Future Research Domain", refusal)
+
+    def test_the_stated_issn_shortcut_does_not_skip_the_veto(self):
+        venue = {"venue_id": "x", "display_name": "Studies in Science of Science",
+                 "region": "china", "venue_type": "journal"}
+        with unittest.mock.patch.object(fvt, "stated_issns", lambda v: {"1003-2053"}), \
+                unittest.mock.patch.object(fvt, "crossref_by_issn",
+                                           lambda i: dict(self.BORROWED)), \
+                unittest.mock.patch.object(fvt, "crossref_journal", lambda n, t: None), \
+                unittest.mock.patch.object(fvt, "dblp_conference", lambda n, v: None):
+            found = fvt.resolve_one(venue, set(), use_openalex=False)
+        self.assertEqual(found["provider"], fvt.REFUSED)
+
 
 class TestStatedIssns(unittest.TestCase):
     def test_the_three_shapes_the_packs_write(self):
@@ -339,6 +367,22 @@ class TestStatedIssns(unittest.TestCase):
 
     def test_a_missing_file_is_not_an_error(self):
         self.assertEqual(fvt._issns_in(Path("/nonexistent/x.md")), set())
+
+
+class TestCutShort(unittest.TestCase):
+    """A list that stopped at an unread page is not the venue's list."""
+
+    def titles(self, ending):
+        page = {"message": {"items": [{"title": ["Deep sea fishing"]}], "next-cursor": "x"}}
+        with unittest.mock.patch.object(fvt, "_CUT_SHORT", set()) as cut, \
+                unittest.mock.patch.object(fvt, "fetch", side_effect=[page, ending]):
+            return fvt._crossref_titles_for("0000-0001", 400), set(cut)
+
+    def test_an_unread_page_marks_the_source(self):
+        self.assertEqual(self.titles(fvt.Declined("HTTP 503"))[1], {"0000-0001"})
+
+    def test_a_definite_no_does_not(self):
+        self.assertEqual(self.titles(fvt.Refused("HTTP 404"))[1], set())
 
 
 class TestDeriveTopics(unittest.TestCase):
@@ -407,8 +451,8 @@ class TestRenderPostings(unittest.TestCase):
         rendered = fvt.render_postings({"a": ["x"], "b": ["y"]}, self.VENUES, 0, 2,
                                        {"a": "0022-1082", "b": "conf/sigcomm",
                                         "c": "unused"})
-        self.assertIn("#built\ta\t0022-1082\n", rendered)
-        self.assertIn("#built\tb\tconf/sigcomm\n", rendered)
+        self.assertIn("#built\ta\t0022-1082\t0\n", rendered)
+        self.assertIn("#built\tb\tconf/sigcomm\t1\n", rendered)
         # `c` has no vocabulary in this build, so it has no provenance line either.
         self.assertNotIn("#built\tc", rendered)
 
@@ -431,6 +475,39 @@ class TestRenderPostings(unittest.TestCase):
             self.assertEqual(fvt.read_built_from(path), {})
             self.assertEqual(fvt.read_postings(self.VENUES, path), {"a": ["x"]})
 
+    def test_a_venue_inserted_into_the_index_does_not_shift_the_vocabularies(self):
+        # Rows number the index the file was built against. Read against a longer index
+        # they used to give each venue its neighbour's subjects, silently.
+        import tempfile
+        rendered = fvt.render_postings({"b": ["bees"], "c": ["cats"]}, self.VENUES, 0, 2,
+                                       {"b": "1", "c": "2"})
+        longer = [{"venue_id": v} for v in ("a", "aa", "b", "c")]
+        shorter = [{"venue_id": v} for v in ("a", "c")]
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "topics.tsv"
+            path.write_text(rendered, encoding="utf-8")
+            self.assertEqual(fvt.read_postings(longer, path),
+                             {"b": ["bees"], "c": ["cats"]})
+            self.assertEqual(fvt.read_postings(shorter, path), {"c": ["cats"]})
+
+    def test_a_file_that_does_not_record_its_rows_is_refused_once_the_index_moves(self):
+        import tempfile
+        rendered = fvt.render_postings({"b": ["bees"]}, self.VENUES, 0, 1)
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "topics.tsv"
+            path.write_text(rendered, encoding="utf-8")
+            with self.assertRaises(ValueError):
+                fvt.read_postings(self.VENUES[:2], path)
+
+    def test_reading_the_cache_alone_requests_nothing(self):
+        with unittest.mock.patch.object(fvt.urllib.request, "urlopen",
+                                        side_effect=AssertionError("network")):
+            corpus, read, _ = fvt.cached_corpus(
+                ["x"], {"x": {"provider": "crossref", "key": "0000-0000",
+                              "issns": ["0000-0000"]}}, set())
+        self.assertEqual((corpus, read), ({}, 0))
+        self.assertFalse(fvt._CACHE_ONLY)
+
     def test_a_ranked_vocabulary_survives_the_round_trip_in_order(self):
         import tempfile
         terms = ["alpha", "beta", "gamma", "delta"]
@@ -439,6 +516,74 @@ class TestRenderPostings(unittest.TestCase):
             path = Path(tmp) / "topics.tsv"
             path.write_text(rendered, encoding="utf-8")
             self.assertEqual(fvt.read_postings(self.VENUES, path)["b"], terms)
+
+
+class TestHarvestMissing(unittest.TestCase):
+    """`--harvest --missing` weighs new venues against the *cached* titles of the others.
+
+    The cache is not committed, so on a fresh clone there is nothing to weigh against:
+    with one document every term's idf is negative, and the new venue used to be written
+    with an empty vocabulary and no warning.
+    """
+
+    OLD = [f"old{i}" for i in range(6)]
+
+    def run_harvest(self, cached: list[str], new_titles: list[str]):
+        """(exit code, postings text, stderr, venues fetched) for one new venue."""
+        venues = [{"venue_id": v} for v in [*self.OLD, "new"]]
+        sources = {v["venue_id"]: {"provider": "crossref", "key": v["venue_id"],
+                                   "issns": [v["venue_id"]]} for v in venues}
+        titles = {v: [f"Subject{v} one", f"Subject{v} two"] for v in self.OLD}
+        titles["new"] = new_titles
+        fetched = []
+
+        def fake_titles(record):
+            venue_id = record["key"]
+            if fvt._CACHE_ONLY and venue_id not in cached:
+                raise fvt.Declined("not cached")
+            if not fvt._CACHE_ONLY:
+                fetched.append(venue_id)
+            return titles[venue_id]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            postings = Path(tmp) / "topics.tsv"
+            postings.write_text("committed", encoding="utf-8")
+            errors = io.StringIO()
+            with unittest.mock.patch.multiple(
+                    fvt, ROOT=Path(tmp), POSTINGS=postings,
+                    load_index=lambda: venues, read_sources=lambda: sources,
+                    gold_titles=set, harvest_titles=fake_titles,
+                    read_built_from=lambda: {v: v for v in self.OLD},
+                    read_postings=lambda _: {v: ["kept"] for v in self.OLD},
+                    postings_header=dict), \
+                    contextlib.redirect_stdout(io.StringIO()), \
+                    contextlib.redirect_stderr(errors):
+                code = fvt.main(["--harvest", "--missing"])
+            return code, postings.read_text(encoding="utf-8"), errors.getvalue(), fetched
+
+    WAGES = ["Minimum wage effects", "Minimum wage and jobs"]
+
+    def test_an_empty_cache_stops_before_anything_is_fetched_or_written(self):
+        code, text, errors, fetched = self.run_harvest([], self.WAGES)
+        self.assertEqual(code, 1)
+        self.assertEqual(text, "committed")
+        self.assertEqual(fetched, [])
+        self.assertIn("without --missing", errors)
+
+    def test_a_filled_cache_gives_the_new_venue_its_vocabulary(self):
+        code, text, _, fetched = self.run_harvest(self.OLD, self.WAGES)
+        self.assertEqual(code, 0)
+        self.assertEqual(fetched, ["new"])
+        self.assertIn("\nminimum wage\t", text)
+        self.assertIn("\nkept\t", text)
+
+    def test_a_venue_whose_titles_yield_no_term_is_reported_not_counted(self):
+        # Titles arrived, but no word repeats and no pair survives: still no vocabulary.
+        code, text, errors, _ = self.run_harvest(self.OLD, ["Wages"])
+        self.assertEqual(code, 0)
+        self.assertIn("1 resolved venues have no vocabulary", errors)
+        self.assertIn(f"#covered\t{len(self.OLD)}\n", text)
+        self.assertNotIn("#built\tnew", text)
 
 
 if __name__ == "__main__":

@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-management-sciences-china/"><img src="../assets/covers/journal-of-management-sciences-china.png" alt="《管理科学学报》封面" width="150" align="right"></a>
 
-> 全国性管理科学综合类顶级学术月刊。
+> 全国性管理科学综合类学术月刊。
 
 | 期刊概览 | |
 |---|---|
@@ -14,7 +14,7 @@
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · CSCD |
 | **官网** | [jmsc.tju.edu.cn](http://jmsc.tju.edu.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`journal-of-management-sciences-china`](../Chinese-SocialScience-Journal-Skills/skills/journal-of-management-sciences-china/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

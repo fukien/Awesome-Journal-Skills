@@ -4,7 +4,8 @@
 > INFORMS PubsOnline article page (`pubsonline.informs.org/doi/10.1287/isre.*`) to confirm it actually
 > appeared in *Information Systems Research* (the INFORMS journal, internal code `isre`), with author(s),
 > year, and volume/issue where recoverable. Papers outside ISR were **omitted** — this is deliberately a
-> short, clean list rather than a long, uncertain one.
+> short, clean list rather than a long, uncertain one. **Rechecked 2026-12-28:** citations and descriptions
+> against Crossref records and abstracts; the Walls et al. description was corrected.
 >
 > **Sibling-confusion guard.** ISR is **not** *MIS Quarterly* (MISQ), *Journal of MIS* (JMIS),
 > *Journal of the AIS* (JAIS), or *Management Science* (MS). A paper with an `isre.*` DOI on PubsOnline
@@ -60,7 +61,7 @@ identification and inference table stakes referenced below.
 
 ### Online field experiment — causal effect of a platform intervention (empirical, experimental)
 
-- **Chen & Horton, "Research Note—Are Online Labor Markets Spot Markets for Tasks? A Field Experiment on the Behavioral Response to Wage Cuts," ISR 2016, 27(2).**
+- **Chen & Horton, "Research Note—Are Online Labor Markets Spot Markets for Tasks? A Field Experiment on the Behavioral Response to Wage Cuts," ISR 2016, 27(2):403–423.**
   Verified: `pubsonline.informs.org/doi/10.1287/isre.2016.0633`.
   - **Why it is an exemplar:** randomized manipulation of a wage on a real digital-labor platform delivers
     clean causal identification of a behavioral response that the platform's market design makes possible.
@@ -79,7 +80,7 @@ identification and inference table stakes referenced below.
 
 ### Analytical game-theoretic model of a platform market (analytical-economic)
 
-- **Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner? The Partnership Between Platforms and Data Brokers in Two-Sided Markets," ISR 2024, 36(3):1437–1460.**
+- **Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner? The Partnership Between Platforms and Data Brokers in Two-Sided Markets," ISR 2025, 36(3):1437–1460.**
   Verified: `pubsonline.informs.org/doi/10.1287/isre.2022.0470`.
   - **Why it is an exemplar:** a transparent game-theoretic model where agents, payoffs, and the information
     structure (the data broker's role) are the theory; the comparative statics — e.g., that rising privacy
@@ -93,10 +94,10 @@ identification and inference table stakes referenced below.
 
 - **Walls, Widmeyer & El Sawy, "Building an Information System Design Theory for Vigilant EIS," ISR 1992, 3(1):36–59.**
   Verified: `pubsonline.informs.org/doi/10.1287/isre.3.1.36`.
-  - **Why it is an exemplar:** the foundational articulation of an **information system design theory (ISDT)** —
-    integrating kernel (descriptive) theory with prescriptive design paths — and the reference point ISR's
-    design-science genre still cites. The contribution is an evaluable design artifact and its design
-    principles, not an empirical estimate.
+  - **Why it is an exemplar:** defines an **information system design theory (ISDT)** — a prescriptive theory that
+    integrates normative and descriptive theories into design paths — and works one out for executive
+    information systems. The contribution is the design theory and its propositions, whose turning into
+    testable hypotheses the paper discusses; it is not an empirical estimate.
   - **Self-check:** does your design-science paper specify the artifact, its design objectives, *and* a
     rigorous evaluation — or is it a build without evaluation (which ISR does not treat as a DSR contribution)?
 
@@ -110,7 +111,7 @@ identification and inference table stakes referenced below.
 | Online reviews / user-generated content | Forman, Ghose & Wiesenfeld, "Reviewer Identity Disclosure" | 2008, 19(3) | Archival econometrics |
 | Digital / gig labor markets | Chen & Horton, "Are Online Labor Markets Spot Markets for Tasks?" | 2016, 27(2) | Online field experiment |
 | Recommender systems / algorithmic curation | Lee & Hosanagar, "How Do Recommender Systems Affect Sales Diversity?" | 2019, 30(1) | Randomized field experiment |
-| Platform economics / privacy & data brokers | Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner?" | 2024, 36(3) | Analytical game theory |
+| Platform economics / privacy & data brokers | Zhang, Cheng, Yu & Tan, "To Partner or Not to Partner?" | 2025, 36(3) | Analytical game theory |
 | IS design theory / decision-support artifacts | Walls, Widmeyer & El Sawy, "Design Theory for Vigilant EIS" | 1992, 3(1) | Design science |
 
 ---

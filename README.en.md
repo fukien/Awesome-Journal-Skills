@@ -1,7 +1,7 @@
 # Awesome Journal Skills (AJS)
 
 <p align="center">
-  <img src="assets/banner-en.png" alt="Awesome Journal Skills (AJS): 4166 agent skills, 300 packs, and 744 journal and conference venues" width="100%">
+  <img src="assets/banner-en.png" alt="Awesome Journal Skills (AJS): 4202 agent skills, 303 packs, and 740 journal and conference venues" width="100%">
 </p>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -92,7 +92,7 @@ Click any discipline name to jump to its explanation. Representative subfields a
     <a href="#-the-skill-packs">📚 The Skill Packs</a> ·
     <a href="#-how-to-use">⚡ How to Use</a> ·
     <a href="showcase/README.md">🧪 Executed Empirical Showcase</a> ·
-    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue Index (744 venues, machine-readable)</a> ·
+    <a href="shared-resources/journal-selection/venue-index.tsv">🔎 Venue Index (740 venues, machine-readable)</a> ·
     <a href="#-roadmap">🗺 Roadmap</a> ·
     <a href="README.md">🌐 简体中文</a>
   </sub>
@@ -379,7 +379,7 @@ Use qje-workflow to assess how far my draft is from QJE's bar and what to do nex
 Use rt-journal-match: here is my abstract — which venues should I target, in what order?
 ```
 
-It profiles the paper, shortlists from an index of **744 venues** into reach / match / safe, and pre-writes the resubmission ladder.
+It profiles the paper, shortlists from an index of **740 venues** into reach / match / safe, and pre-writes the resubmission ladder.
 
 The shortlisting step is not an instruction to squint at a TSV — it is **a command you can run yourself**:
 
@@ -388,11 +388,11 @@ python3 tools/match_venues.py --title "..." --abstract "..." \
         --discipline economics/labor --lane empirical --top 15
 ```
 
-The evaluation scores that same code path. On a 1,738-paper gold set split into a tuning half and a held-out half, a **bare title** — the most pessimistic way to ask — puts the true venue in the top 10 for **65.7%** of papers. Pasting the abstract, which is what an author actually does, gives **71.9%**, and supplying the discipline **77.7%** ([`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)). Every venue carries **two vocabularies**: one from the prose this repository wrote about it, one from the titles of the articles it actually published. The second was added in August 2026 and moves the bare-title figure on its own from 46.3% to 65.7%, cutting the share of papers whose true venue is unreachable at any depth from 15% to 3.8%. Retrieval only says *which packs to read*; the recommendation still comes from opening each venue's own pack and source-map.
+The evaluation scores that same code path. On a 1,745-paper gold set split into a tuning half and a held-out half, a **bare title** — the most pessimistic way to ask — puts the true venue in the top 10 for **65.8%** of papers. Pasting the abstract, which is what an author actually does, gives **72.5%**, and supplying the discipline **77.8%** ([`eval/RESULTS.md`](shared-resources/journal-selection/eval/RESULTS.md)). Every venue carries **two vocabularies**: one from the prose this repository wrote about it, one from the titles of the articles it actually published. The second was added in August 2026 and moves the bare-title figure on its own from 45.7% to 65.8%, cutting the share of papers whose true venue is unreachable at any depth from 15% to 3.6%. Retrieval only says *which packs to read*; the recommendation still comes from opening each venue's own pack and source-map.
 
 Once there is a ladder, `rt-ladder-ev` prices it: "top journal first, then descend" versus "start one rung down" becomes a difference in expected months and in the probability of ever placing. The **sequence** is what costs a year, not any single venue.
 
-> **Looking for one specific journal?** [**CATALOG.md**](CATALOG.md) lists all 744 venues by discipline with the plugin name to install for each ([`catalog.json`](catalog.json) for tooling).
+> **Looking for one specific journal?** [**CATALOG.md**](CATALOG.md) lists all 740 venues by discipline with the plugin name to install for each ([`catalog.json`](catalog.json) for tooling).
 
 ### 🧭 Contents
 
@@ -419,7 +419,7 @@ Once there is a ladder, `rt-ladder-ev` prices it: "top journal first, then desce
 | <a id="discipline-agri-env-earth"></a>🌱 **Agriculture, environment & earth science** | agricultural systems · crops · environmental science · climate · conservation · earth systems | Field Crops Research · Agricultural Systems · ES&T · Global Environmental Change · Conservation Biology · Global Change Biology | depth packs + agriculture/environment breadth bundle |
 | <a id="discipline-sport-science"></a>🏅 **Sport science** | training · physical education · kinesiology · sport social science | 体育科学 · Journal of Beijing Sport University · Journal of Shanghai University of Sport | Chinese sport-science breadth bundle |
 
-<sub><b>300 packs / 4166 skills</b> total. A "depth pack" = one venue, end-to-end (~12 skills); a "breadth bundle" = one lightweight "venue-fit + house-style" skill per venue plus a router.</sub>
+<sub><b>303 packs / 4202 skills</b> total. A "depth pack" = one venue, end-to-end (~12 skills); a "breadth bundle" = one lightweight "venue-fit + house-style" skill per venue plus a router.</sub>
 
 ---
 
@@ -450,7 +450,7 @@ For visual browsing at the repository root, there are 201 lightweight entry fold
 |  |  |  |  |
 |---|---|---|---|
 | [Kuaiji-Yu-Jingji-Yanjiu/](Kuaiji-Yu-Jingji-Yanjiu/)<br><sub>《会计与经济研究》</sub> | [Kuaiji-Yanjiu/](Kuaiji-Yanjiu/)<br><sub>《会计研究》</sub> | [Yatai-Jingji/](Yatai-Jingji/)<br><sub>《亚太经济》</sub> | [Shenji-Yu-Jingji-Yanjiu/](Shenji-Yu-Jingji-Yanjiu/)<br><sub>《审计与经济研究》</sub> |
-| [Shenji-Yanjiu/](Shenji-Yanjiu/)<br><sub>《审计研究》</sub> | [Zhongguo-Kexueyuan-Yuankan/](Zhongguo-Kexueyuan-Yuankan/)<br><sub>《中国科学院院刊》</sub> | [Jingji-Guanli/](Jingji-Guanli/)<br><sub>《经济管理》</sub> | [Kuaiji-Pinglun/](Kuaiji-Pinglun/)<br><sub>《会计评论》</sub> |
+| [Shenji-Yanjiu/](Shenji-Yanjiu/)<br><sub>《审计研究》</sub> | [Zhongguo-Kexueyuan-Yuankan/](Zhongguo-Kexueyuan-Yuankan/)<br><sub>《中国科学院院刊》</sub> | [Jingji-Guanli/](Jingji-Guanli/)<br><sub>《经济管理》</sub> | [Kuaiji-Pinglun/](Kuaiji-Pinglun/)<br><sub>《中国会计评论》</sub> |
 | [Jingjixue-Jikan/](Jingjixue-Jikan/)<br><sub>《经济学（季刊）》</sub> | [Zhongguo-Jingji-Wenti/](Zhongguo-Jingji-Wenti/)<br><sub>《中国经济问题》</sub> | [Zhongguo-Gongye-Jingji/](Zhongguo-Gongye-Jingji/)<br><sub>《中国工业经济》</sub> | [Gonggong-Guanli-Pinglun/](Gonggong-Guanli-Pinglun/)<br><sub>《公共管理评论》</sub> |
 | [Zhongguo-Nongcun-Jingji/](Zhongguo-Nongcun-Jingji/)<br><sub>《中国农村经济》</sub> | [Zhongguo-Nongcun-Guancha/](Zhongguo-Nongcun-Guancha/)<br><sub>《中国农村观察》</sub> | [Zhongguo-Ruan-Kexue/](Zhongguo-Ruan-Kexue/)<br><sub>《中国软科学》</sub> | [Guanli-Xuebao/](Guanli-Xuebao/)<br><sub>《管理学报》</sub> |
 | [Zhongguo-Guanli-Kexue/](Zhongguo-Guanli-Kexue/)<br><sub>《中国管理科学》</sub> | [Zhongguo-Xingzheng-Guanli/](Zhongguo-Xingzheng-Guanli/)<br><sub>《中国行政管理》</sub> | [Jinrong-Pinglun/](Jinrong-Pinglun/)<br><sub>《金融评论》</sub> | [Jingji-Shehui-Tizhi-Bijiao/](Jingji-Shehui-Tizhi-Bijiao/)<br><sub>《经济社会体制比较》</sub> |
@@ -614,7 +614,7 @@ Take the most complete one — the **Economic Research depth pack** (18 skills) 
 | **RecSys** ACM Conference on Recommender Systems | [RecSys-Skills/](RecSys-Skills/) | Single-community routing, the dedicated Reproducibility track, offline/online and off-policy evaluation, industry density, the ACM two-column 8-page format, the 2026 LBR-to-R&P-Notes change, workflow, and topic selection | 12 |
 | **MobiCom** ACM International Conference on Mobile Computing and Networking | [MobiCom-Skills/](MobiCom-Skills/) | The SIGMOBILE flagship (routing vs MobiSys/SenSys/NSDI), the two-deadline calendar with revisions, real-device testbeds and RF/energy-measurement rigor, artifact badges, workflow, and topic selection | 12 |
 | **ACM MM** ACM International Conference on Multimedia | [ACM-MM-Skills/](ACM-MM-Skills/) | The SIGMM flagship and the multimedia-vs-pure-CV boundary (routing vs CVPR/ICCV), the thematic-area submission structure, sigconf format with rebuttal, the Brave New Ideas/Grand Challenges tracks, workflow, and topic selection | 12 |
-| **ICASSP** IEEE International Conference on Acoustics, Speech and Signal Processing | [ICASSP-Skills/](ICASSP-Skills/) | The IEEE SPS full-signal-processing flagship (routing vs INTERSPEECH), the 4+1 page format, the single-blind no-rebuttal tradition, CMT, the September slot, SPL/TASLP journal continuity, workflow, and topic selection | 12 |
+| **ICASSP** IEEE International Conference on Acoustics, Speech and Signal Processing | [ICASSP-Skills/](ICASSP-Skills/) | The IEEE SPS full-signal-processing flagship (routing vs INTERSPEECH), the 4+1 page format, single-blind review with an optional rebuttal (read by the chairs, not the original reviewers), the CMS portal (not CMT), the September slot, SPL/TASLP journal continuity, workflow, and topic selection | 12 |
 | **SIGCOMM** ACM SIGCOMM Conference | [SIGCOMM-Skills/](SIGCOMM-Skills/) | The single annual deadline, research/experience tracks, early-reject + rebuttal + shepherd-run one-shot revision, TAPS publication, ACM artifact badges, SIGCOMM/NSDI/MobiCom routing, workflow, and topic selection | 12 |
 | **EACL** European Chapter of the ACL | [EACL-Skills/](EACL-Skills/) | The European *ACL chapter, ARR single-cycle and commitment, long/short plus Findings, the Responsible NLP checklist, regional-chapter routing (vs ACL/EMNLP/NAACL), workflow, and topic selection | 12 |
 | **AAMAS** Autonomous Agents and Multiagent Systems | [AAMAS-Skills/](AAMAS-Skills/) | The IFAAMAS multiagent flagship, OpenReview double-blind, the Main/AAAI/JAAMAS/Blue-Sky tracks, the 8-page-plus-references limit, the JAAMAS journal relationship, workflow, and topic selection | 12 |
@@ -623,14 +623,14 @@ Take the most complete one — the **Economic Research depth pack** (18 skills) 
 | **SenSys** ACM Conference on Embedded Networked Sensor Systems | [SenSys-Skills/](SenSys-Skills/) | The SIGMOBILE sensor/embedded/IoT flagship, real-deployment and low-power measurement rigor, the strong artifact culture, routing vs MobiCom/MobiSys/IPSN, workflow, and topic selection | 12 |
 | **ISSTA** ACM SIGSOFT International Symposium on Software Testing and Analysis | [ISSTA-Skills/](ISSTA-Skills/) | The testing-and-analysis flagship, the 18-page rule, the Major-Revision two-phase process, ACM badges + Zenodo culture, Defects4J-style benchmark rigor, routing vs ICSE/FSE/ASE, workflow, and topic selection | 12 |
 | **ESEC/FSE** ACM Conference on the Foundations of Software Engineering | [FSE-Skills/](FSE-Skills/) | The SIGSOFT foundations-of-SE flagship, the PACMSE journal-style multi-cycle model, double-blind + open science, threats-to-validity culture (independent of ICSE), routing vs ICSE/ASE/ISSTA, workflow, and topic selection | 12 |
-| **ASE** IEEE/ACM International Conference on Automated Software Engineering | [ASE-Skills/](ASE-Skills/) | The automated-SE flagship, IEEE/ACM dual sponsorship + dual proceedings, acmart 10+2, double-anonymous + early rejection, Available/Reusable badges, the "automation-as-contribution" topic test, routing vs ICSE/FSE/ISSTA, workflow, and topic selection | 12 |
+| **ASE** IEEE/ACM International Conference on Automated Software Engineering | [ASE-Skills/](ASE-Skills/) | The automated-SE flagship, IEEE/ACM dual sponsorship + dual proceedings, 10+2 pages (IEEE format in 2027, acmart in 2026), double-anonymous + early rejection, Available/Reusable badges, the "automation-as-contribution" topic test, routing vs ICSE/FSE/ISSTA, workflow, and topic selection | 12 |
 | **ICSME** IEEE International Conference on Software Maintenance and Evolution | [ICSME-Skills/](ICSME-Skills/) | The maintenance-and-evolution flagship, the IEEE single-round early-decision model, IEEEtran 10+2, the Journal-First/Registered-Reports/RENE tracks, mining-software-repositories evidence culture, the ROSE research-object badges, routing vs ICSE/FSE/ASE, workflow, and topic selection | 12 |
 | **PODS** ACM Symposium on Principles of Database Systems | [PODS-Skills/](PODS-Skills/) | The database-theory flagship co-located with SIGMOD, multiple submission cycles, lightweight double-anonymous EasyChair review, the acmsmall 15-page-plus-appendix budget, proof-appendix/arXiv-full-version in place of artifacts, the shepherded revision round, routing vs SIGMOD/VLDB/ICDE, workflow, and topic selection | 12 |
 | **CoNEXT** ACM Conference on emerging Networking EXperiments and Technologies | [CoNEXT-Skills/](CoNEXT-Skills/) | The networking-experiments flagship, two submission cycles per year feeding one annual program, the PACMNET journal-style model, one-shot major revision + shepherd, the reproducibility-committee badge, routing vs SIGCOMM/NSDI/IMC, workflow, and topic selection | 12 |
 | **IMC** ACM Internet Measurement Conference | [IMC-Skills/](IMC-Skills/) | The internet-measurement flagship, vantage-point representativeness and dataset release, the mandatory Ethics gate with IRB/responsible disclosure, the two-deadline One-Shot-Revision model, the Replicability Track, the Community Contribution Award, routing vs SIGCOMM/NSDI/CoNEXT, workflow, and topic selection | 12 |
 | **IPSN** ACM/IEEE Conference on Information Processing in Sensor Networks | [IPSN-Skills/](IPSN-Skills/) | The sensor-networks flagship, the IP/SPOTS dual-track model, CPS-IoT Week co-location, the ACM primary template ≤12pp, hardware-artifact reproducibility, TinyML/compressive-sensing/localization, submission routing to the merged new SenSys, routing vs SenSys/MobiSys/MobiCom, workflow, and topic selection | 12 |
 | **VIS** IEEE Visualization Conference | [VIS-Skills/](VIS-Skills/) | The data-visualization flagship, papers published as IEEE TVCG journal articles, the two-phase review with conditional-accept, PCS/VGTC 9+2, the six-area model, the Graphics Replicability Stamp, the task-justified-encoding evaluation culture, workflow, and topic selection | 12 |
-| **ECAI** European Conference on Artificial Intelligence | [ECAI-Skills/](ECAI-Skills/) | The European general-AI flagship (EurAI), the dual-identity format (standalone IOS Press FAIA `ecai.cls` 7+1 + PAIS vs the joint IJCAI-ECAI 2026 `ijcai.sty` 7+2), abstract-then-paper two-deadline flow, summary-reject + single rebuttal, no artifact-badge track, routing vs AAMAS/KDD/UAI, workflow, and topic selection | 12 |
+| **ECAI** European Conference on Artificial Intelligence | [ECAI-Skills/](ECAI-Skills/) | The European general-AI flagship (EurAI), the dual-identity format (standalone + PAIS: IOS Press FAIA 7+1 in 2024/2025, 7+2 with the publisher still unnamed in 2027; the joint IJCAI-ECAI 2026: `ijcai.sty` 7+2), abstract-then-paper two-deadline flow, summary-reject + single rebuttal, no artifact-badge track, routing vs AAMAS/KDD/UAI, workflow, and topic selection | 12 |
 | **ATC** USENIX / ACM SIGOPS Annual Technical Conference | [ATC-Skills/](ATC-Skills/) | The broad practical-systems flagship, the 2026 USENIX→ACM SIGOPS handover, the two-round extended-abstract gate, the Deployed Systems / experience-paper lane, shepherded conditional acceptance, USENIX-lineage artifact badges, routing vs OSDI/NSDI/EuroSys/SOSP, workflow, and topic selection | 12 |
 | **FAST** USENIX Conference on File and Storage Technologies | [FAST-Skills/](FAST-Skills/) | The storage-specialized flagship, real-device measurement and write-amplification/tail-latency/endurance/crash-consistency evidence, two deadlines + one-shot revision, the USENIX three badges, SNIA/YCSB trace culture, routing vs OSDI/ATC/EuroSys, workflow, and topic selection | 12 |
 | **PPoPP** ACM SIGPLAN Symposium on Principles and Practice of Parallel Programming | [PPoPP-Skills/](PPoPP-Skills/) | The parallel-programming flagship, the "is the parallelism the point?" topic test, the twin correctness + scalability evidence bar, acmart sigplan two-column 10 pages, double-blind + rebuttal, the CGO-shared badge policy, routing vs PLDI/ASPLOS/POPL, workflow, and topic selection | 12 |
@@ -674,12 +674,15 @@ Depth packs for the CCF-recommended **Chinese-language journals** (distinct from
 | Cover | Journal | Pack | Field | Skills |
 |:----:|------|------|------|-------:|
 | — | **《系统工程学报》** Journal of Systems Engineering | [Journal-of-Systems-Engineering-Skills/](Journal-of-Systems-Engineering-Skills/) | Systems engineering | 12 |
+| — | **《计量经济学报》** China Journal of Econometrics | [China-Journal-of-Econometrics-Skills/](China-Journal-of-Econometrics-Skills/) | Econometrics | 12 |
+| — | **《统计研究》** Statistical Research | [Statistical-Research-Skills/](Statistical-Research-Skills/) | Statistics | 12 |
+| — | **《情报学报》** Journal of the China Society for Scientific and Technical Information | [Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills/](Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills/) | Information science | 12 |
 
 ### Social science · Chinese top journals — depth packs
 
 | Icon | Venue | Pack | Discipline | Skills |
 |:----:|-------|------|------------|-------:|
-| <a href="Economic-Research-Journal-Skills/"><img src="assets/covers/economic-research.png" alt="《经济研究》" width="56"></a> | **《经济研究》** Economic Research | [Economic-Research-Journal-Skills/](Economic-Research-Journal-Skills/) | Economics (China-CSSCI top) | 18 |
+| <a href="Economic-Research-Journal-Skills/"><img src="assets/covers/economic-research.png" alt="《经济研究》" width="56"></a> | **《经济研究》** Economic Research | [Economic-Research-Journal-Skills/](Economic-Research-Journal-Skills/) | Economics (CSSCI source journal, 2025–2026) | 18 |
 | <a href="Journal-of-Management-World-Skills/"><img src="assets/covers/management-world.png" alt="《管理世界》" width="56"></a> | **《管理世界》** Management World | [Journal-of-Management-World-Skills/](Journal-of-Management-World-Skills/) | Management + applied economics | 11 |
 | <a href="Social-Sciences-in-China-Skills/"><img src="assets/covers/social-sciences-in-china.png" alt="《中国社会科学》" width="56"></a> | **《中国社会科学》** Social Sciences in China | [Social-Sciences-in-China-Skills/](Social-Sciences-in-China-Skills/) | General social science | 11 |
 | <a href="China-Industrial-Economics-Skills/"><img src="assets/covers/china-industrial-economics.png" alt="《中国工业经济》" width="56"></a> | **《中国工业经济》** China Industrial Economics | [China-Industrial-Economics-Skills/](China-Industrial-Economics-Skills/) | Industrial economics | 13 |
@@ -691,7 +694,7 @@ Depth packs for the CCF-recommended **Chinese-language journals** (distinct from
 | <a href="Journal-of-Management-Sciences-in-China-Skills/"><img src="assets/covers/journal-of-management-sciences-china.png" alt="《管理科学学报》" width="56"></a> | **《管理科学学报》** J. of Management Sciences in China | [Journal-of-Management-Sciences-in-China-Skills/](Journal-of-Management-Sciences-in-China-Skills/) | Management science | 12 |
 | <a href="Nankai-Business-Review-Skills/"><img src="assets/covers/nankai-business-review.png" alt="《南开管理评论》" width="56"></a> | **《南开管理评论》** Nankai Business Review | [Nankai-Business-Review-Skills/](Nankai-Business-Review-Skills/) | Management | 12 |
 | <a href="Sociological-Studies-Skills/"><img src="assets/covers/sociological-studies.png" alt="《社会学研究》" width="56"></a> | **《社会学研究》** Sociological Studies | [Sociological-Studies-Skills/](Sociological-Studies-Skills/) | Sociology | 12 |
-| <a href="China-Rural-Economy-Skills/"><img src="assets/covers/china-rural-economy.png" alt="《中国农村经济》" width="56"></a> | **《中国农村经济》** China Rural Economy | [China-Rural-Economy-Skills/](China-Rural-Economy-Skills/) | Agricultural & rural economics | 12 |
+| <a href="China-Rural-Economy-Skills/"><img src="assets/covers/china-rural-economy.png" alt="《中国农村经济》" width="56"></a> | **《中国农村经济》** Chinese Rural Economy | [China-Rural-Economy-Skills/](China-Rural-Economy-Skills/) | Agricultural & rural economics | 12 |
 | <a href="Journal-of-Finance-and-Economics-Skills/"><img src="assets/covers/journal-of-finance-and-economics.png" alt="《财经研究》" width="56"></a> | **《财经研究》** Journal of Finance and Economics | [Journal-of-Finance-and-Economics-Skills/](Journal-of-Finance-and-Economics-Skills/) | Economics & finance (comprehensive) | 12 |
 | <a href="Chinese-Public-Administration-Skills/"><img src="assets/covers/chinese-public-administration.png" alt="《中国行政管理》" width="56"></a> | **《中国行政管理》** Chinese Public Administration | [Chinese-Public-Administration-Skills/](Chinese-Public-Administration-Skills/) | Public administration & governance | 12 |
 | <a href="Finance-and-Trade-Economics-Skills/"><img src="Finance-and-Trade-Economics-Skills/assets/cover.svg" alt="《财贸经济》" width="56"></a> | **《财贸经济》** Finance & Trade Economics | [Finance-and-Trade-Economics-Skills/](Finance-and-Trade-Economics-Skills/) | Public finance · finance · trade | 12 |
@@ -788,7 +791,7 @@ Depth packs for the CCF-recommended **Chinese-language journals** (distinct from
   <a href="Chinese-SocialScience-Journal-Skills/skills/accounting-and-economics-research/"><img src="assets/covers/accounting-and-economics-research.png" alt="《会计与经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/auditing-and-economics-research/"><img src="assets/covers/auditing-and-economics-research.png" alt="《审计与经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/auditing-research/"><img src="assets/covers/auditing-research.png" alt="《审计研究》" width="100"></a>
-  <a href="Chinese-SocialScience-Journal-Skills/skills/china-accounting-review/"><img src="assets/covers/china-accounting-review.png" alt="《会计评论》" width="100"></a>
+  <a href="Chinese-SocialScience-Journal-Skills/skills/china-accounting-review/"><img src="assets/covers/china-accounting-review.png" alt="《中国会计评论》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/tax-research/"><img src="assets/covers/tax-research.png" alt="《税务研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/journal-of-quantitative-technological-economics/"><img src="assets/covers/journal-of-quantitative-technological-economics.png" alt="《数量经济技术经济研究》" width="100"></a>
   <a href="Chinese-SocialScience-Journal-Skills/skills/bulletin-of-chinese-academy-of-sciences/"><img src="assets/covers/bulletin-of-chinese-academy-of-sciences.png" alt="《中国科学院院刊》" width="100"></a>
@@ -1363,7 +1366,7 @@ This bundle is the natural-science sibling of the English social-science breadth
 | **Econ Paper Review Skill** | [econ-paper-review-skill](https://github.com/hanlulong/econ-paper-review-skill) | AI referee report for economics papers: verified comments + revision plan (Claude Code / Codex) | upstream |
 | **Econ Slides Skill** | [econ-slides-skill](https://github.com/hanlulong/econ-slides-skill) | Paper → Beamer talk + timed speaker script (Claude Code / Codex) | upstream |
 
-<sub><b>Count methodology.</b> The homepage <b>4166</b> = every in-repository <code>SKILL.md</code>, spread across <b>300 packs</b>. All nine breadth bundles and the standalone depth packs are counted, so venues covered both ways (as a breadth profile and a depth pack) are counted in both forms. Reconciliation (three parts): <b>3487</b> (290 in-repo depth packs, single venue end-to-end, ~12 skills each) + <b>668</b> (9 breadth bundles: CN social science 103 + EN social science 101 + EN natural science 155 + engineering technology 41 + agriculture environment 31 + clinical medicine 31 + English humanities 37 + Chinese sport science 13 + CS conferences 156) + <b>11</b> (1 cross-journal toolkit, Research-Toolkit-Skills) = <b>4166</b>. AER and Nature-family third-party packs are listed as external links, not vendored, so they are no longer included in this repository's <code>SKILL.md</code> count. The figure is enforced in CI by <code>python3 tools/audit_repo.py</code>; the README and the actual file count are not allowed to drift.</sub>
+<sub><b>Count methodology.</b> The homepage <b>4202</b> = every in-repository <code>SKILL.md</code>, spread across <b>303 packs</b>. All nine breadth bundles and the standalone depth packs are counted, so venues covered both ways (as a breadth profile and a depth pack) are counted in both forms. Reconciliation (three parts): <b>3523</b> (293 in-repo depth packs, single venue end-to-end, ~12 skills each) + <b>668</b> (9 breadth bundles: CN social science 103 + EN social science 101 + EN natural science 155 + engineering technology 41 + agriculture environment 31 + clinical medicine 31 + English humanities 37 + Chinese sport science 13 + CS conferences 156) + <b>11</b> (1 cross-journal toolkit, Research-Toolkit-Skills) = <b>4202</b>. AER and Nature-family third-party packs are listed as external links, not vendored, so they are no longer included in this repository's <code>SKILL.md</code> count. The figure is enforced in CI by <code>python3 tools/audit_repo.py</code>; the README and the actual file count are not allowed to drift.</sub>
 
 ---
 
@@ -1620,7 +1623,7 @@ The "automated empirical research" claim in this repository has a verifiable evi
 | Double machine learning (DML) | [DML returns to schooling](showcase/dml-returns-to-schooling/README.md) | 0.074 (flexible-controls benchmark) |
 
 **Pre-submission polishing has an evidence layer too** (2026-11-23):
-- [Seeded-defect benchmark](showcase/presubmission-benchmark/RESULTS.md): across six venue families, the deterministic preflight catches 45/47 mechanical defects with zero false alarms on clean controls. The referee panel keeps 23/24 planted substantive flaws as major concerns and catches both of preflight's known blind spots.
+- [Seeded-defect benchmark](showcase/presubmission-benchmark/RESULTS.md): across six venue families, the deterministic preflight catches 45/47 mechanical defects with zero false alarms on six synthetic clean controls (on 12 unseen real preprints, 3 of its 45 FAILs were false). The referee panel keeps 23/24 planted substantive flaws as major concerns and catches both of preflight's known blind spots.
 - [Real-preprint end-to-end run](showcase/presubmission-real-preprint/README.md): arXiv:2611.21070 run through the full pipeline against AER: Insights, with every preflight problem the run exposed fixed in this release.
 
 ---
@@ -1687,7 +1690,7 @@ use next for my manuscript targeted at <journal>.
 
 ## 🗺 Roadmap
 
-**Status:** the nine breadth bundles are fully shipped (including the AI-first CS conference bundle, the engineering-technology bundle, the agriculture-environment bundle, the clinical-medicine bundle, the English-humanities bundle, and the Chinese sport-science bundle); depth packs now extend beyond business & economics into **humanities & broader social science** (51 flagship venues across sociology, anthropology, law, geography, political science, psychology, demography, communication, history, art, philosophy, literature, religion) and **environment / ecology / agriculture** (6 venues), the remaining flagship marketing & accounting venues (JIM · JPP&M · AOS), and a further batch of discipline flagships — natural science (Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters), linguistics (Language), and Chinese key journals (Finance & Trade Economics · Chinese Journal of Management Science · Journal of Systems Engineering), with the geography review journal Progress in Human Geography rebuilt to the standard depth-pack spec, for a repo-wide total of **300 packs / 4166 skills**. The Roadmap now tracks the next tier of expansion.
+**Status:** the nine breadth bundles are fully shipped (including the AI-first CS conference bundle, the engineering-technology bundle, the agriculture-environment bundle, the clinical-medicine bundle, the English-humanities bundle, and the Chinese sport-science bundle); depth packs now extend beyond business & economics into **humanities & broader social science** (51 flagship venues across sociology, anthropology, law, geography, political science, psychology, demography, communication, history, art, philosophy, literature, religion) and **environment / ecology / agriculture** (6 venues), the remaining flagship marketing & accounting venues (JIM · JPP&M · AOS), and a further batch of discipline flagships — natural science (Advanced Materials · Nature Geoscience · Molecular Cell · Earth and Planetary Science Letters), linguistics (Language), and Chinese key journals (Finance & Trade Economics · Chinese Journal of Management Science · Journal of Systems Engineering), with the geography review journal Progress in Human Geography rebuilt to the standard depth-pack spec, for a repo-wide total of **303 packs / 4202 skills**. The Roadmap now tracks the next tier of expansion.
 
 ### ✅ Shipped
 
@@ -1702,7 +1705,7 @@ use next for my manuscript targeted at <journal>.
   - [English-Humanities-Journal-Skills](English-Humanities-Journal-Skills/) — 36 English humanities journals
   - [Chinese-Sport-Science-Journal-Skills](Chinese-Sport-Science-Journal-Skills/) — 12 Chinese sport-science (体育学) journals
 - **Per-journal cover wall** for breadth journals, always-expanded cover galleries in both READMEs, and 201 lightweight root entry folders for repo-front browsing.
-- **Full end-to-end depth packs (~12 steps)** — 290 first-party venue packs across the full discipline map (AER and Nature are listed as external third-party resources):
+- **Full end-to-end depth packs (~12 steps)** — 293 first-party venue packs across the full discipline map (AER and Nature are listed as external third-party resources):
   - **English economics:** AER (external listing) · AER: Insights · AEJ Applied Economics · AEJ Economic Policy · AEJ Macroeconomics · AEJ Microeconomics · JEEA · IER · The Economic Journal · European Economic Review · Journal of Economic Literature · Journal of Economic Perspectives · Review of Economics and Statistics · QJE · JPE · Econometrica · REStud · Journal of Development Economics · Journal of Public Economics · Journal of Labor Economics · Journal of International Economics · Journal of Monetary Economics · JMCB · IMF Economic Review · Economic Policy · RAND Journal of Economics · Journal of Econometrics · Econometric Theory · Quantitative Economics · Journal of Applied Econometrics · JBES · The Econometrics Journal · Review of Economic Dynamics · Journal of Economic Growth · Journal of Economic Theory · Games and Economic Behavior · Journal of Human Resources · Journal of Health Economics · Journal of Urban Economics · JEEM · JEBO · Journal of Law and Economics · JLEO · World Development · World Bank Economic Review · Journal of Economic Geography · Journal of Risk and Uncertainty · Experimental Economics · Annual Review of Economics
   - **English finance:** Journal of Finance · Journal of Financial Economics · Review of Financial Studies · Review of Finance · JFQA · JFI · Journal of Corporate Finance · Journal of Banking & Finance · Journal of Financial Markets · Journal of International Money and Finance · Financial Management · Mathematical Finance
   - **English management / OM / IS:** AMJ · AMR · Academy of Management Annals · ASQ · SMJ · Organization Science · Organization Studies · Journal of Management · Journal of Management Studies · Human Relations · Human Resource Management · ETP · Research Policy · JIBS · JBV · Management Science · Operations Research · INFORMS Journal on Computing · M&SOM · JOM · POM · MISQ · ISR · JMIS · JAIS
@@ -1723,7 +1726,7 @@ The previous roadmap's prioritized depth-pack candidates, the first wave of huma
 
 Open an issue to upvote a venue for depth-pack treatment, or PR to add one.
 
-Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journals.all.html) (econ), [FT50](https://guides.lib.purdue.edu/ft50) + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024) (business); [CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720) (中文).
+Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journals.all.html) (econ), [FT50](https://libguides.mcmaster.ca/ft-top50) (April 2026 revision) + [UTD24](https://jsom.utdallas.edu/the-utd-top-100-business-school-research-rankings/list-of-journals) + [ABS AJG 2024](https://charteredabs.org/academic-journal-guide/academic-journal-guide-2024) (business); [CSSCI 2023–2024 来源期刊目录](https://rwskc.zust.edu.cn/__local/C/2D/AB/B2AE8C5DC9C1A75618611EE3F00_2F8A1CF6_3DC4D.pdf) + [FMS 高质量期刊 2025 版](https://www.fms-journal.net/news/2720) (中文).
 
 ### Covered venues — all shipped as breadth profiles
 
@@ -2143,7 +2146,7 @@ Sources: [RePEc / IDEAS aggregate ranking](https://ideas.repec.org/top/top.journ
 #### 会计 / 审计 / 其他经管交叉 (20)
 
 1. 《会计研究》
-2. 《会计评论》
+2. 《中国会计评论》
 3. 《审计研究》
 4. 《审计与经济研究》
 5. 《会计与经济研究》

@@ -8,15 +8,17 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Twelve agent skills for manuscripts targeted at **Academy of Management Annals (Annals)**. The pack is tuned to commissioned and high-level reviews that synthesize management and organization research; it keeps the manuscript distinct from Academy of Management Review, Journal of Management, Journal of Management Studies, and Annual Review outlets and emphasizes field-defining synthesis that reorganizes theory rather than merely cataloging papers.
+Twelve agent skills for manuscripts targeted at **Academy of Management Annals (Annals)**. The pack is tuned to proposal-gated, integrative reviews that synthesize management and organization research; it keeps the manuscript distinct from Academy of Management Review, Journal of Management, Journal of Management Studies, and Annual Review outlets and emphasizes field-defining synthesis that reorganizes theory rather than merely cataloging papers.
 
 **Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+
+**FT50:** on the list since the Financial Times revised it in April 2026 ([USC Libraries](https://libguides.usc.edu/blogs/marshall/financial-times-50), [McMaster University Library](https://libguides.mcmaster.ca/ft-top50); read 2026-12-27).
 
 ## Why a separate stack?
 
 | Annals constraint | What it forces |
 |-------------------------|----------------|
-| Scope | The main claim must speak to commissioned and high-level reviews that synthesize management and organization research |
+| Scope | The main claim must speak to proposal-gated, integrative reviews that synthesize management and organization research |
 | Sibling boundary | The paper must explain why it belongs here rather than Academy of Management Review, Journal of Management, Journal of Management Studies, and Annual Review outlets |
 | Evidence standard | Designs, models, reviews, or qualitative evidence must match field-defining synthesis that reorganizes theory rather than merely cataloging papers |
 | Source discipline | Current process facts are cited or marked 待核实 |

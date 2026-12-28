@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/china-industrial-economics/"><img src="../assets/covers/china-industrial-economics.png" alt="《中国工业经济》封面" width="150" align="right"></a>
 
-> 产业经济与工商管理领域权威学术期刊。
+> 产业经济与工商管理领域学术期刊。
 
 | 期刊概览 | |
 |---|---|
@@ -14,7 +14,7 @@
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
 | **官网** | [ciejournal.ajcass.com](https://ciejournal.ajcass.com/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`china-industrial-economics`](../Chinese-SocialScience-Journal-Skills/skills/china-industrial-economics/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

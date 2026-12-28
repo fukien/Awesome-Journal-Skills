@@ -1,11 +1,11 @@
 # AISTATS Exemplars Library (topic × method)
 
-> **Verified via web search, access date 2026-06-08.** Every paper below was checked against the **PMLR
+> **Verified via web search, access date 2026-06-08; PMLR pages rechecked 2026-12-28.** Every paper below was checked against the **PMLR
 > proceedings** (`proceedings.mlr.press/...`) to confirm it actually appeared in the **International
 > Conference on Artificial Intelligence and Statistics (AISTATS)** — matching the PMLR volume to the
 > AISTATS edition, plus author list, year, and page range. Papers that could not be cleanly confirmed as
 > **AISTATS** (as opposed to a sibling venue) were **omitted and documented below**. It is deliberately a
-> short, verified list (6 verified > 15 guessed).
+> short, verified list (5 verified > 15 guessed).
 >
 > **Sibling-confusion guard:** AISTATS is **not** NeurIPS, ICML, ICLR, UAI, or JMLR. Several famous ML
 > papers live in those venues or in PMLR volumes that belong to *other* conferences. A PMLR volume number
@@ -51,7 +51,8 @@ the self-check question before claiming your paper is "AISTATS-shaped."
 
 - **Hoffman & Blei, "Structured Stochastic Variational Inference," AISTATS 2015, PMLR v38:361–369.**
   Verified: `proceedings.mlr.press/v38/hoffman15.html` (Proceedings of the *Eighteenth* International
-  Conference on Artificial Intelligence and Statistics).
+  Conference on Artificial Intelligence and Statistics). The title above is the one printed on the paper;
+  PMLR's page and BibTeX entry list it as "Stochastic Structured Variational Inference."
   - **Why it is an exemplar:** relaxes the mean-field independence assumption to recover **dependencies**
     in stochastic VI — the contribution is an explicit weakening of a *statistical assumption*, exactly
     the kind of move AISTATS rewards.

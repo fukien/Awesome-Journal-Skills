@@ -62,10 +62,10 @@ terms before use, and verify any JPART-specific policy in
 - Harman's single-factor test (necessary-not-sufficient — do not over-rely)
 
 ## 5. Preregistration, transparency & deposit
-- Preregistration / pre-analysis plans: **OSF Registries**, AsPredicted, EGAP; share a **blinded** plan
-  and mark confirmatory vs. exploratory analyses (JPART accepts blinded pre-reg reports)
-- Public data + code deposit: **OSF**, **Harvard Dataverse**, or another trusted citable repository with a
-  persistent identifier — required (where ethically possible) as a condition of publication
+- Preregistration / pre-analysis plans: **OSF Registries**, AsPredicted, EGAP; share an **anonymized** plan
+  and mark confirmatory vs. exploratory analyses (JPART asks for a working anonymized link in the manuscript)
+- Public data + code deposit: **Harvard Dataverse**, **Zenodo**, or another trusted citable repository with a
+  persistent identifier — required (where ethically possible) as a condition of publication. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28)
 - Draft the mandatory **Data Availability Statement** (see `jpart-transparency-and-data`)
 
 ## 6. Figures & exhibits
@@ -77,22 +77,22 @@ terms before use, and verify any JPART-specific policy in
 ## 7. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to JPART/OUP **author-date** with DOIs
 - Typesetting: LaTeX or Word; prepare a **double-blind** manuscript (no identifying metadata, third-person
-  self-citation) plus a separate cover sheet
+  self-citation) plus a separate title page (names, emails, website/ORCID links, word count, funding)
 
 ## 8. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Editorial Express** (`editorialexpress.com/jpart`) — single PDF |
+| Submission portal | **Editorial Express** (`editorialexpress.com/jpart`) — single PDF plus a separate title page |
 | Owner / publisher | **PMRA** / **Oxford University Press** |
 | Review model | **Double-blind** — anonymize the manuscript |
-| Length | ~12,000 words **including abstract, tables, references** (verify) |
+| Length | 12,000 words **including abstract, tables, references** |
 | Keywords | 3–5; first three signal theory / research theme / method |
 | Data policy | Public release of data + code as a condition of publication; Data Availability Statement |
-| Submission fee | None stated (verify); open-access APC handled by OUP after acceptance |
+| Submission fee | None stated; optional open-access charge handled by OUP after acceptance |
 
 ## 9. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, data-policy wording) on the official
-   OUP/JPART pages — they change; unverified items are marked 待核实.
+   OUP/JPART pages — they change; the source map lists what could not be verified.
 2. **Anonymize properly** — JPART is double-blind; strip metadata, cite your own work in the third person.
 3. **Confront common-method bias and selection** — these are the first objections in PA review.
 4. **Build the public data-and-code package as you go** — release is a condition of publication.

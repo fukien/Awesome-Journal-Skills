@@ -9,6 +9,164 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- **Every paper in the 293 exemplar libraries checked** for existence, authors, venue,
+  year, issue and what the library says about it: 2,628 papers, 509 corrections, and 55
+  more by a second reader. Papers that belong to another venue were moved to the
+  "omitted" lists.
+- **`match_venues.py` finds a venue by name**: its Chinese name, acronym or former name.
+  Before, 中国工业经济 returned another journal first and `AER` returned nothing. An unknown
+  `--discipline` is now reported with the closest labels. Ordinary titles rank as before.
+- `venue-index.tsv` has an `aliases` column.
+- **Machine-readable venue rules for all 293 single-venue packs** (4400 rules, up from
+  163 packs and 2086 rules). The other packs were verified on 2026-12-27, each
+  batch by one agent and then by a second one told to refute it. Where a publisher refuses
+  automated reads, the source map says which archive snapshot or search rendering was
+  used; 18 packs are only partly verified for that reason. The nine multi-venue bundles
+  carry no block, because one block cannot describe many venues.
+- **Every profile in the nine multi-venue bundles re-checked against official pages**: 661
+  journals and conferences, 1,985 corrections by the first agents and 756 more by
+  independent verifiers. Each bundle's source map is now a table with one row per venue:
+  official URL, how the page was read (directly, archive snapshot, or search rendering)
+  and status. No page could be read for three venues (JBES, 《当代经济科学》, 《成都体育学院学报》);
+  their rows say so. Word limits and fees may now appear in bundle profiles when they are
+  linked and dated.
+- **All 201 root journal cards checked** against the same evidence (127 corrections).
+  Cards with a field that no official source confirmed keep their old check date.
+- **Open facts settled in 223 packs.** Of 1,608 items marked 待核实 or unverified, 204 are
+  still open; most of the rest were confirmed or are now recorded as "not stated on the
+  official page". 248 facts turned out to be wrong and were corrected; second agents, told
+  to refute each result, fixed another 222.
+- **Every file of the 293 single-venue packs read against the pack's own dated source map.**
+  About 1,700 statements in READMEs, skills, templates and examples disagreed with their
+  map and were corrected. Independent checkers then read every diff, repaired the edits
+  that were wrong and removed leftovers.
+- **Warnings about look-alike sites** in 29 files. Eleven covered journals, among them
+  《计算机研究与发展》, 《通信学报》, *Academy of Management Annals* and *PNAS*, have imitation
+  sites on public lists of hijacked journals.
+- **`blind_acknowledgments`**, an optional rule for venues whose official page lets part of
+  the acknowledgments stay in the anonymous file: funding lines without the institution
+  (as at 《统计研究》), or an AI-use disclosure. 16 packs set it, and `preflight.py` no longer
+  fails such a line there. The 24 benchmark runs on real papers give the same output as
+  before.
+- **`audit_repo.py`:** a check for SKILL.md frontmatter that a real YAML parser would
+  reject.
+- **`cycle_audit.py`:** an `awaiting` state (last edition met, map re-read within 60 days,
+  no newer call out), and a list of packs whose next edition is announced while their
+  rules block still describes the last published call.
+
+### Changed
+
+- **The venue index holds 740 venues, not 758.** 19 journals and conferences were listed
+  twice, as a short profile and as a depth pack; 《管理学刊》 had been dropped as if it were
+  the SAGE *Journal of Management* and is back.
+- **668 bundle profiles read in full** against their source-map row, root card and depth
+  pack, then by a second reader. Unsourced claims about rankings and reviewers' habits were
+  removed or marked as this repository's own judgement.
+- **Conference profiles say what each conference asks for.** Placeholder lines shared by
+  155 profiles were replaced from the current calls, and an equally selective conference
+  is no longer offered as a fallback.
+- **The `--max-stale 0` conference gate moved from `run_checks.py` to the weekly
+  `freshness` job.** It depends on the date: as a push check it would have failed every
+  build from 2027-01-01 on, with no commit to blame.
+- **`preflight.py` reworked against real papers.** On 12 unseen arXiv papers, 3 of its 45
+  FAILs were false; the v1.2.0 checker gave 137 of 185 on the same papers. Two trade-offs:
+  a code-repository link in a blind manuscript is now a FLAG, not a FAIL, and a few wrong
+  numbers can still pass. The "zero false alarms" result holds for the six synthetic
+  controls only. Details in `showcase/presubmission-benchmark/RESULTS.md`.
+- **18 conference packs moved to their newly published calls**, among them ACL, IJCAI, CCS
+  and ICML 2027, whose deadlines fall in January 2027. ICML now charges a submission fee.
+- **OSF advice in 81 packs.** The Open Science Framework has taken no new projects since
+  2026-11-16, and existing ones become read-only after 2027-02-19
+  (https://www.cos.io/osf-changes). Advice to deposit data there now names repositories
+  that accept new deposits. Preregistration in OSF Registries continues and is unchanged.
+- **Short profiles agree with the depth pack of the same venue** (193 pairs compared).
+- **ICALP 2027 needs an AI methodology section in every paper.** Track A and Track B round 2
+  both close on 2027-02-10.
+- **`fetch_venue_topics.py --harvest` keeps the committed vocabulary** when a venue's title
+  list was cut short by an unread page. A full harvest was run and not adopted: on the
+  same gold set, R@10 from a bare title was 65.2% with it and 65.4% without.
+- **FT50 labels follow the April 2026 revision:** Academy of Management Annals, American
+  Sociological Review and Psychological Science added; Human Relations, Journal of
+  Business Ethics and Organization Studies removed.
+- `gen_venue_index.py` needs about a fifth of the CPU time it did and `clone_audit.py` a
+  third; their output is the same.
+- UAI moved to its 2027 call. COLM and EMNLP record what is announced for 2027 and keep
+  the 2026 rules, labelled as the last published call.
+
+### Fixed
+
+- **The Stata, Python and R templates run.** They had never been executed end to end. Run on
+  simulated data with a known effect, most Stata files stopped with an error, and several
+  gave a biased or mislabelled result: treatment cohorts dated after rows were dropped,
+  never-treated units counted as always treated, event-study ends in the base period, IV and
+  DML standard errors that ignored the panel, a placebo test without its placebo. All 136
+  copies were updated.
+- **Method errors in the shared documents**, which every pack carries: the Kleibergen-Paap F
+  compared with Stock-Yogo values, `wyoung` listed as a false-discovery-rate tool, functions
+  that do not exist, a placebo p-value read wrongly.
+- **AAMAS advice** sent single-agent papers elsewhere; the 2027 call takes them.
+- **CSSCI statements** for 115 Chinese journals checked against the 2025–2026 list. The index
+  no longer labels a journal CSSCI when its pack says it is not listed, and the extended
+  edition has its own label.
+- `ladder_ev.py` called time to acceptance "time to print" and its note on overlapping bands
+  was wrong. `gen_ladder.py` missed "AEJ: Applied" and similar names, and counted a journal's
+  name inside a longer one ("AER: Insights") as a mention.
+- The evaluation set held five journal names as if they were papers.
+- **`preflight.py`, after a second attack with papers it had not seen** (17 LaTeX runs, 31 on
+  Word, Markdown and PDF): 116 FAILs instead of 392, 113 of them true, and 199 of 233 planted
+  errors found instead of 146. It reads acmart's `anonymous` option, wrapped PDF titles and
+  abstracts without a heading, and names the table cells when a number matches only their
+  difference.
+- **Statement rules that raised a false FAIL** in 13 packs. Statements that are
+  conditional (trial registration, AI use) or uploaded separately (Elsevier highlights,
+  the JM and JMR title-page declarations, JAMA data sharing) are no longer required in
+  every manuscript. The JDE word and exhibit caps, which apply to Short Papers only, no
+  longer apply to full articles.
+- **Eleven journals were missing from the venue index**, so no search could recommend them:
+  each had been taken for another venue. Three share an acronym with a different journal
+  (*Journal of Fluid Mechanics* / *Journal of Financial Markets*, and the GEB and JAMS
+  pairs), *Chem* and *Joule* share a publisher in parentheses, and six sport-science
+  journals named each other in their descriptions. With more candidates to rank, R@10
+  from a bare title is 65.8% (was 65.7%).
+- **Thirteen Chinese journals were indexed as international**, so `match_venues.py --region
+  china` skipped them: ten in computer science (《计算机学报》, 《软件学报》 and others),
+  《财贸经济》, 《中国管理科学》 and 《系统工程学报》. `audit_repo.py` now requires the label for
+  every pack that states a CN serial number.
+- **Bundle routers now name every profile.** In four bundles, 256 profiles were installed but
+  never recommended, because the router skill did not list them. `audit_repo.py` now
+  checks this.
+- **Submission portals that were wrong or unsafe.** The *Journal of Business Venturing* pack
+  pointed to a different journal's portal. Several Chinese profiles listed third-party
+  juqk.net pages; these now appear only as warnings, next to the entry the sponsor
+  confirms. Closed or dead portals were replaced.
+- **Two Chinese journals' ISSNs carry someone else's articles in Crossref.** A publisher
+  registered as "Future Research Domain" has deposited English articles under the ISSNs of
+  《科学学研究》 and 《当代经济科学》. `fetch_venue_topics.py` now refuses that publisher, and
+  both profiles warn authors to use the official site only.
+- **`fetch_venue_topics.py` could give venues each other's subject vocabularies.** Kept
+  vocabularies were read back by row number against the new index, so adding one venue
+  shifted all that follow. The committed file was checked and is not affected. Rows are
+  now recorded per venue, `--harvest --missing` fetches only the venues without a
+  vocabulary, and titles that were HTML-escaped twice no longer add words like "rsquo".
+- **Fees that change on 2027-01-01:** QJE introduces a submission fee (US$200 standard), JPE
+  raises its fee (seen in search renderings only), and RFS ends its first-round waiver for
+  invited dual submissions.
+- **The Stata templates could not be run as described.** The instructions in 137 copies led to
+  `code/stata/00_master.do`, while the master script looks for the files directly in
+  `code/`. The setup steps now match the script; no Stata command changed.
+- **Sixteen Chinese packs pointed to skills they do not contain**: the comments in their code
+  templates named the `er-*` skills of the 《经济研究》 pack. They now name the pack's own.
+- *Journal of Business & Economic Statistics* introduces a submission fee on 2027-01-06. The
+  amount could not be read.
+- 136 skills whose frontmatter was not valid YAML (an unquoted `: ` or a wrapped line).
+- 134 plugin descriptions that contradicted the re-verified source maps, such as JDE "no
+  submission fee" (it is USD 50) and RAND's fee (US$200, not US$100).
+- 26 links to the 《经济研究》 and 《经济学动态》 sites that returned 404.
+- Benchmark defect M3 of the `jama-rct` fixture now deletes the conflict-of-interest
+  section; it used to delete a statement JAMA does not require in the manuscript.
+
 ## [1.2.0] — 2026-11-23
 
 **The pre-submission release.** The repository already covered most venues an author

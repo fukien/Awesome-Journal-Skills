@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/social-security-studies/"><img src="../assets/covers/social-security-studies.png" alt="《社会保障评论》封面" width="150" align="right"></a>
 
-> 社会保障理论与政策研究的权威学术期刊。
+> 社会保障理论与政策研究的学术期刊。
 
 | 期刊概览 | |
 |---|---|
@@ -14,7 +14,7 @@
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI |
 | **官网** | [sbpl.cbpt.cnki.net](https://sbpl.cbpt.cnki.net/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`social-security-studies`](../Chinese-SocialScience-Journal-Skills/skills/social-security-studies/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

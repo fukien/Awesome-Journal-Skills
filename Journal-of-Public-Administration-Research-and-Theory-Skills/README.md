@@ -36,16 +36,16 @@ JPART's constraints differ from a broad PA journal or a policy-analysis venue:
 | Mechanism             | A **named mechanism**, not just an effect                                            | "We test X in setting Y" is not enough                           |
 | Methods               | Increasingly **experimental and causal**; multilevel; mixed methods                  | Confront common-method bias and selection head-on               |
 | Publisher / owner     | **Oxford University Press** / **PMRA**                                               | Submitted via **Editorial Express**, not ScholarOne/Editorial Manager |
-| Review model          | **Double-blind**, detailed and developmental                                         | Anonymize the manuscript; identifiers on the cover sheet only    |
-| Length                | **~12,000 words including abstract, tables, and references**                         | The cap counts references — prune citation padding              |
+| Review model          | **Double-blind**, detailed and developmental                                         | Anonymize the manuscript; identifiers on the separate title page only    |
+| Length                | **12,000 words including abstract, tables, and references**                         | The cap counts references — prune citation padding              |
 | Abstract              | State **theory → method/data → results → implications for theory**                   | Lead with the theoretical approach                              |
 | Keywords              | **3–5**; first three signal **theory, research theme, method**                       | Not a free-form tag list                                        |
-| Style                 | **OUP author-date** with DOIs                                                        | Reference list alphabetical, DOIs required                      |
+| Style                 | **OUP author-date** with DOIs                                                        | Reference list alphabetical; valid DOIs where available, checked by the editors                    |
 | Transparency          | **Public release of data + code** as a condition of publication; Data Availability Statement | Build the package as you go; release is mandatory       |
 
 Volatile specifics (editors and term, exact caps, fee/APC, policy wording) change — items not directly
-confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
-**Verify on the official journal page** (检索于 2026-06；以官网为准).
+confirmed are listed as **not stated / not verified** in [`resources/official-source-map.md`](resources/official-source-map.md).
+**Verify on the official journal page** (检索于 2026-12-27；以官网为准).
 
 ### Distinguish JPART from its siblings
 
@@ -128,7 +128,7 @@ slot is empty, it routes back to theory-building or topic-selection before letti
 | `jpart-research-design`          | Defend the design — experiments, causal observational, multilevel, mixed       |
 | `jpart-data-analysis`            | Analysis norms; common-method bias and selection; robustness; reproducibility  |
 | `jpart-tables-figures`           | Self-contained, accessible exhibits that show mechanism and magnitude          |
-| `jpart-writing-style`            | OUP author-date; theory-first abstract; ~12,000-word cap (incl. refs)          |
+| `jpart-writing-style`            | OUP author-date; theory-first abstract; 12,000-word cap (incl. refs)          |
 | `jpart-transparency-and-data`    | Public data + code release; Data Availability Statement; exemptions            |
 | `jpart-review-process`           | Double-blind, developmental review; desk screening; decision categories        |
 | `jpart-submission`               | Editorial Express preflight (anonymization, word count, keywords, DOIs, DAS)   |
@@ -137,7 +137,7 @@ slot is empty, it routes back to theory-building or topic-selection before letti
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — PA data sources (FEVS / FedScope / ICMA / Form 990 / QoG) + survey/experiment platforms + R / Stata / Python packages
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / JPART URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / JPART URLs behind every fact, with a list of items not verified
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — before→after JPART-style introduction (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified JPART papers by PA theory × method
 - [`resources/code/`](resources/code/) — reproducible Stata + Python causal-inference skeleton
@@ -148,7 +148,7 @@ slot is empty, it routes back to theory-building or topic-selection before letti
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; the source map lists what could not be verified
 - It does not decide whether your question is a public-management theory contribution — that is the researcher's call
 
 ---

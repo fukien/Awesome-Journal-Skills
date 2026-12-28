@@ -11,11 +11,11 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《中国工业经济》 (China Industrial Economics)** — the flagship journal of the CASS Institute of Industrial Economics and a top CSSCI journal for industrial organization, firm behavior, innovation, regional and digital economy (monthly; ISSN 1006-480X; CN 11-3536/F).
+Agent skill stack for manuscripts targeted at **《中国工业经济》 (China Industrial Economics)** — the flagship journal of the CASS Institute of Industrial Economics and a CSSCI journal for industrial organization, firm behavior, innovation, regional and digital economy (monthly; ISSN 1006-480X; CN 11-3536/F).
 
 This repository is opinionated. It is **not** a generic empirics toolbox. It is a **China-Industrial-Economics-specific** stack built around the journal's defining bar: **empirical engineering — clean China-policy quasi-experiments, an exhaustive robustness "arms race," mechanism + heterogeneity with economic interpretation, and ACTIONABLE industrial policy.** Its motto is 理论顶天，实践立地 ("theory reaching the sky, practice grounded in earth").
 
-The journal is famous for publishing its own methodological-norm guides — most notably **Jiang (2022), CIE 2022:5, on mediation/moderation** — which is why this stack treats the three-step mediation method as suspect.
+The journal published **Jiang (2022), CIE 2022:5, on mediation/moderation**, which is why this stack treats the three-step mediation method as suspect.
 
 Verified journal facts live in [`resources/journal-profile.md`](resources/journal-profile.md) with source links.
 
@@ -23,12 +23,12 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 
 ## Why a Separate Stack?
 
-《中国工业经济》 imposes constraints that differ from sibling economics journals (经济研究 / 管理世界 / 金融研究 / 世界经济):
+《中国工业经济》 imposes constraints that differ from sibling economics journals (经济研究 / 管理世界 / 金融研究 / 世界经济). The abstract, notes and reproducibility rows come from the official guide; the other rows are this pack's reading, not stated rules:
 
 | Constraint | China Industrial Economics | Implication |
 |------------|----------------------------|-------------|
 | Profile | Empirical engineering (实证工程化) | Pure-theory or single-table empirics off-fit |
-| Identification | Multi-period DID / event study | TWFE on staggered timing without heterogeneity-robust estimators = desk reject |
+| Identification | Multi-period DID / event study | TWFE on staggered timing without heterogeneity-robust estimators = likely rejection |
 | Mechanism | Split-channel / moderation | Three-step mediation is suspect (Jiang 2022) |
 | Heterogeneity | Multi-dimensional + economic meaning | "East/central/west" alone is too thin |
 | Robustness | The arms race — done in full | A thin robustness section gets returned |
@@ -36,7 +36,7 @@ Verified journal facts live in [`resources/journal-profile.md`](resources/journa
 | Policy | Actionable: who, which node, what | Differs from 经济研究's significance-level implications |
 | Abstract | 450–500 chars, 3–5 keywords | Lead with the contribution |
 | Notes | Footnotes (页下注) + 实引 references | Endnotes / in-text-only citations off-style |
-| Reproducibility | Data + code on acceptance | Have them ready before submitting |
+| Reproducibility | Data + code after initial screening, again on acceptance | Have them ready before submitting |
 
 ---
 

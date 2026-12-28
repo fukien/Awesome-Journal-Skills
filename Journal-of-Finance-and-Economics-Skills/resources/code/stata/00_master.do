@@ -1,14 +1,14 @@
 *===============================================================================
 * 00_master.do —— 一键复现主控文件
 *
-* 用途：《经济研究》投稿实证项目的可复现骨架。从原始数据到正文每一张表 / 图，
+* 用途：中文期刊实证项目的可复现骨架。从原始数据到正文每一张表 / 图，
 *       全链路由本文件按顺序驱动，确保"干净环境下一键重跑即可复现"。
 *
-* 使用：把本目录放到项目根目录的 code/ 下，修改下方 global root 为你的项目根路径，
+* 使用：把本目录的 .do 文件直接放进项目根目录的 code/，修改下方 global root 为你的项目根路径，
 *       然后在 Stata 中 `do code/00_master.do` 即可。
 *
-* 配套技能：er-reproducibility（目录与复现规范）、er-identification、er-mechanism、
-*          er-robustness、er-tables-figures。
+* 配套内容：目录与复现规范、cfe-identification、cfe-mechanism、
+*          稳健性检验、cfe-tables-figures。
 *===============================================================================
 
 clear all
@@ -23,13 +23,16 @@ global clean  "$root/data/clean"
 global tables "$root/output/tables"
 global figs   "$root/output/figures"
 cap mkdir "$clean"
+cap mkdir "$root/output"
 cap mkdir "$tables"
 cap mkdir "$figs"
 
 *--- 一次性安装依赖（首次运行取消注释；之后注释掉以加速）----------------------
 * ssc install reghdfe, replace
 * ssc install ftools, replace
+* ssc install require, replace         // 缺它 reghdfe 6 会报错 r(9)
 * ssc install estout, replace          // esttab / estout 三线表
+* ssc install coefplot, replace        // 事件研究图（09_tables.do）
 * ssc install csdid, replace           // Callaway & Sant'Anna (2021)
 * ssc install drdid, replace
 * ssc install did_imputation, replace  // Borusyak, Jaravel & Spiess (2024)
@@ -37,17 +40,25 @@ cap mkdir "$figs"
 * ssc install eventstudyinteract, replace   // Sun & Abraham (2021)
 * ssc install avar, replace
 * ssc install did_multiplegt_dyn, replace   // de Chaisemartin & D'Haultfœuille
+* ssc install gtools, replace          // did_multiplegt_dyn 依赖
 * ssc install bacondecomp, replace     // Goodman-Bacon (2021) 分解
 * ssc install ivreg2, replace
 * ssc install ranktest, replace
 * ssc install weakivtest, replace      // Montiel Olea & Pflueger 有效 F
 * ssc install weakiv, replace          // Anderson-Rubin 弱工具稳健推断
 * ssc install rdrobust, replace        // Calonico-Cattaneo-Titiunik
-* ssc install rddensity, replace
-* ssc install lpdensity, replace
+* net install rddensity, from(https://raw.githubusercontent.com/rdpackages/rddensity/main/stata) replace
+* net install lpdensity, from(https://raw.githubusercontent.com/nppackages/lpdensity/main/stata) replace
+*     // 两者都不从 SSC 装（2026-12 核对）：SSC 的 rddensity 运行时缺文件，报错 r(601)；
+*     // SSC 的 lpdensity 不认 precision() 选项，rddensity 加 plot 时报错 r(198)
 * ssc install boottest, replace        // 少聚类 wild cluster bootstrap
+*     // Stata 18 及更早版本运行 boottest 若报 r(3499)（其库用 Stata 19.5 编译），用包内源码重编译一次：
+* qui findfile boottest.mata
+* run "`r(fn)'"
 * ssc install winsor2, replace
 * ssc install psacalc, replace         // Oster (2019) δ 边界
+* ssc install ddml, replace            // 双重机器学习（06_dml.do）
+* ssc install pystacked, replace       // 需本机 Python + scikit-learn
 
 *--- 按顺序执行 ---------------------------------------------------------------
 do "$root/code/01_clean.do"          // 数据清洗 → data/clean/analysis.dta

@@ -42,12 +42,13 @@ World Politics' constraints differ from a discipline-wide flagship and from a pu
 | Length                | **≤ 12,500 words including notes and references**; tables/figures/appendixes excluded | Notes and references eat the budget; plan exhibits out       |
 | Online supplement     | **≤ 15 pages**, used judiciously                                               | Not an unlimited appendix — cap your overflow                     |
 | Abstract              | **≤ 150 words**                                                                | Question + approach + findings                                    |
-| Article types         | **Research articles** + **review articles** (the latter usually commissioned)  | Choose the right type; review articles ≠ book reviews             |
+| Article types         | **Research articles** + **review articles** (the latter by proposal to the editor) | Choose the right type; review articles ≠ book reviews             |
+| AI use                | AI writing help discouraged; AI "coauthored" work not accepted; other uses **disclosed in the manuscript** | Name the tool and how it was used, prominently   |
 | Data policy           | Quantitative data → **World Politics Dataverse** after acceptance, before publication | Build a re-runnable package; embargoes ≤ 2 yrs by approval  |
 | Out of scope          | No opinion/policy pieces, stand-alone political theory, historical or journalistic narratives | Don't send these — they are explicit non-fits            |
 
 Volatile specifics (publisher of record, editors and term, exact limits, embargo terms, policy wording)
-change — items not directly confirmed are marked **待核实** in
+change — items not directly confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md). The publisher site often returns
 HTTP 403 to automated fetches; **verify on the official journal page.**
 
@@ -63,7 +64,7 @@ HTTP 403 to automated fetches; **verify on the official journal page.**
   comparative leverage or empirics is a poor fit.
 - **Two article types, both triple-blind.** Beyond research articles, World Politics publishes **review
   articles** that synthesize thematically related books **and reframe a field's agenda** (distinct from
-  book reviews; usually commissioned). All manuscripts — even commissioned ones — go through
+  book reviews; proposed to the editor first). All manuscripts — even commissioned ones — go through
   triple-blind review.
 
 ### Two article types
@@ -72,8 +73,8 @@ HTTP 403 to automated fetches; **verify on the official journal page.**
   that travels, **≤ 12,500 words** including notes and references, with an online supplement **≤ 15
   pages**.
 - **Review article** — analyzes and compares a set of thematically related books *and* advances how the
-  field should pursue future work. **Usually commissioned**; confirm with the editors before drafting
-  (待核实).
+  field should pursue future work. **Propose it first**: send
+  the Executive Editor a paragraph or two plus a tentative book list before drafting.
 
 ---
 
@@ -158,7 +159,7 @@ are preparing a **review article**, it routes you to positioning and theory-buil
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — comparative + IR data sources (V-Dem / Polity / COW / UCDP / ACLED / CSES / Manifesto Project) + R / Stata / Python and QCA/CAQDAS tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official PIIRS / JHU / Cambridge URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official PIIRS / JHU / Cambridge URLs behind every fact, with 需复核 markers on unverified items
 
 ---
 
@@ -166,7 +167,7 @@ are preparing a **review article**, it routes you to positioning and theory-buil
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (publisher of record, current editors, exact limits, embargo terms, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (publisher of record, current editors, exact limits, embargo terms, policy wording) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your question travels across cases — that is the researcher's call
 
 ---
@@ -175,7 +176,7 @@ are preparing a **review article**, it routes you to positioning and theory-buil
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
 - [World Politics (PIIRS, Princeton)](https://wpj.princeton.edu/) — journal home, reviewer guidelines, Dataverse
-- [World Politics (Cambridge Core)](https://www.cambridge.org/core/journals/world-politics) — archive and author instructions
+- [World Politics (Cambridge Core)](https://www.cambridge.org/core/journals/world-politics) — archive through Vol. 74 (2022); current guidelines are on the [Hopkins Press page](https://www.press.jhu.edu/journals/world-politics)
 
 ---
 

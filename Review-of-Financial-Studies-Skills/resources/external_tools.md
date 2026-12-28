@@ -84,8 +84,8 @@ change — verify current availability through your institution and the provider
 | Site | URL | Purpose |
 |------|-----|---------|
 | RFS Instructions to Authors | https://academic.oup.com/rfs/pages/Instructions_To_Authors | Author guidelines, code-release policy |
-| RFS Registered Reports | https://academic.oup.com/rfs/pages/registered_reports | Stage 1 / Stage 2 pre-results review |
-| RFS–SFS Cavalcade dual submission | https://academic.oup.com/rfs/pages/dual-submission-with-the-sfs-cavalcade-2024 | Conference-to-journal route |
+| SFS Registered Reports Repository (RCFS) | https://sfs.org/review-of-corporate-finance-studies/registered-reports-repository/ | Example Stage 1 proposals; RFS itself publishes no Registered Reports route (checked 2026-12-27) |
+| SFS dual submission policy | https://sfs.org/dualsubmissionpolicy/ | Conference-to-journal route; the conference call must name RFS (recent SFS Cavalcade calls name RAPS and RCFS) |
 | SFS — RFS editorial team | https://sfs.org/review-of-financial-studies/editorial-team/ | Executive Editor + editors |
 | Society for Financial Studies (SFS) | https://sfs.org/ | Society norms, membership |
 | WRDS | https://wrds-www.wharton.upenn.edu/ | Data access portal |

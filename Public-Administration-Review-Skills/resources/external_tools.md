@@ -25,7 +25,7 @@ licenses and current access terms before use, and verify any PAR-specific policy
 | Worldwide Governance Indicators (WGI) | World Bank | Cross-national governance quality |
 | Quality of Government (QoG) | U. Gothenburg | Compiled cross-country governance data |
 | V-Dem | U. Gothenburg | Democracy/state-capacity indicators |
-| COPLAC / state performance dashboards | Various states | Agency performance measurement |
+| State performance dashboards | Various states | Agency performance measurement |
 | Local Government surveys (ICMA) | ICMA | Management practices, service delivery |
 
 ### Surveys, experiments & qualitative
@@ -72,31 +72,31 @@ licenses and current access terms before use, and verify any PAR-specific policy
 - Colorblind-safe palettes; legible in grayscale; vector output (PDF/EPS) for print
 
 ## 5. Writing & references
-- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to **APA author–date** (confirm edition)
+- Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to **Chicago author-date** (full first names; endnotes, not footnotes)
 - Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word; prepare a **double-blind** manuscript
-  (no identifying metadata, prior work in the third person) plus a separate title page
+  (no identifying metadata, prior work in the third person; title page without author names)
 - Draft the **Evidence for Practice** (3–5 practitioner takeaways) alongside the contribution
 
 ## 6. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **Editorial Manager** (`editorialmanager.com/par`) per the PAR submission page; some guidance/seed cite **ScholarOne** — confirm the live URL. 待核实 |
+| Submission portal | **Wiley Authors** (`authors.wiley.com/journal/PUAR`); only submissions started before November 17, 2025 stay in Editorial Manager |
 | Owner / publisher | **ASPA** / **Wiley** |
 | Review model | **Double-blind** — anonymize the manuscript |
 | Article types | Scholarly Take · Conceptualizing PA · Early Career Intel · Practically Speaking · Public Administration in Print |
 | Length | **≤ 8,000 words** incl. abstract/endnotes/references; tables/figures/appendices excluded; abstract **≤ 150 words** |
 | Evidence for Practice | **3–5** takeaway points; encouraged at submission, required at revision |
-| Submission fee | None stated (verify); any open-access APC handled by Wiley after acceptance. 待核实 |
-| Data policy | TOP-guideline transparency; Dataverse/QDR; data-availability statement |
+| Submission fee | None stated; optional open-access APC USD 4,460 before tax after acceptance (Wiley page, 2026-12-27) |
+| Data policy | TOP-guideline transparency; data sharing encouraged via Dataverse/QDR; others' data and code must be cited |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors, exact caps, fee/APC, portal, data-policy wording) on the
-   official Wiley/ASPA pages — they change; unverified items are marked 待核实.
+   official Wiley/ASPA pages — they change; the source map lists what could not be verified.
 2. **Anonymize properly** — PAR is double-blind; strip author metadata and refer to prior work in the
    third person.
 3. **Match method to subfield** — PAR judges quantitative, experimental, qualitative, and mixed work on
    its own terms; do not force a single template onto every paper.
 4. **Build transparency materials as you go** — PAR is a TOP signatory; prepare the data-availability
    statement and repository deposit early.
-5. **Bridge research and practice** — every PAR article needs honest Evidence for Practice, not
+5. **Bridge research and practice** — a PAR research article needs honest Evidence for Practice, not
    decorative takeaways.

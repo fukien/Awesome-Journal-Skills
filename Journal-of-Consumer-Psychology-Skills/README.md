@@ -3,14 +3,14 @@
 <p align="center"><img src="assets/cover.svg" width="200" alt="Journal of Consumer Psychology Skills cover"></p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/journal-jcp-102a54)](https://www.sciencedirect.com/journal/journal-of-consumer-psychology)
-[![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://www.sciencedirect.com/journal/journal-of-consumer-psychology)
+[![Journal](https://img.shields.io/badge/journal-jcp-102a54)](https://myscp.onlinelibrary.wiley.com/journal/15327663)
+[![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://myscp.onlinelibrary.wiley.com/journal/15327663)
 
 English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Journal of Consumer Psychology (JCP)**. The pack is tuned to consumer psychology, judgment and decision-making, persuasion, emotion, identity, and consumption behavior; it keeps the manuscript distinct from Journal of Consumer Research, Journal of Marketing Research, Marketing Science, and Psychological Science and emphasizes psychological mechanism evidence tied to consumer behavior and marketing theory.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -19,7 +19,7 @@ Twelve agent skills for manuscripts targeted at **Journal of Consumer Psychology
 | Scope | The main claim must speak to consumer psychology, judgment and decision-making, persuasion, emotion, identity, and consumption behavior |
 | Sibling boundary | The paper must explain why it belongs here rather than Journal of Consumer Research, Journal of Marketing Research, Marketing Science, and Psychological Science |
 | Evidence standard | Designs, models, reviews, or qualitative evidence must match psychological mechanism evidence tied to consumer behavior and marketing theory |
-| Source discipline | Current process facts are cited or marked 待核实 |
+| Source discipline | Current process facts are cited, and gaps are listed in the source map |
 
 ## Quick Start
 
@@ -64,8 +64,9 @@ jcp-workflow → jcp-topic-selection → jcp-theory-development → jcp-literatu
 
 ## Related Links
 
-- https://www.sciencedirect.com/journal/journal-of-consumer-psychology
-- https://www.elsevier.com/journals/journal-of-consumer-psychology/1057-7408/guide-for-authors
+- https://myscp.onlinelibrary.wiley.com/journal/15327663
+- https://myscp.onlinelibrary.wiley.com/hub/journal/15327663/forauthors.html
+- https://myscp.org/journals/jcp/
 
 ## License
 

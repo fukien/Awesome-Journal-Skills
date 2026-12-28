@@ -11,7 +11,7 @@
 
 [English](README.md) | 简体中文
 
-面向 **《世界经济》(The Journal of World Economy)** 投稿的 agent skill 集合——中国社会科学院主管，中国世界经济学会与中国社会科学院世界经济与政治研究所（IWEP）共同主办，国内国际经济学 / 开放宏观第一刊（月刊；ISSN 1002-9621；CN 11-1138/F）。
+面向 **《世界经济》(The Journal of World Economy)** 投稿的 agent skill 集合——中国社会科学院主管，中国世界经济学会与中国社会科学院世界经济与政治研究所（IWEP）共同主办，国际经济学 / 开放宏观专业期刊（月刊；ISSN 1002-9621；CN 11-1138/F）。
 
 本包**有观点**：不是通用实证经济学写作工具箱，而是围绕该刊的核心门槛——**国际 / 开放维度与明确的传导渠道，而非"贴一句全球化"的国内政策评估**——专门构建。
 
@@ -21,7 +21,7 @@
 
 ## 为什么要单独一套？
 
-《世界经济》的约束与国内学科刊（经济研究 / 中国工业经济 / 金融研究 / 经济学季刊）显著不同：
+《世界经济》的约束与国内学科刊（经济研究 / 中国工业经济 / 金融研究 / 经济学季刊）显著不同。表中只有"注释""摘要"两行是官网规定，其余为本包的经验判断：
 
 | 约束 | 世界经济 | 含义 |
 |------|----------|------|
@@ -69,6 +69,9 @@
 ### 方式 B — 手动复制
 
 ```bash
+git clone https://github.com/brycewang-stanford/awesome-journal-skills.git
+cd awesome-journal-skills/Journal-of-World-Economy-Skills
+
 mkdir -p ~/.claude/skills && cp -R skills/jwe-* ~/.claude/skills/
 # 或 Codex
 mkdir -p ~/.codex/skills && cp -R skills/jwe-* ~/.codex/skills/

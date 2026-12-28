@@ -3,14 +3,14 @@
 <p align="center"><img src="assets/cover.svg" width="200" alt="Experimental Economics Skills cover"></p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/journal-experimental%20economics-102a54)](https://link.springer.com/journal/10683)
-[![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://link.springer.com/journal/10683)
+[![Journal](https://img.shields.io/badge/journal-experimental%20economics-102a54)](https://www.cambridge.org/core/journals/experimental-economics)
+[![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://www.cambridge.org/core/journals/experimental-economics)
 
 English | [简体中文](README.zh-CN.md)
 
 Twelve agent skills for manuscripts targeted at **Experimental Economics (Experimental Economics)**. The pack is tuned to laboratory, field, online, and artefactual experiments in economics; it keeps the manuscript distinct from JEBO, Games and Economic Behavior, Management Science, and Journal of Risk and Uncertainty and emphasizes protocol-transparent experimental economics with credible incentives and robust inference.
 
-**Official basis checked 2026-06** (re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
+**Official basis checked 2026-12-27** (published by Cambridge University Press for the ESA since January 2025; re-check volatile details before submission): see [`resources/official-source-map.md`](resources/official-source-map.md).
 
 ## Why a separate stack?
 
@@ -33,7 +33,7 @@ Manual use: start with [`skills/expecon-workflow/SKILL.md`](skills/expecon-workf
 ## Default Workflow
 
 ```text
-expecon-workflow → expecon-topic-selection → expecon-literature-positioning → expecon-identification → expecon-theory-model → expecon-robustness → expecon-tables-figures → expecon-writing-style → expecon-replication-package → expecon-referee-strategy → expecon-submission → expecon-rebuttal
+expecon-workflow → expecon-topic-selection → expecon-literature-positioning → expecon-theory-model → expecon-identification → expecon-robustness → expecon-tables-figures → expecon-writing-style → expecon-replication-package → expecon-referee-strategy → expecon-submission → expecon-rebuttal
 ```
 
 ## Skills
@@ -64,8 +64,8 @@ expecon-workflow → expecon-topic-selection → expecon-literature-positioning 
 
 ## Related Links
 
-- https://link.springer.com/journal/10683
-- https://www.springer.com/journal/10683/submission-guidelines
+- https://www.cambridge.org/core/journals/experimental-economics
+- https://www.cambridge.org/core/journals/experimental-economics/information/author-instructions/preparing-your-materials
 
 ## License
 

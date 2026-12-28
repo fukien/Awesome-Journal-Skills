@@ -5,8 +5,8 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/期刊-中国行政管理-c0392b)](https://www.cpaj.com.cn/)
-[![Index](https://img.shields.io/badge/索引-CSSCI-1f6feb)](https://www.cpaj.com.cn/)
+[![Journal](https://img.shields.io/badge/期刊-中国行政管理-c0392b)](http://www.cpaj.com.cn/)
+[![Index](https://img.shields.io/badge/索引-CSSCI-1f6feb)](http://www.cpaj.com.cn/)
 [![Workflow](https://img.shields.io/badge/工作流-研究设计+机制+政策含义-blue)](skills/cpa-workflow)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
@@ -14,15 +14,15 @@
 
 面向 **《中国行政管理》** 投稿的 Agent Skill 工具栈。覆盖**选题、文献综述、研究设计与因果推断、治理机制、异质性、图表、政策含义、投稿规范、修改回复**等环节，配套问卷 / 行政数据 / 案例研究模板。
 
-本仓库刻意**不通用**——它是面向《中国行政管理》编委审稿口味的方法论沉淀，不是泛化的"中文社科写作助手"。《中国行政管理》由中国行政管理学会主办，是 CSSCI 来源期刊，也是中国公共行政 / 公共管理领域最具影响力的权威期刊之一。
+本仓库刻意**不通用**——它是面向《中国行政管理》编委审稿口味的方法论沉淀，不是泛化的"中文社科写作助手"。《中国行政管理》由中国行政管理学会主办，是公共行政 / 公共管理领域的 CSSCI 来源期刊。
 
 ---
 
 ## 为什么要为《中国行政管理》单独做一套 Skills？
 
-《中国行政管理》的约束维度与经济学期刊（如《经济研究》）、与国际公共管理顶刊（JPART / PAR / Governance）都**显著不同**：
+《中国行政管理》的约束维度与经济学期刊（如《经济研究》）、与国际公共管理顶刊（JPART / PAR / Governance）都**显著不同**。下表是本包对该刊取向的归纳，不是官网条文；官方要求见 [`resources/official-source-map.md`](resources/official-source-map.md)：
 
-| 维度       | 《中国行政管理》要求                          | 隐含含义                                       |
+| 维度       | 《中国行政管理》取向                          | 隐含含义                                       |
 |----------|--------------------------------------|------------------------------------------|
 | 学科定位    | 公共行政 / 政府治理 / 公共政策             | 偏纯经济学 / 纯管理学的稿件不适合                  |
 | 理论框架    | 须有公共管理理论定位（治理、新公共管理/新公共服务、政策过程）| "数据 + 回归"而无理论框架会被认为脱离学科          |
@@ -117,7 +117,7 @@ cpa-rebuttal
 ### 附属资源
 
 - [`skills/cpa-submission/templates/manuscript_template.md`](skills/cpa-submission/templates/manuscript_template.md) —— 公共管理稿件结构骨架（摘要、理论框架、研究设计、编码 / 变量表、参考文献）
-- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) —— 投稿前 8 类自检清单
+- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) —— 投稿前 9 类自检清单
 - [`resources/external_tools.md`](resources/external_tools.md) —— 公共管理数据资源（CGSS / CFPS / 政府开放数据 / 政策文本库等）+ Stata / Python / R / NVivo 包速查
 
 ---
@@ -140,7 +140,7 @@ cpa-rebuttal
 - 不模拟审稿人偏好
 - 不收录《中国行政管理》历年拒稿率、影响因子等元数据
 - 不评估你的"理论贡献"是否真有原创性——这是研究者本人的判断
-- 不提供易变的具体数字（现任编委、确切版面费、字数上限）——请以官网"投稿须知"为准
+- 不替官网补数字：题目、摘要、关键词、重复率等官方要求见 [`resources/official-source-map.md`](resources/official-source-map.md)（2026-12-27 核验）；官网没有公布全文字数上限和收费政策，本包不猜
 
 ---
 

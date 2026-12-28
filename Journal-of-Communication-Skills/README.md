@@ -38,22 +38,24 @@ JoC's constraints differ from a field journal or a methods journal:
 | Methods               | Quantitative, computational, qualitative, critical — judged on own terms       | Do not force one template onto every paper                       |
 | Publisher / owner     | **Oxford University Press** / **ICA**                                           | Submitted via **Manuscript Central** (ScholarOne), not Editorial Manager |
 | Review model          | **Double-anonymous**                                                            | Anonymize the main document *and* supplemental materials         |
-| Fee                   | **No submission fee** stated; hybrid open-access APC after acceptance           | Do not budget a submission fee                                   |
-| Length                | Main document **≤ 35 pages** (incl. refs/tables/figures); **abstract ≤ 150**    | Pages, not words, are the budget; everything counts              |
+| Fee                   | No submission fee mentioned; hybrid open-access APC after acceptance           | Do not budget a submission fee                                   |
+| Length                | Main document **≤ 35 pages** (incl. refs/tables/figures); **abstract ≤ 150**, **≥ 5 keywords** | Pages, not words, are the budget; everything counts              |
 | Style                 | **APA 7th edition**; Word (.docx), 12-pt Times New Roman, double-spaced         | Not Chicago/LaTeX-generic; self-citations in the third person    |
 | Transparency          | **Data Availability Statement required**; Open Science Badges available         | Build the statement and materials as you go                      |
-| Distinctive format    | **JoC Forum** (3,000–6,000 words) alongside articles and special issues         | Choose the right format up front                                 |
+| Distinctive format    | **JoC Forum** — review essays on three or more books (3,000–6,000 words)        | Contact the Forum editors first; not a short-article slot        |
 
 Volatile specifics (editors and term, exact caps, fee/APC, policy wording) change — items not directly
-confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+confirmed are marked **需复核** in [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
 ### Submission formats
 
 - **Original research articles** — the field's main research format; main document **≤ 35 pages**
   including abstract, text, references, tables, figures, and endnotes.
-- **JoC Forum** — shorter, argument-driven contributions of **3,000–6,000 words** (see 待核实 on remit).
+- **JoC Forum** — peer-reviewed **review essays that pull together three or more books** around a central
+  question, **3,000–6,000 words**; contact the Forum editors before submitting. Not a short-article slot.
 - **Special issues** — occasional themed collections via calls for papers.
+- **Responses to articles** — by invitation only; no unsolicited submissions.
 - **Open Science Badges** — earn badges for **open data**, **open materials**, and **preregistration**.
 
 ---
@@ -115,8 +117,7 @@ joc-rebuttal
 
 `joc-workflow` is the router — it tells you which skill to use next based on where you are. If your
 design is **prospective**, route to `joc-open-science-and-transparency` early to **preregister** and
-plan your Open Science Badge materials; if your contribution is short and argument-driven, consider the
-**JoC Forum** format.
+plan your Open Science Badge materials. The **JoC Forum** is only for multi-book review essays.
 
 ---
 
@@ -140,7 +141,7 @@ plan your Open Science Badge materials; if your contribution is short and argume
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — communication data sources (ANES / CES / Pew / HINTS / GDELT / Media Cloud) + R / SPSS-PROCESS / Mplus / Python and qualitative/CAQDAS tooling
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / ICA URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / ICA URLs behind every fact, with 需复核 markers on unverified items
 
 ---
 
@@ -148,7 +149,7 @@ plan your Open Science Badge materials; if your contribution is short and argume
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, fee/APC, policy wording) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your question is of general significance to communication — that is the researcher's call
 
 ---

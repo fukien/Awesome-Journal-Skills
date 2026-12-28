@@ -62,15 +62,15 @@ current access terms before use, and verify any Annals-specific policy in
 
 ## 4. Reproducibility, provenance & geoprivacy
 - Pin versions: `renv` (R), `conda`/`requirements.txt` (Python); pipelines: `targets`, `snakemake`
-- Repositories: Zenodo, OSF, Figshare, Dryad for data/code with DOIs (verify the Annals' current preference)
+- Repositories: Zenodo, Figshare, Dryad for data/code with DOIs (verify the Annals' current preference). OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28)
 - Geomasking / privacy: aggregation, areal reporting, donut/Gaussian masking for identifiable point data
 - Document CRS/projection, source licenses, access dates, and the full processing chain
 
 ## 5. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — format to the **Chicago Manual of Style
   (author-date)** house style; keep one consistent style
-- Typesetting: LaTeX (TeX Live / Overleaf) or Word; prepare a **double-anonymous** manuscript plus a
-  separate title page; include 3-5 italicized, alphabetized keywords at the end of the abstract
+- Typesetting: LaTeX (TeX Live / Overleaf) or Word; prepare a **double-anonymous** manuscript with
+  an anonymous title page (author details go into ScholarOne); include 3-5 italicized, alphabetized keywords at the end of the abstract
 
 ## 6. Process & portal
 | Item | Note |
@@ -81,7 +81,8 @@ current access terms before use, and verify any Annals-specific policy in
 | Areas | Geographic Methods · Human Geography · Nature and Society · Physical Geography, Earth & Environmental · General Geography |
 | Article length | Article **≤ 11,000 words** (inclusive); Forum ≤ 25,000; Commentary < 2,000 |
 | Style | **Chicago Manual of Style** (author-date); 3-5 italicized keywords |
-| Data policy | Follow Taylor & Francis editorial policies + AAG ethics; document provenance + geoprivacy (verify) |
+| Abstract | Unstructured, about **200 words** (Instructions for Authors, 2024-03-15 archive copy) |
+| Data policy | Taylor & Francis **Basic Data Sharing Policy** (sharing encouraged); document provenance + geoprivacy |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editors/terms, exact caps, abstract length, fee/APC, data policy,

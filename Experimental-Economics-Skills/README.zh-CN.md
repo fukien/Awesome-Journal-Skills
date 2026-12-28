@@ -6,7 +6,7 @@
 
 面向 **Experimental Economics（Experimental Economics）** 投稿的 12 个 agent skills。本包围绕 laboratory, field, online, and artefactual experiments in economics 设计，帮助稿件区别于 JEBO, Games and Economic Behavior, Management Science, and Journal of Risk and Uncertainty，并强调 protocol-transparent experimental economics with credible incentives and robust inference。
 
-**官方依据核验日期：2026-06**（投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
+**官方依据核验日期：2026-12-27**（自 2025 年 1 月起由 Cambridge University Press 代表 ESA 出版；投稿前需复核易变细节）：见 [`resources/official-source-map.md`](resources/official-source-map.md)。
 
 ## 为什么需要单独的技能栈？
 
@@ -29,7 +29,7 @@
 ## 默认工作流
 
 ```text
-expecon-workflow → expecon-topic-selection → expecon-literature-positioning → expecon-identification → expecon-theory-model → expecon-robustness → expecon-tables-figures → expecon-writing-style → expecon-replication-package → expecon-referee-strategy → expecon-submission → expecon-rebuttal
+expecon-workflow → expecon-topic-selection → expecon-literature-positioning → expecon-theory-model → expecon-identification → expecon-robustness → expecon-tables-figures → expecon-writing-style → expecon-replication-package → expecon-referee-strategy → expecon-submission → expecon-rebuttal
 ```
 
 ## 技能列表

@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/china-rural-survey/"><img src="../assets/covers/china-rural-survey.png" alt="《中国农村观察》封面" width="150" align="right"></a>
 
-> 中国农村发展研究领域权威学术期刊。
+> 中国农村发展研究领域学术期刊。
 
 | 期刊概览 | |
 |---|---|
@@ -14,7 +14,7 @@
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · AMI |
 | **官网** | [zgncgc.ajcass.com](https://zgncgc.ajcass.com/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`china-rural-survey`](../Chinese-SocialScience-Journal-Skills/skills/china-rural-survey/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

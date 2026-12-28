@@ -1,6 +1,6 @@
 # ACM IMC Exemplars Library (contribution shape × method)
 
-> **Verified via web search, access date 2026-07-09.** Every paper below was checked against
+> **Verified via web search, access date 2026-07-09; citations and awards rechecked on 2026-12-28 (Crossref, IMC award pages).** Every paper below was checked against
 > **dblp** and the **ACM Digital Library** (and, where noted, the IMC program/awards pages) to
 > confirm it appeared at the **ACM Internet Measurement Conference (IMC)** — matching title,
 > author list, year, and venue string. Papers that could not be cleanly confirmed as IMC (as
@@ -30,7 +30,7 @@ evidence from credible vantage points**, and names its **limitations and ethics*
 [`../../skills/imc-experiments/SKILL.md`](../../skills/imc-experiments/SKILL.md)). For each, ask
 the self-check question before claiming your paper is "IMC-shaped."
 
-Several rows are IMC **award winners**, so they also model what an outstanding measurement
+Two rows are IMC **award winners**, so they also model what an outstanding measurement
 contribution and a community-grade dataset look like at this venue.
 
 ---
@@ -51,11 +51,13 @@ contribution and a community-grade dataset look like at this venue.
 
 ### Active measurement — deployed-protocol vulnerability at scale
 
-- **Luckie, Beverly, Wu, Allman & claffy, "Resilience of Deployed TCP to Blind Off-Path Attacks,"
-  IMC 2015.** Verified: dblp / ACM DL; **IMC 2015 Best Paper**. Actively probed real webservers,
-  operating systems, and middleboxes to quantify susceptibility to in-window blind attacks.
-  - **Why it is an exemplar:** it measures a property of **deployed** systems in the wild — not a
-    lab implementation — and reports it with the vantage-point and dating discipline IMC prizes,
+- **Luckie, Beverly, Wu, Allman & claffy, "Resilience of Deployed TCP to Blind Attacks,"
+  IMC 2015, pp. 13-26** (DOI 10.1145/2815675.2815700). Verified: Crossref / CAIDA; **IMC 2015 Best
+  Paper** (the award notice prints the title as "...Blind Off-Path Attacks"). Actively probed real
+  webservers and the middleboxes in front of them to quantify susceptibility to blind in-window
+  attacks, and also characterized 14 routers and switches.
+  - **Why it is an exemplar:** it measures a property of **deployed** systems in the wild — not only
+    lab implementations — and reports it with the vantage-point and dating discipline IMC prizes,
     while treating the active-measurement ethics seriously.
   - **Self-check:** are your subjects real deployed systems (not your own testbed), and is your
     active measurement designed to be safe, dated, and reproducible in method if not in identical
@@ -63,7 +65,7 @@ contribution and a community-grade dataset look like at this venue.
 
 ### Longitudinal empirical study — email security in the wild
 
-- **Durumeric, Adrian, Mirian, Kasten, Bursztein, Lidzborski, Thomas, Eranti & Bailey, "Neither
+- **Durumeric, Adrian, Mirian, Kasten, Bursztein, Lidzborski, Thomas, Eranti, Bailey & Halderman, "Neither
   Snow Nor Rain Nor MITM: An Empirical Analysis of Email Delivery Security," IMC 2015.** Verified:
   dblp / ACM DL. Combined vantage points (including a large mail provider) to measure how well
   email is protected in transit.
@@ -77,7 +79,7 @@ contribution and a community-grade dataset look like at this venue.
 
 - **Scheitle, Hohlfeld, Gamba, Jelten, Zimmermann, Strowes & Vallina-Rodriguez, "A Long Way to the
   Top: Significance, Structure, and Stability of Internet Top Lists," IMC 2018, pp. 478-493.**
-  Verified: dblp `rec/conf/imc/ScheitleHGJZSV18`; IMC 2018 award winner. Interrogates the top-list
+  Verified: dblp `rec/conf/imc/ScheitleHGJZSV18`; IMC 2018 **Community Contribution Award**. Interrogates the top-list
   inputs (Alexa and peers) that countless measurement studies depend on.
   - **Why it is an exemplar:** it audits a **measurement instrument the field relies on** and shows
     how its instability biases downstream results — improving how *everyone else* measures, a
@@ -107,7 +109,7 @@ contribution and a community-grade dataset look like at this venue.
 | Internet-wide scan + ecosystem | Durumeric et al., "HTTPS Certificate Ecosystem" | IMC 2013 | Repeated scanning |
 | Active measurement | Luckie et al., "Resilience of Deployed TCP..." | IMC 2015 (Best Paper) | Active probing |
 | Longitudinal empirical study | Durumeric et al., "Neither Snow Nor Rain Nor MITM" | IMC 2015 | Vantage-point analysis |
-| Methodology / instrument validity | Scheitle et al., "A Long Way to the Top" | IMC 2018 (award) | Top-list audit |
+| Methodology / instrument validity | Scheitle et al., "A Long Way to the Top" | IMC 2018 (Community Contribution Award) | Top-list audit |
 | Dataset + framework | Jonker et al., "Millions of Targets Under Attack" | IMC 2017 | Cross-infrastructure fusion |
 
 > Five verified papers across five contribution shapes. The two 2015 rows also show IMC's twin

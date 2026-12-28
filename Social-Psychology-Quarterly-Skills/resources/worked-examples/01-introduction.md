@@ -120,14 +120,14 @@ Mapped to the skill checklists:
 - **Not too psychological, not too macro** — it is neither a pure individual-cognition finding (JPSP /
   Psychological Science) nor a macro stratification pattern with no individual mechanism (ASR / AJS); the
   link *is* the contribution (`spq-topic-selection` fit verdict).
-- **Format discipline applies downstream** — the companion abstract must be **~150 words, non-identifying,
+- **Format discipline applies downstream** — the companion abstract must be **at most 150 words, non-identifying,
   with keywords**, and the manuscript blinded with a separate title page (`spq-writing-style`; venue facts
   in [`../official-source-map.md`](../official-source-map.md)).
 
 > Next: see [`../exemplars/library.md`](../exemplars/library.md) for **real, web-verified** SPQ papers whose
 > introductions execute this arc across the traditions, and
-> [`../code/`](../code/) for the analysis skeleton (multilevel / nested-data models, sensitivity to
-> unobserved confounding) referenced above. Method guidance is venue-neutral — see the shared
+> [`../code/`](../code/) for a causal-inference analysis skeleton (DiD / IV / RDD / DML, sensitivity to unobserved
+> confounding); it has no template for the multilevel models mentioned above. Method guidance is venue-neutral — see the shared
 > [reporting-standards](../shared/empirical-methods/reporting-standards.md) and
 > [reviewer-objection-checklist](../shared/empirical-methods/reviewer-objection-checklist.md);
 > always defer to this pack's skills and `official-source-map.md` for what *SPQ* specifically requires.

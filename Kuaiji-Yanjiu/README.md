@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/accounting-research/"><img src="../assets/covers/accounting-research.png" alt="《会计研究》封面" width="150" align="right"></a>
 
-> 会计学权威理论学术期刊。
+> 中国会计学会主办的会计学学术期刊，官网自述为“学术界公认的会计学权威期刊”。
 
 | 期刊概览 | |
 |---|---|
@@ -14,7 +14,7 @@
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 · AMI |
 | **官网** | [asc.net.cn](https://www.asc.net.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`accounting-research`](../Chinese-SocialScience-Journal-Skills/skills/accounting-research/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

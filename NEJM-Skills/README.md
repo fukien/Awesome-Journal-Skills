@@ -23,16 +23,16 @@ NEJM imposes clinical constraints that differ materially from basic-science jour
 
 | Constraint                | NEJM                                                          | Implication                                                  |
 |---------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| Editorial bar             | Practice-changing impact + rigor + generalizability           | Most papers are **desk-rejected without review** if narrow  |
+| Editorial bar             | Practice-changing impact + rigor + generalizability           | Narrow papers can be **declined without peer review**       |
 | Trial registration        | **Prospective** registration (ClinicalTrials.gov/ICTRP) before enrollment | An unregistered trial is generally disqualified      |
 | Protocol + SAP            | Submitted and published with trials; SAP pre-specified        | A post-hoc analysis plan is a credibility problem           |
 | Reporting guidelines      | EQUATOR: **CONSORT** (+ flow diagram) / STROBE / PRISMA       | An RCT without a CONSORT flow diagram is not ready          |
 | Abstract                  | **Structured ≤250 words**: Background/Methods/Results/Conclusions, with NCT number + funding | Unstructured abstracts are off-style       |
 | Statistics                | **CIs over bare P**; ITT primary; absolute risk + NNT         | Relative-risk-only / P-only reporting is flagged            |
 | Display items             | Table 1 (no baseline P values); Kaplan–Meier with numbers-at-risk; forest plots | Wrong conventions read as inexperience       |
-| Ethics & integrity        | IRB + consent; **ICMJE disclosures + data-sharing statement** | Missing disclosures/data-sharing block submission           |
-| References                | **Vancouver / ICMJE** numbered, six authors then et al.       | Author–date style must be converted                         |
-| Over-claiming / causation | A top rejection reason; causal claims on observational data flagged | Conclusions must be calibrated to the design          |
+| Ethics & integrity        | IRB + consent; **ICMJE disclosures**; data-sharing statement for trials    | Trials without registration or a data-sharing statement do not meet policy |
+| References                | **Vancouver / ICMJE** numbered; 7+ authors: first three, et al. | Author–date style must be converted                         |
+| Over-claiming / causation | A common risk: causal wording on observational data                 | Conclusions must be calibrated to the design          |
 
 Generic "medical writing" packs do not encode these venue and reporting constraints.
 
@@ -110,7 +110,7 @@ nejm-rebuttal        (after review — incl. the statistical reviewer)
 | `nejm-statistics`     | CIs over P; ITT; multiplicity; pre-specified subgroups + interaction; NNT       |
 | `nejm-figures-tables` | Table 1 (no baseline P); Kaplan–Meier with numbers-at-risk; forest plots; CONSORT |
 | `nejm-ethics`         | IRB + consent; ICMJE disclosures + authorship; funding role; data-sharing       |
-| `nejm-citation`       | Vancouver / ICMJE numbered style; six authors then et al.; NLM abbreviations    |
+| `nejm-citation`       | Vancouver / ICMJE numbered style; first three authors then et al. (7+ authors); NLM abbreviations    |
 | `nejm-submission`     | Full clinical preflight checklist + templates                                   |
 | `nejm-rebuttal`       | Decision triage; statistical-reviewer responses; point-by-point letter          |
 
@@ -127,9 +127,9 @@ nejm-rebuttal        (after review — incl. the statistical reviewer)
 | Dimension          | NEJM                              | The Lancet                        | JAMA                               | BMJ                                |
 |--------------------|-----------------------------------|-----------------------------------|------------------------------------|------------------------------------|
 | Bar                | Practice-changing, definitive     | Practice-changing + global health | Practice-changing, large audience  | Rigorous + open-science ethos      |
-| Tone               | Terse, plain, ~2700-word articles | Broader framing/advocacy          | Structured, key-points discipline  | Methods/registration emphasis      |
+| Tone               | Terse, plain, 2,700-word maximum | Broader framing/advocacy          | Structured, key-points discipline  | Methods/registration emphasis      |
 | Abstract           | Structured ≤250 w, 4 sections     | Own structured format             | Structured + Key Points            | Structured format                  |
-| Review             | Single-blind; statistical reviewer| Single-blind                      | Statistical review common          | Open peer review (often public)    |
+| Review             | Authors named; statistical review | Single-blind                      | Statistical review common          | Open peer review (often public)    |
 | Shared (ICMJE)     | Registration · CONSORT · disclosures · data-sharing — **all four enforce these** | | | |
 
 The registration, reporting-guideline, statistics, and ethics work transfers across all four — but **format and tone do not**. For Lancet and Cell, see the sibling packs in [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills); JAMA and BMJ are venue-routing comparators, not bundled packs here.

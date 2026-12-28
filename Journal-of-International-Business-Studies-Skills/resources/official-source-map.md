@@ -27,7 +27,9 @@ before submission because Springer/AIB pages can change.
   V. Aguilera** (Northeastern University; evaluates manuscripts at conditional acceptance); **Reviewing
   Editor/Deputy Editor Rebecca Reuber** (University of Toronto); Reviewing Editors Tailan Chi, Len J.
   Treviño, and Xufei Ma (first-stage screening and desk rejects; Allan Bird no longer listed); and an
-  Area Editor roster organized by specialties.
+  Area Editor roster organized by specialties. The 2025-10-26 Wayback copy also lists a Research Methods
+  Advisory Committee (works with the Area Editors on methods) and a Societal Impact Advisory Committee
+  (advises the editors).
 
 ## Submission guidelines, review & article types
 
@@ -75,11 +77,19 @@ before submission because Springer/AIB pages can change.
   - Statement of Editorial Policy: JIBS is multidisciplinary, interdisciplinary, and seeks cutting-edge
     work that makes more than an incremental contribution; suitable work has substantial international
     business content as a primary focus; JIBS is paradigmatically and methodologically pluralistic.
+  - Same policy, read in the 2025-11-29 Wayback copy on 2026-12-28 (the live page returned HTTP 503): a
+    paper fits when "the core argument developed and examined is inherently international in character,
+    which is not judged by the nature of the data", so a single-country study can qualify. JIBS "does not
+    publish manuscripts about teaching materials/methods, literature reviews or manuscripts aimed solely
+    at a practitioner audience"; past calls did invite review-article proposals.
   - DART: authors must comply with the AIB Journals Code of Ethics, disclose prior use of data and how
     the manuscript adds to prior data-based work, provide supplementary information when requested, file a
     data-sharing "comply or explain" statement at submission (share fully, share after an embargo of at
     most five years, or explain why not), write a **Data Accessibility Statement** on acceptance,
     and deposit fully available data in a reputable repository with a **DOI** where data are shared.
+  - Ethics Policy: submissions "may be subject to checks using the iThenticate service, in conjunction with
+    CrossCheck"; the abstract limit was raised from 100 to 200 words (both read in the 2025-10-26 Wayback
+    copy, because the live page returned HTTP 503 on 2026-12-28).
   - Subscription-route self-archiving has a **12-month embargo**; gold open access is optional on
     acceptance.
 - **https://link.springer.com/journal/41267/how-to-publish-with-us**
@@ -93,11 +103,14 @@ before submission because Springer/AIB pages can change.
 - **https://rmsig.aib.world/resources-2/jibs-methods-editorials/**
   — AIB Research Methods SIG JIBS methods-editorials page. Verifies the JIBS "From the Editors" methods
   canon curated by AIB RM SIG, including endogeneity/dynamic endogeneity, multilevel models, interaction
-  effects, QCA, replication/reproducibility, common method variance, p-values, and DART.
+  effects, QCA, replication/reproducibility, common method variance, p-values, and DART. The page listed
+  **26** pieces when read on 2026-12-28; not all of them are "From the Editors" editorials.
 - **https://link.springer.com/article/10.1057/s41267-020-00398-8**
-  — JIBS methods piece on common method variance. Verifies JIBS-specific treatment of CMV and the norm
-  that survey/same-respondent designs require validity checks and careful resubmission when CMV is a
-  concern.
+  — "Dealing with dynamic endogeneity in international business research" (JIBS 52(3)); title matched
+  in Crossref on 2026-12-28 (this map previously described it as the CMV piece).
+- **https://doi.org/10.1057/jibs.2009.88**
+  — "From the Editors: Common method variance in international business research" (JIBS 41(2)); title
+  matched in Crossref on 2026-12-28. This is the JIBS editorial on CMV in survey/same-respondent designs.
 
 ## Pack-level guardrails
 

@@ -55,8 +55,8 @@ def main(argv: list[str]) -> int:
 
     hard_checks = [
         ["python3", "-m", "py_compile", *python_tool_files()],
-        # The unit suite runs first: it is offline, takes under a second, and every
-        # check below it depends on the text and retrieval layers it covers. A syntax
+        # The unit suite runs first: it is offline, takes well under a minute, and
+        # every check below it depends on the text and retrieval layers it covers. A syntax
         # check was the only thing standing behind these tools before it existed.
         ["python3", "-m", "unittest", "discover", "-s", "tools/tests", "-t", "tools"],
         ["python3", "tools/audit_repo.py"],
@@ -98,12 +98,11 @@ def main(argv: list[str]) -> int:
             "--max-age-days", "365", "--max-unknown", "0",
         ],
         # Freshness says when a source map was re-read; this says which conference
-        # edition it was re-read about. `--max-stale 0` is a hard gate because a past
-        # edition is unambiguous — the meeting happened, so the page caps, chairs and
-        # deadlines in the pack belong to a cycle no reader can still submit to. The
-        # softer `due` state stays advisory: whether this year's edition has met is
-        # a fact most source maps never state.
-        ["python3", "tools/cycle_audit.py", "--check", "--max-stale", "0"],
+        # edition it was re-read about. Only the committed dashboard is checked here. The
+        # `--max-stale 0` gate depends on today's date, so it lives in the scheduled
+        # `freshness` job (repo-audit.yml): here it would fail every build from January 1
+        # on, whatever the commit.
+        ["python3", "tools/cycle_audit.py", "--check"],
         # The subject vocabulary is harvested over the network, so it is committed and
         # never rebuilt here. What CI can check offline is the half that goes wrong
         # silently: the postings address venues by row number, so a topic file built
@@ -114,14 +113,14 @@ def main(argv: list[str]) -> int:
         ["python3", "tools/fetch_venue_topics.py", "--check"],
         # Retrieval floor: an index or matcher regression fails the build instead of
         # quietly degrading every venue recommendation. Measured on the gold set's
-        # held-out `test` half, and set a few points below the current headline (65.3%)
+        # held-out `test` half, and set a few points below the current headline (65.8%)
         # so normal content churn does not trip it. Raise it when the headline rises.
         #
-        # It also now guards something the headline alone would not. Roughly half of that
+        # It also now guards something the headline alone would not. Nearly a third of that
         # figure comes from `topic-postings.tsv`, which is harvested over the network and
         # committed; a truncated or half-finished harvest would leave the file valid, the
         # digest correct, and the recommendations quietly a third worse. A floor at 0.60
-        # is above anything the scope index can reach on its own (46.7%), so a build that
+        # is above anything the scope index can reach on its own (45.7%), so a build that
         # passes it has a subject vocabulary that actually arrived.
         ["python3", "tools/eval_journal_match.py", "--min-recall-at-10", "0.60"],
     ]

@@ -39,17 +39,18 @@ Its constraints differ from both a general-psychology journal and a long-format 
 | Design                | Students **nested** in classes/schools; field trials, quasi-experiments, longitudinal | Power and analyze at the **level of randomization** |
 | Analysis              | **Multilevel / SEM / growth** models; effect sizes + CIs; mechanism tests       | Single-level OLS on clustered data is a routine reject          |
 | Length                | Generally **≤ 12,000 words** (excl. refs/tables/figures/appendices)             | Full-length, but earn it; not a survey                          |
-| Abstract              | **≤ 250 words**                                                                 | Concise, content-bearing                                        |
+| Abstract              | **≤ 250 words**, then up to five keywords                                       | Concise, content-bearing                                        |
 | Style                 | **APA 7th edition**, double-spaced                                              | Effect sizes + CIs in reporting                                 |
 | Review                | **Masked** (author + reviewer identities masked)                               | Scrub names, grant numbers, sites, first-person self-cites      |
-| Publisher / portal    | **APA** / **Editorial Manager** (`editorialmanager.com/edu`)                    | No submission fee (free peer review)                            |
+| Publisher / portal    | **APA** / **Editorial Manager** (`editorialmanager.com/edu`)                    | No submission fee; optional open access APC USD 3,500           |
 | Transparency          | **Transparency and Openness** subsection (data + materials + code + DOIs)       | Prepare deposits and identifiers early                          |
-| Standards             | **JARS / JARS-REC**; **preregistration encouraged**; **Open Science Badges**    | Walk the reporting standards for your design                    |
+| Standards             | **JARS encouraged** (JARS-REC: 需复核); **preregistration encouraged**; **Open Science Badges**    | Walk the reporting standards for your design                    |
 
 Volatile specifics (editor, exact word/abstract numbers, transparency wording) change — items not directly
-confirmed are marked **待核实** in
-[`resources/official-source-map.md`](resources/official-source-map.md). **Official basis checked 2026-06;
-verify on the official page.**
+confirmed are marked **需复核** in
+[`resources/official-source-map.md`](resources/official-source-map.md). **Official basis checked 2026-12-28;
+verify on the official page.** The editorship is changing: Young-Suk Kim is incoming editor for 2027 and has
+handled new submissions in 2026; Panayiota Kendeou is outgoing.
 
 ---
 
@@ -133,9 +134,9 @@ belong *before* schools are recruited.
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — power for nested designs (PowerUpR/`simr`/Optimal Design), multilevel/SEM (`lme4`/`lavaan`/Mplus), preregistration (OSF/REES), repositories (OSF/ICPSR/Dataverse/Zenodo), JARS, `papaja`
+- [`resources/external_tools.md`](resources/external_tools.md) — power for nested designs (PowerUpR/`simr`/Optimal Design), multilevel/SEM (`lme4`/`lavaan`/Mplus), preregistration (OSF/REES), repositories (ICPSR/Dataverse/Zenodo), JARS, `papaja`
 - [`resources/code/`](resources/code/) — runnable R skeletons for cluster-design diagnostics, multilevel/growth models, mediation, and JARS-ready tables
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA URLs behind every fact, with 待核实 markers
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official APA URLs behind every fact, with 需复核 markers
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after JEP Introduction in house style (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified JEP papers by method × topic, with a sibling-journal guard
 
@@ -145,7 +146,7 @@ belong *before* schools are recruited.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editor, exact word/abstract limits, transparency wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editor, exact word/abstract limits, transparency wording) — verify on the official page; unverified items are marked 需复核 in the source map
 - It does not decide whether your finding is educationally important and rigorous enough — that is the researcher's call
 
 ---
@@ -167,7 +168,7 @@ belong *before* schools are recruited.
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — Index of journal-specific skill packs
 - [Journal of Educational Psychology (APA)](https://www.apa.org/pubs/journals/edu) — owner, aims/scope, submission guidelines
-- [APA Journal Article Reporting Standards (JARS)](https://apastyle.apa.org/jars) — required reporting standards
+- [APA Journal Article Reporting Standards (JARS)](https://apastyle.apa.org/jars) — the reporting standards JEP asks authors to consult
 
 ---
 

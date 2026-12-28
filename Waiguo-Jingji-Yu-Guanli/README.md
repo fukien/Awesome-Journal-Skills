@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/foreign-economics-and-management/"><img src="../assets/covers/foreign-economics-and-management.png" alt="《外国经济与管理》封面" width="150" align="right"></a>
 
-> 引介国外经济与管理理论及实践的学术期刊。
+> 聚焦工商管理前沿与热点的管理类学术期刊，以综述性评论为主，兼收原创研究。
 
 | 期刊概览 | |
 |---|---|
@@ -14,7 +14,7 @@
 | **周期** | 月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
 | **官网** | [qks.sufe.edu.cn](https://qks.sufe.edu.cn/J/WJGL.html) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`foreign-economics-and-management`](../Chinese-SocialScience-Journal-Skills/skills/foreign-economics-and-management/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

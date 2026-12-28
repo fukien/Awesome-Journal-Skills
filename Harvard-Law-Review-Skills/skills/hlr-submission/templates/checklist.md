@@ -2,10 +2,10 @@
 
 Verify the *current* Harvard Law Review submission guidance — length, channel, fee, and expedite/
 seven-day policy — on the official submissions page before relying on any item below. Volatile specifics
-are marked **(检索于 2026-06；以官网为准)**. This list captures the durable structure of a near-final
+are marked **以官网为准** (page last read 2026-12-27 via its 2026-11-26 archive copy). This list captures the durable structure of a near-final
 law-review submission to HLR's **own electronic submission system** (peer journals use Scholastica/ExpressO).
 
-## 1. Manuscript readiness (HLR expects near-final)
+## 1. Manuscript readiness (near-final, by law-review convention)
 - [ ] Argument is complete — this is not a draft you plan to finish during editing
 - [ ] Introduction front-loads the problem, claim, contribution, and payoff (see `hlr-writing-style`)
 - [ ] Body follows doctrine → theory → prescription, each Part with one job (see `hlr-argument-structure`)
@@ -37,16 +37,21 @@ law-review submission to HLR's **own electronic submission system** (peer journa
 ## 5. Submission package (HLR's own submission system)
 - [ ] Manuscript file (Word) with footnotes prepared
 - [ ] Anonymized cover page kept separate from the manuscript body
-- [ ] Abstract written
+- [ ] Abstract written, if the form asks for one
 - [ ] CV / author information ready as the portal requires
-- [ ] Any fee confirmed on the live page — not assumed (检索于 2026-06；以官网为准)
+- [ ] AI-drafted text (if any) disclosed in a **separate document**: tool + how it was used; search-style
+      research and copy-editing need no disclosure
+- [ ] Empirical work: replication package (data, code, calculations, read-me) ready to send on request;
+      if data cannot be shared, HLR's waiver form attached to the initial submission
+- [ ] Any fee confirmed in the portal — the submissions page mentions none (以官网为准)
 
 ## 6. Placement & timing
 - [ ] Submission set tiered: reach (incl. HLR) / match / floor (see `hlr-placement-strategy`)
-- [ ] Submitting early in a season (Feb-Mar main window or smaller Aug window)
+- [ ] Peer-journal wave early in a season (Feb-Mar main or smaller Aug window); HLR states no best time
+- [ ] If HLR is the first choice: submitted there at least two weeks before other journals
 - [ ] Wave plan decided (broad at once, or core-then-widen)
 - [ ] Expedite mechanics understood: expedite only with an offer in hand
-- [ ] Seven-day decision window and offer deadlines will be tracked (检索于 2026-06；以官网为准)
+- [ ] Seven-day decision window and offer deadlines will be tracked (检索于 2026-12-27；以官网为准)
 
 ## 7. Final pass
 - [ ] Original, unpublished work; no overlapping commitment

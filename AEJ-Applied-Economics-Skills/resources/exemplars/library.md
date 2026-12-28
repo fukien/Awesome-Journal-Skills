@@ -1,6 +1,7 @@
 # AEJ: Applied Exemplars Library (method × topic)
 
-> **Verified via web search, access date 2026-06.** Every paper below was checked to confirm it actually
+> **Verified via web search, access date 2026-06; citations and method notes rechecked against the DOI
+> records and abstracts on 2026-12-28.** Every paper below was checked to confirm it actually
 > appeared in the ***American Economic Journal: Applied Economics*** (the American Economic Association's
 > quarterly applied-micro journal) and carries a **`10.1257/app.` DOI stem** — the marker that confirms
 > AEJ: Applied specifically. Year, volume(issue), and pages were read off the AEA article pages. Papers without
@@ -41,7 +42,8 @@ persuasion ([`aeja-tables-figures`](../../skills/aeja-tables-figures/SKILL.md)).
 - **Banerjee, Abhijit, Esther Duflo, Rachel Glennerster & Cynthia Kinnan, "The Miracle of Microfinance? Evidence from a Randomized Evaluation," AEJ: Applied 2015, 7(1):22–53.**
   Verified: `aeaweb.org/articles?id=10.1257/app.20130533` (DOI `10.1257/app.20130533`).
   - **Why it is an exemplar:** a large randomized rollout of group lending answers a first-order development
-    question — does microcredit transform poor households? — with an ITT design and pre-specified outcomes.
+    question — does microcredit transform poor households? — by comparing
+    neighborhoods randomly assigned to a lender with control neighborhoods (ITT).
     The contribution is a credibly identified *answer*, not a new estimator. Routes to
     [`../../skills/aeja-identification/SKILL.md`](../../skills/aeja-identification/SKILL.md) Path A (RCT).
   - **Self-check:** does your RCT have a pre-specified estimand and an honest verdict, even when the headline
@@ -58,17 +60,17 @@ persuasion ([`aeja-tables-figures`](../../skills/aeja-tables-figures/SKILL.md)).
   - **Self-check:** is your experiment designed to isolate one economic mechanism rather than just estimate a
     program's overall effect?
 
-### Regression discontinuity — health / early-childhood intervention
+### Quasi-experiment — health / early-childhood intervention
 
 - **Billings, Stephen B. & Kevin T. Schnepel, "Life after Lead: Effects of Early Interventions for Children Exposed to Lead," AEJ: Applied 2018, 10(3):315–344.**
   Verified: `aeaweb.org/articles?id=10.1257/app.20160056` (DOI `10.1257/app.20160056`).
-  - **Why it is an exemplar:** uses a blood-lead-test eligibility threshold as a regression-discontinuity
-    cutoff to identify the causal effect of early intervention on children's later outcomes — a clean RD on a
-    policy-relevant population. Connects to
-    [`../../skills/aeja-identification/SKILL.md`](../../skills/aeja-identification/SKILL.md) Path C
-    (density/bandwidth/bias-corrected CIs) and [`../code/stata/05_rdd.do`](../code/stata/05_rdd.do).
-  - **Self-check:** is your RD cutoff genuinely as-good-as-random near the threshold, with a manipulation
-    (density) test and bandwidth sensitivity shown?
+  - **Why it is an exemplar:** uses linked administrative data to compare children who are similar on observables
+    but differ in eligibility for intervention because of their blood-lead test results, and estimates the
+    long-term effect of early intervention on a policy-relevant population. The abstract does not call this a
+    regression discontinuity. Connects to
+    [`../../skills/aeja-identification/SKILL.md`](../../skills/aeja-identification/SKILL.md).
+  - **Self-check:** is your comparison group convincingly similar to the treated group, and is the reason only one
+    of them became eligible plausibly unrelated to later outcomes?
 
 ### Quasi-experiment / difference-in-differences — health spillovers
 
@@ -94,12 +96,13 @@ persuasion ([`aeja-tables-figures`](../../skills/aeja-tables-figures/SKILL.md)).
   - **Self-check:** if your finding is a null, is the measurement precise enough that the null is informative
     rather than under-powered?
 
-### Field experiment — public economics / firms & labor
+### Quasi-experiment / difference-in-differences — public economics / firms & labor
 
 - **Harju, Jarkko, Simon Jäger & Benjamin Schoefer, "Voice at Work," AEJ: Applied 2025, 17(3):271–309.**
   Verified: `aeaweb.org/articles?id=10.1257/app.20220451` (DOI `10.1257/app.20220451`).
-  - **Why it is an exemplar:** studies how worker representation institutions affect labor-market outcomes
-    using credible variation — a public/labor question with broad applied-micro appeal.
+  - **Why it is an exemplar:** uses the 1991 introduction of a right to worker representation in Finnish firms
+    with at least 150 employees, in a difference-in-differences design, to study productivity, job quality,
+    and separations — a labor question with broad applied-micro appeal.
   - **Self-check:** does your institutional-variation design rule out the obvious confound that institutions
     are chosen by the firms/workers they affect?
 
@@ -111,10 +114,10 @@ persuasion ([`aeja-tables-figures`](../../skills/aeja-tables-figures/SKILL.md)).
 | --- | --- | --- | --- | --- |
 | Microfinance & development | Banerjee, Duflo, Glennerster & Kinnan, "Miracle of Microfinance?" | 2015, 7(1) | RCT (ITT) | 10.1257/app.20130533 |
 | Health insurance / selection | Fischer, Frölich & Landmann, "Adverse Selection... Pakistan" | 2023, 15(3) | RCT (mechanism separation) | 10.1257/app.20200639 |
-| Early-childhood health policy | Billings & Schnepel, "Life after Lead" | 2018, 10(3) | Regression discontinuity | 10.1257/app.20160056 |
+| Early-childhood health policy | Billings & Schnepel, "Life after Lead" | 2018, 10(3) | Quasi-experiment (eligibility by test results) | 10.1257/app.20160056 |
 | Vaccine direct/indirect effects | Freedman, Sacks, Simon & Wing, "Direct and Indirect Effects of Vaccines" | 2026, 18(1) | Quasi-experiment / DiD | 10.1257/app.20230717 |
 | Unemployment & human capital | Cohen, Johnston & Lindner, "Skill Depreciation during Unemployment" | 2025, 17(3) | Panel data / measurement | 10.1257/app.20230195 |
-| Worker voice / labor institutions | Harju, Jäger & Schoefer, "Voice at Work" | 2025, 17(3) | Field/quasi-experiment | 10.1257/app.20220451 |
+| Worker voice / labor institutions | Harju, Jäger & Schoefer, "Voice at Work" | 2025, 17(3) | Quasi-experiment / DiD | 10.1257/app.20220451 |
 
 ---
 
@@ -129,8 +132,9 @@ To keep the list zero-hallucination, the following were **excluded** after check
 - **Bharadwaj, Løken & Neilson, "Early Life Health Interventions and Academic Achievement" (2013)** — a
   well-known VLBW regression-discontinuity paper, but it appeared in the ***American Economic Review***
   (103(5):1862–1891, `10.1257/aer…`), **not AEJ: Applied**. The `aer` stem is the tell.
-- **Duflo & Hanna (teacher-absence camera-monitoring) and Jensen (mobile phones and fish-market price
-  dispersion)** — frequently cited development/field-experiment papers, but both were published in the
+- **Duflo, Hanna & Ryan, "Incentives Work: Getting Teachers to Come to School" (2012) and Jensen (mobile
+  phones and fish-market price dispersion)** — frequently cited development papers, but the first appeared in
+  the ***American Economic Review*** (102(4):1241–1278, `10.1257/aer.102.4.1241`) and the second in the
   ***Quarterly Journal of Economics***, **not AEJ: Applied**. Excluded to avoid misattribution.
 - Several recent AEJ: Applied papers surfaced via indexing pages but were left off until their AEA article
   page and `10.1257/app.` DOI are checked to the same standard.

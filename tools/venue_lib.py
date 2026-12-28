@@ -51,6 +51,9 @@ BUNDLES = {
 
 # Chinese-language depth packs.
 CHINA = {
+    "China-Journal-of-Econometrics-Skills",
+    "Statistical-Research-Skills",
+    "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills",
     "Economic-Research-Journal-Skills", "Journal-of-Management-World-Skills",
     "China-Industrial-Economics-Skills", "China-Economic-Quarterly-Skills",
     "China-Rural-Economy-Skills", "Chinese-Public-Administration-Skills",
@@ -60,9 +63,23 @@ CHINA = {
     "Journal-of-World-Economy-Skills", "Nankai-Business-Review-Skills",
     "Social-Sciences-in-China-Skills", "Sociological-Studies-Skills",
     "Accounting-Research-Skills",
+    "Finance-and-Trade-Economics-Skills", "Chinese-Journal-of-Management-Science-Skills",
+    "Journal-of-Systems-Engineering-Skills",
+    # Computer science
+    "Acta-Automatica-Sinica-Skills", "Acta-Electronica-Sinica-Skills",
+    "Chinese-Journal-of-Computers-Skills", "Computer-Science-Journal-Skills",
+    "Journal-of-CAD-and-Computer-Graphics-Skills",
+    "Journal-of-Computer-Research-and-Development-Skills", "Journal-of-Software-Skills",
+    "Journal-on-Communications-Skills",
+    "Pattern-Recognition-and-Artificial-Intelligence-Skills",
+    "Scientia-Sinica-Informationis-Skills",
 }
 
-# Indicative tier for well-known flagships (approximate; not a ranking claim).
+# The folder name is the display name, except where the journal calls itself otherwise.
+DISPLAY_NAMES = {"China-Rural-Economy-Skills": "Chinese Rural Economy"}
+
+# Indicative tier for well-known flagships (approximate; not a ranking claim). Keyed by pack
+# directory, or by venue_id where the venue's index row is a profile inside a bundle.
 TIER = {
     "Quarterly-Journal-of-Economics-Skills": "top-5 econ",
     "Journal-of-Political-Economy-Skills": "top-5 econ",
@@ -82,7 +99,7 @@ TIER = {
     "Academy-of-Management-Review-Skills": "FT50 / UTD24",
     "Administrative-Science-Quarterly-Skills": "FT50 / UTD24",
     "Strategic-Management-Journal-Skills": "FT50 / UTD24",
-    "American-Economic-Review-Skills": "top-5 econ",
+    "american-economic-review": "top-5 econ",
     "American-Political-Science-Review-Skills": "top-3 polisci",
     "American-Journal-of-Political-Science-Skills": "top-3 polisci",
     "American-Sociological-Review-Skills": "top-3 sociology",
@@ -92,7 +109,16 @@ TIER = {
     "Economic-Research-Journal-Skills": "中文经济学顶刊",
     "Journal-of-Management-World-Skills": "中文管理顶刊",
     "Social-Sciences-in-China-Skills": "中文综合顶刊",
+    "nature": "flagship multidisciplinary", "Science-Skills": "flagship multidisciplinary",
+    "Lancet-Skills": "flagship medicine", "NEJM-Skills": "flagship medicine",
+    "JAMA-Skills": "flagship medicine", "the-bmj": "flagship medicine",
 }
+
+# Depth packs whose venue left the FT50 in the Financial Times' April 2026 revision (Journal
+# of Business Ethics left too, but has no pack). Any FT50 claim left in such a pack is out of
+# date, so ``depth_scope_text`` drops it. The venues that joined (Academy of Management Annals,
+# American Sociological Review, Psychological Science) need no table: their packs say so.
+FT50_REMOVED_2026 = {"Human-Relations-Skills", "Organization-Studies-Skills"}
 
 # Theory / review / qualitative-leaning venues (lane != empirical).
 THEORY = {
@@ -217,6 +243,32 @@ CONFERENCE_ALIASES: dict[str, tuple[str, ...]] = {
     "USENIX-Security-Skills": ("USENIX Security", "USENIX Sec"),
 }
 
+# Names an author types that the title area of the venue's own pack does not state, or
+# states in a form `venue_aliases` does not read. Keyed like TIER.
+STATED_ALIASES: dict[str, tuple[str, ...]] = {
+    "NeurIPS-Skills": ("NIPS",),
+    "AEJ-Applied-Economics-Skills": ("AEJ: Applied",),
+    "AEJ-Economic-Policy-Skills": ("AEJ: Policy",),
+    "AEJ-Macroeconomics-Skills": ("AEJ: Macro",),
+    "AEJ-Microeconomics-Skills": ("AEJ: Micro",),
+    "AER-Insights-Skills": ("American Economic Review: Insights", "AERI"),
+    "Annals-of-the-American-Association-of-Geographers-Skills": ("Annals of the AAG",),
+    "British-Journal-of-Political-Science-Skills": ("BJPS",),
+    "Governance-Journal-Skills": ("Governance",),
+    "Language-Linguistic-Society-Skills": ("Language",),
+    "MIS-Quarterly-Skills": ("MISQ", "Management Information Systems Quarterly"),
+    "Manufacturing-and-Service-Operations-Management-Skills": ("MSOM",),
+    "NEJM-Skills": ("New England Journal of Medicine",),
+    "Review-of-Accounting-Studies-Skills": ("RAST",),
+    "Review-of-Economic-Studies-Skills": ("REStud",),
+    "journal-of-the-acm": ("JACM",),
+    "the-astrophysical-journal": ("ApJ",),
+    "the-astrophysical-journal-letters": ("ApJL",),
+    "ieee-automatic-speech-recognition-and-understanding-workshop": (
+        "ASRU", "IEEE ASRU", "ASLI", "IEEE ASLI"),
+    "ieee-spoken-language-technology-workshop": ("SLT", "IEEE SLT", "ASLI", "IEEE ASLI"),
+}
+
 
 NON_EMPIRICAL_DISCIPLINES = {
     "philosophy", "history", "art-history", "humanities/literature", "humanities/theory",
@@ -254,6 +306,9 @@ def uses_econometric_execution(discipline: str) -> bool:
 # claims Marketing Science, Organization Science and Psychological Science; as a whole
 # name it claims the journal it was written for.
 DISC_EXACT: dict[str, str] = {
+    "China-Journal-of-Econometrics-Skills": "econometrics/methods",
+    "Statistical-Research-Skills": "statistics",
+    "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills": "information-science",
     "Science-Skills": "natural-science",
 }
 
@@ -434,6 +489,9 @@ RANKING_PATTERNS: list[tuple[str, str]] = [
     (r"top[-\s]?5\b", "top-5"),
 ]
 
+_CLAUSE = re.compile(r"[。；;\n|]")
+_NOT_LISTED = re.compile(r"未(?:被|列入|收录|见|进入|核)|不在|不是|没有|并非|待核|\bnot (?:in|listed|a)\b", re.I)
+
 _WORD = re.compile(r"[a-z][a-z\-]{2,}")
 _CJK_RUN = re.compile(r"[一-鿿]{2,}")
 
@@ -575,6 +633,7 @@ def strip_frontmatter(skill_md: str) -> str:
     return re.sub(r"^---\n.*?\n---\n", "", skill_md, flags=re.S)
 
 
+_CJK = re.compile(r"[一-鿿]")
 _BRACKET_CJK = re.compile(r"《([^》]{2,40})》")
 _LONG_NAME_ACRONYM = re.compile(
     r"([A-Z][A-Za-z0-9&'’\-]*(?:\s+[A-Za-z0-9&'’\-]+){2,9})\s*[(（]([A-Za-z][A-Za-z0-9&\-]{1,12})[)）]"
@@ -605,6 +664,38 @@ def acronym_fits(acronym: str, name: str) -> bool:
     return i == len(letters)
 
 
+_ORGANISER_ACRONYM = re.compile(r"(?:ACM|IEEE|USENIX)\s+([A-Za-z]*[A-Z][A-Za-z]*[A-Z][A-Za-z]*)")
+
+
+def bare_name(name: str) -> str:
+    """A venue name without its article and, before a bare acronym, without its organiser.
+
+    "The Lancet" is Lancet and "ACM MobiCom" is MobiCom, but the organiser stays in "ACM
+    Transactions on X": there it is what tells the journal from "IEEE Transactions on X".
+    """
+    name = re.sub(r"^(?:formerly\s+)?(?:the\s+)?", "", name.strip(), flags=re.I)
+    m = _ORGANISER_ACRONYM.fullmatch(name)
+    return m.group(1) if m else name
+
+
+def long_acronym_fits(acronym: str, name: str) -> bool:
+    """Does `acronym` abbreviate `name` with letters from inside its words?
+
+    RecSys, NeurIPS, AISTATS and AAMAS do; `acronym_fits` reads initials only. Five letters
+    in order is strong evidence, three (a society's "ASA") would be coincidence.
+    """
+    letters = normalize_identity(acronym)
+    if len(letters) < 5 or not letters.isascii():
+        return False
+    words = re.findall(r"[a-z0-9]+", name.lower())
+    for start, word in enumerate(words):
+        if word[0] == letters[0]:
+            rest = iter("".join(words[start:]))
+            if all(letter in rest for letter in letters):
+                return True
+    return False
+
+
 def identity_keys(title_snippet: str, display_name: str, venue_id: str) -> set[str]:
     """Names by which a venue can be recognised across the depth/breadth tiers.
 
@@ -614,7 +705,8 @@ def identity_keys(title_snippet: str, display_name: str, venue_id: str) -> set[s
     Only the *title area* of a pack is scanned — scanning whole bodies would pull in
     every venue the pack merely discusses.
     """
-    keys = {normalize_identity(venue_id), normalize_identity(display_name)}
+    keys = {normalize_identity(venue_id), normalize_identity(display_name),
+            normalize_identity(bare_name(display_name))}
     long_names = [display_name]
     for name in _BRACKET_CJK.findall(title_snippet):
         keys.add(normalize_identity(name))
@@ -628,19 +720,167 @@ def identity_keys(title_snippet: str, display_name: str, venue_id: str) -> set[s
     for name in _PAREN_NAME.findall(title_snippet):
         if not re.search(r"[A-Za-z一-鿿]", name) or "," in name:
             continue
+        # "Chem (Cell Press)" names a publisher, not the journal. A multi-word
+        # parenthetical is an alias when it translates (one side is Chinese) or repeats
+        # a word of the name: "USENIX Security Symposium (USENIX Security)". It is also
+        # one when the display name is itself an acronym: "MLSys (Conference on ...)".
+        if " " in name and not (
+            _CJK.search(name)
+            or any(_CJK.search(n) for n in long_names)
+            or len(re.findall(r"[A-Z]", display_name)) >= 2 and " " not in display_name
+            or {w.lower() for w in re.findall(r"[A-Za-z]+", name)}
+            & {w.lower() for n in long_names for w in re.findall(r"[A-Za-z]+", n)}
+        ):
+            continue
         # a bare parenthetical acronym must abbreviate one of the venue's own names
         if len(name) <= 12 and " " not in name:
-            if not any(acronym_fits(name, n) for n in long_names):
+            if not any(acronym_fits(name, n) or long_acronym_fits(name, n)
+                       for n in long_names):
                 continue
         keys.add(normalize_identity(name))
+        keys.add(normalize_identity(bare_name(name)))
     return {k for k in keys if len(k) >= 3}
 
 
+def name_key(name: str) -> str:
+    """How an exact-name lookup compares names: case, punctuation, "the" and "&" aside."""
+    return normalize_identity(re.sub(r"^\s*the\s+", "", name, flags=re.I).replace("&", " and "))
+
+
+_ORGANISED = re.compile(r"(?:ACM|IEEE)\b")
+_EVENT = re.compile(r"\b(?:Conference|Symposium|Workshop)\b")
+
+
+def short_names(parenthesis: str) -> list[str]:
+    """The names in the parenthesis behind a conference's or an IEEE/ACM journal's name.
+
+    ``(HCOMP, formerly AAAI Conference on Human Computation and Crowdsourcing)`` holds
+    two. These acronyms often skip the organiser or most of the words (LICS, SC, TREC,
+    TPAMI), so no letter test is applied: the place alone says what they are. A clause
+    that is neither short nor an event's name ("governed by EurAI") is a remark.
+    """
+    out = []
+    for clause in re.split(r"\s*,\s*(?=(?!and\b)[a-z]|(?:[A-Z]+ )?[A-Z]+$)", parenthesis.strip()):
+        clause = re.sub(r"^(?:formerly|officially)\s+", "", clause)
+        clause = re.sub(r"^the\s+", "", clause, flags=re.I)
+        if re.match(r"[A-Z0-9*]", clause) and (
+                _EVENT.search(clause) or len(clause.split()) <= 2 and "," not in clause):
+            out.append(clause)
+    return out
+
+
+def venue_aliases(title_snippet: str, display_name: str, conference: bool = False) -> list[str]:
+    """The venue's other names: its Chinese or English title and its acronym.
+
+    Narrower than `identity_keys`, which may over-collect because a stray key there meets
+    no other venue. A stray alias here answers a lookup with the wrong venue, so a
+    parenthesis is read only right behind one of the venue's own names (a society's
+    "(ASA)" follows the society's name), and only its acronym or its translation is kept.
+    """
+    names = [display_name]
+    translated = False
+    # 《上海财经大学学报（哲学社会科学版）》 is asked for without its edition, and 《现代财经
+    # （天津财经大学学报）》 without its subtitle, but 经济学（季刊） is not "economics".
+    edition = re.fullmatch(r"([^（(]+)[（(][^（()）]{4,}[)）]", display_name)
+    if edition and _CJK.search(display_name):
+        names.append(edition.group(1))
+    own = _BRACKET_CJK.search(title_snippet)
+    if own and not _CJK.search(display_name):
+        names.append(own.group(1))
+    # `own_name_clause` may have cut the snippet inside a parenthesis, so none need close.
+    for m in re.finditer(r"[(（]([^()（）\n—–]{2,120})", title_snippet):
+        before = name_key(title_snippet[:m.start()])
+        if not any(before.endswith(name_key(n)) for n in names):
+            continue
+        if conference or _ORGANISED.match(display_name):
+            names += [n for n in short_names(m.group(1)) if len(name_key(n)) >= 2]
+        in_chinese = any(before.endswith(name_key(n)) for n in names if _CJK.search(n))
+        for part in re.split(r"\s*[,;，；]\s*", m.group(1).strip()):
+            part = re.sub(r"^the\s+", "", part, flags=re.I)
+            if re.fullmatch(r"[A-Za-z&]*[A-Z][A-Za-z&]*[A-Z][A-Za-z&]*", part):
+                fits = any(part[0].lower() in (n[0].lower(), name_key(n)[:1])
+                           and (acronym_fits(part, n) or long_acronym_fits(part, n))
+                           for n in names)
+            elif re.search(r"[A-Z]", part) and len(re.findall(r"[A-Za-z]+", part)) >= 2:
+                # "(Journal of Sports Research, Nanjing Sport Institute)": title, then publisher
+                title = in_chinese and not translated and not _CJK.search(part)
+                translated = translated or title
+                fits = title or acronym_fits(display_name, part)
+            else:
+                fits = False
+            if fits:
+                names.append(part)
+    return unique_names(names[1:], display_name)
+
+
+def unique_names(names: list[str], *known: str) -> list[str]:
+    """`names` without repeats and without the ones `known` already answers for."""
+    seen = {name_key(n) for n in known} | {""}
+    out = []
+    for name in names:
+        if name_key(name) not in seen:
+            seen.add(name_key(name))
+            out.append(name)
+    return out
+
+
+# Words too common in venue names to show that two names mean the same venue.
+_GENERIC_NAME_WORDS = frozenset(
+    "a an and of the on in for with to journal journals review reviews annual quarterly "
+    "letters bulletin transactions proceedings conference symposium workshop meeting "
+    "international national american european chinese acm ieee usenix association society "
+    "academy research science sciences studies".split()
+)
+
+
+def venue_long_names(title_snippet: str, display_name: str) -> list[str]:
+    """The venue's spelled-out Latin names: its display name and any "Long Name (LN)"."""
+    names = ([display_name] if len(re.findall(r"[A-Za-z]+", bare_name(display_name))) >= 2
+             else [])
+    for long_name, acronym in _LONG_NAME_ACRONYM.findall(title_snippet):
+        if acronym_fits(acronym, long_name):
+            names.append(long_name)
+    return names
+
+
+def only_acronym_in_common(shared: set[str], names_a: list[str], names_b: list[str]) -> bool:
+    """True when two venues share an acronym and nothing else in their names.
+
+    JFM is the Journal of Fluid Mechanics and the Journal of Financial Markets; GEB and
+    JAMS collide the same way. Unless both venues spell their name out, the acronym is
+    all there is to go on, and they are taken to be one venue.
+    """
+    if not names_a or not names_b:
+        return False
+    if any(len(key) > 8 or not key.isascii() for key in shared):
+        return False
+
+    def words(names: list[str]) -> set[str]:
+        return {w for n in names for w in re.findall(r"[a-z]+", n.lower())
+                if len(w) > 2 and w not in _GENERIC_NAME_WORDS}
+
+    a, b = words(names_a), words(names_b)
+    return bool(a) and bool(b) and not a & b
+
+
 def ranking_labels(text: str) -> list[str]:
-    """Extract indexing/ranking labels the pack itself asserts. Never inferred."""
+    """Extract indexing/ranking labels the pack itself asserts. Never inferred.
+
+    A clause that says a journal is *not* in CSSCI is no claim, and the extended edition
+    (扩展版) is a different list from the source journals, so it gets a label of its own.
+    """
     found: list[str] = []
     for pattern, label in RANKING_PATTERNS:
-        if re.search(pattern, text) and label not in found:
+        if label == "CSSCI":
+            clauses = [c for c in _CLAUSE.split(text)
+                       if re.search(pattern, c) and not _NOT_LISTED.search(c)]
+            if any(re.search(r"扩展版|extended edition", c) for c in clauses):
+                label = "CSSCI 扩展版"
+            elif not clauses:
+                continue
+        elif not re.search(pattern, text):
+            continue
+        if label not in found:
             found.append(label)
     return found
 
@@ -685,7 +925,10 @@ def depth_scope_text(pack: Path) -> str:
         m = re.search(r"##\s*Aims[^\n]*\n(.*?)(?=\n##\s|\Z)", text, re.S | re.I)
         if m:
             parts.append(m.group(1)[:SCOPE_CHARS_AIMS])
-    return "\n".join(p for p in parts if p)
+    scope = "\n".join(p for p in parts if p)
+    if pack.name in FT50_REMOVED_2026:
+        scope = re.sub(r"\bFT-?\s?50\b", "FT", scope)
+    return scope
 
 
 def breadth_scope_text(skill_path: Path) -> str:
@@ -842,22 +1085,43 @@ def candidate_terms(text: str) -> Counter:
     return counts
 
 
-def _redundant(term: str, picked: list[str]) -> bool:
-    """True when `term` adds nothing over an already-picked term.
+def _substrings(text: str) -> set[str]:
+    return {text[i:j] for i in range(len(text)) for j in range(i + 1, len(text) + 1)}
+
+
+class PickedTerms:
+    """The terms already picked for one venue, indexed so overlap is a set lookup.
 
     Latin terms overlap by whole word ('natural experiment' subsumes 'experiment');
     CJK n-grams overlap by substring, since the over-generated grams of one phrase
     would otherwise fill the whole keyword slate.
     """
-    for other in picked:
-        if term == other:
+
+    def __init__(self, terms: tuple | list = ()):
+        self.order: list[str] = []
+        self._terms: set[str] = set()
+        self._words: set[str] = set()       # every word of every picked term
+        self._cjk: set[str] = set()
+        self._cjk_parts: set[str] = set()   # every substring of every picked CJK term
+        for term in terms:
+            self.add(term)
+
+    def add(self, term: str) -> None:
+        self.order.append(term)
+        self._terms.add(term)
+        self._words.update(term.split())
+        if _CJK_RUN.fullmatch(term):
+            self._cjk.add(term)
+            self._cjk_parts |= _substrings(term)
+
+    def covers(self, term: str) -> bool:
+        """True when `term` adds nothing over an already-picked term."""
+        if term in self._terms or term in self._words:
             return True
-        if _CJK_RUN.fullmatch(term) and _CJK_RUN.fullmatch(other):
-            if term in other or other in term:
-                return True
-        elif term in other.split() or other in term.split():
+        if any(word in self._terms for word in term.split()):
             return True
-    return False
+        return bool(_CJK_RUN.fullmatch(term)) and (
+            term in self._cjk_parts or not self._cjk.isdisjoint(_substrings(term)))
 
 
 DF_CEILING = 0.35  # a term in >35% of venues cannot separate them
@@ -907,12 +1171,12 @@ def derive_keywords(docs: dict[str, str], top_n: int = 300) -> dict[str, list[st
                 score *= 1 + 0.25 * (len(term) - 2)
             scored.append((score, term))
         scored.sort(key=lambda x: (-x[0], x[1]))
-        picked: list[str] = []
+        picked = PickedTerms()
         for _, term in scored:
-            if _redundant(term, picked):
+            if picked.covers(term):
                 continue
-            picked.append(term)
-            if len(picked) >= top_n:
+            picked.add(term)
+            if len(picked.order) >= top_n:
                 break
-        out[vid] = picked
+        out[vid] = picked.order
     return out

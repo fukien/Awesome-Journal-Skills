@@ -21,14 +21,17 @@ venue-fit aids, not clinical advice, and are not paper exemplars.
 - Registration and the matching checklist are prerequisites, re-checked on live
   official sources before any venue decision.
 
-## Review Venues Are Invited
+## Review Venues: Mostly Invited, Proposals Possible
 
-- `nature-reviews-clinical-oncology` is invited-review-only; route uninvited
-  primary studies elsewhere.
+- `nature-reviews-clinical-oncology` invites most of its articles but considers
+  synopsis proposals for Review-type and Comment-type articles.
+- It does not publish original research, case studies, systematic reviews, or
+  meta-analyses; route those elsewhere.
 
 ## Society-Pair Routing
 
 - Nephrology pairs `journal-of-the-american-society-of-nephrology` with
-  `kidney-international`; choose by audience and study type.
+  `kidney-international`; choose by society readership and named sections, since both
+  take basic and clinical work.
 - Hepatology pairs `journal-of-hepatology` with `hepatology` the same way.
 - These choices are venue fit only and never substitute for clinical judgment.

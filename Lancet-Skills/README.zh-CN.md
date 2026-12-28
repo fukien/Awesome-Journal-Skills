@@ -23,11 +23,11 @@
 
 | 维度        | The Lancet 要求                                              | 隐含含义                                       |
 |-----------|-----------------------------------------------------------|--------------------------------------------|
-| 编辑底线     | 临床/公共卫生重要、**全球相关**、能改变实践或政策、关注公平          | 选题窄或局限于单一地区的稿件**多数不送审、直接拒稿**     |
+| 编辑底线     | 临床/公共卫生重要、**全球相关**、能改变实践或政策、关注公平          | 许多稿件**仅经编辑部内部评估即被拒**，选题窄或局限于单一地区的稿件风险最高     |
 | 试验注册     | **前瞻性**注册（入组前完成）为强制要求；注册号须写入摘要              | 回顾性注册的试验可能不被受理                       |
 | 报告规范     | 经 EQUATOR 套用 CONSORT / STROBE / PRISMA，并附**流程图**       | RCT 没有 CONSORT 流程图即未准备好投稿              |
 | Research in context | **必备的三段式面板**，且基于有据可查的系统检索             | 没有系统检索的面板=非系统综述，露怯               |
-| 摘要        | 结构化、≤ ~300 词，标题为 **Background / Methods / Findings / Interpretation / Funding** | 用 "Results / Conclusions" 不合体例           |
+| 摘要        | 结构化、≤300 词，标题为 **Background / Methods / Findings / Interpretation / Funding** | 用 "Results / Conclusions" 不合体例           |
 | 声明        | **利益声明** + **资助来源作用** + 数据共享声明                   | 缺少资助作用/数据共享声明会卡投稿                  |
 | 公平性报告   | 视情况套用 **SAGER** 性别 + 种族/族裔 + PROGRESS-Plus           | 不按性别分层报告会被点名                          |
 | 过度声称     | 语气审慎；不得超出研究设计下结论                                  | 结论不得超出证据                                |
@@ -124,10 +124,10 @@ lancet-rebuttal            （送审之后——含统计审稿人）
 
 | 维度      | The Lancet                          | NEJM                  | JAMA                | BMJ                   |
 |---------|-------------------------------------|-----------------------|---------------------|-----------------------|
-| 侧重      | 全球健康、公平、公共卫生、政策            | 临床权威、偏美国        | 临床 + 卫生政策       | 通科、循证、患者参与     |
+| 侧重      | 全球健康、公平、公共卫生、政策            | 临床上有定论的试验      | 临床 + 卫生政策       | 通科、循证、患者参与     |
 | 标志件     | **Research in context** 面板（系统检索） | 无对应物              | 结构化摘要            | "What this paper adds" 框 |
 | 摘要标题   | Findings / Interpretation（非 Results / Conclusions） | Conclusions   | Conclusions         | Conclusions           |
-| 风格      | 国际化、明确的倡导声音                   | 保守                  | 偏方法学              | 开放获取、循证导向       |
+| 风格      | 国际化、明确的倡导声音                   | 简练、平实            | 偏方法学              | 开放获取、循证导向       |
 | 何时切换    | —                                   | 权威 RCT、无公平视角    | 统计/政策契合更强      | 患者参与角度更强         |
 
 Science 见 [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills)。柳叶刀系列内，可经 `lancet-fit` 考虑 *Lancet Global Health*、*Lancet Public Health*、各专科刊或 *EClinicalMedicine*。

@@ -15,13 +15,13 @@ Agent skill stack for manuscripts targeted at **《财经研究》 (Journal of F
 
 This repository is opinionated. It is **not** a generic Chinese-economics writing toolbox. It is a **Journal-of-Finance-and-Economics-specific** stack covering topic selection with theoretical grounding, bilingual literature review, modern quasi-experimental identification, mechanism / heterogeneity analysis, CSSCI house style, policy implications, submission preflight, and double-blind R&R rebuttals.
 
-> Accuracy note: word limits, fees, editorial board, and impact metrics change over time. This stack encodes the journal's **durable norms**; always verify current numbers against the official 投稿须知 (Author Guidelines) before you submit.
+> Accuracy note: the current official rules (15,000–25,000 characters, abstract within 500, 3–6 keywords, double-blind, no review or page fees, a warranty that the paper is not AIGC text) and their check dates are in [`resources/official-source-map.md`](resources/official-source-map.md). Re-open the official 投稿指南 before you submit.
 
 ---
 
 ## Why a Separate Journal-of-Finance-and-Economics Skill Stack?
 
-《财经研究》 imposes constraints that differ materially from AER / AEJ / top finance journals, and even from a pure-economics CSSCI journal:
+《财经研究》 differs materially from AER / AEJ / top finance journals, and even from a pure-economics CSSCI journal. Only the abstract row below is an official rule as written; the guide also requires a literature review and a statement of theoretical and practical significance, but every other specific here is this pack's reading of what the journal publishes:
 
 | Constraint                | Journal of Finance and Economics                          | Implication                                                |
 |---------------------------|------------------------------------------------------------|------------------------------------------------------------|
@@ -34,7 +34,7 @@ This repository is opinionated. It is **not** a generic Chinese-economics writin
 | Heterogeneity             | Strongly preferred                                         | Often requested in R&R if missing                          |
 | Policy implications       | Mandatory; framed as "significance" rather than "actions"  | Different from 《管理世界》 actionable-policy style         |
 | Data                      | Authoritative micro data named explicitly (CSMAR / Wind / CNRDS / 工企 / 海关 / CFPS) | "Public sources" wording is a red flag |
-| Abstract                  | Structured Chinese abstract + aligned English abstract     | "What we do + what we find" first, then significance       |
+| Abstract                  | Chinese abstract within 500 characters + aligned English abstract | "What we do + what we find" first, then significance       |
 
 Generic "scientific writing" or "economics writing" skill packs do not address these constraints.
 
@@ -119,7 +119,7 @@ cfe-rebuttal
 ### Resources
 
 - [`skills/cfe-submission/templates/manuscript_template.md`](skills/cfe-submission/templates/manuscript_template.md) — Standard manuscript skeleton (abstract, variable table, references)
-- [`skills/cfe-submission/templates/checklist.md`](skills/cfe-submission/templates/checklist.md) — 8-section pre-submission self-check
+- [`skills/cfe-submission/templates/checklist.md`](skills/cfe-submission/templates/checklist.md) — 10-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — Chinese finance-and-economics data sources (CSMAR / Wind / CNRDS / 工企 / 海关 / CFPS) + Stata / Python / R packages
 
 ---

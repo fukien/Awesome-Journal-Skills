@@ -7,7 +7,7 @@
 # Worked Example: A *Criminology*-Style Introduction (before → after)
 
 This demonstrates the introduction arc the skills in this pack ask for. *Criminology* is the
-**interdisciplinary flagship of the American Society of Criminology** (Wiley), so the bar is a
+**interdisciplinary flagship of the American Society of Criminology**, so the bar is a
 **general criminological contribution** — a mechanism the field can reuse — not a dataset-specific
 correlation. The arc here follows `crim-writing-style` and `crim-theory-building`:
 
@@ -129,5 +129,5 @@ Mapped to the skill checklists:
   spelled on first use (`crim-writing-style`).
 
 > Next: benchmark against real, web-verified *Criminology* papers whose intros execute this
-> turning-point / mechanism-first arc, and see [`../code/`](../code/) for the within-person and
-> survival command chains referenced above.
+> turning-point / mechanism-first arc, and see [`../code/`](../code/) for the panel fixed-effects
+> and causal-design command chains (it holds no survival-model script).

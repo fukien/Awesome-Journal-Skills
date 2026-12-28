@@ -33,23 +33,24 @@ PDR 的约束不同于方法导向的人口学期刊或发展经济学期刊：
 | 范围       | **人口 ↔ 发展**——生育、死亡、迁移、老龄化、**环境**、政策                  | 论文须把人口过程与发展相连，而不仅仅使用人口数据   |
 | 偏好       | **广泛兴趣** + 明确贡献，含 **综述性/概念性论文**                          | 狭窄的估计、或无落点的纯框架都属不合范围           |
 | 方法       | 生命表、分解、事件史、APC、预测、因果——**并且** 概念性综合                 | 选用能回答"人口—发展"问题的方法                    |
-| 出版方/所有方 | **Wiley**（出版）/ **人口理事会**（所有）；创刊 **1975**                  | 经 **ScholarOne** 投稿；参考文献采用 APA 体例      |
+| 出版方/所有方 | **Wiley**（出版）/ **人口理事会**（所有）；创刊 **1975**                  | 经 **Wiley Research Exchange** 投稿（已不用 ScholarOne）；参考文献采用哈佛（作者-年份）体例 |
 | 评审模式   | **双向匿名**（≥2 名审稿人），先经编辑/委员会初筛，约 3 个月给出首次决定    | 删除全部合著者标识；审稿人与作者互相匿名           |
-| 投稿格式   | 首轮 **自由格式（Free Format）**——参考文献只需风格一致；修回时再套 APA    | 首轮不必过度排版，保持一致即可                     |
+| 投稿格式   | 首轮 **自由格式（Free Format）**——参考文献只需风格一致；录用后改为哈佛体例 | 首轮不必过度排版，保持一致即可                     |
 | 费用       | **无作者费用**——无投稿费，标准模式下 **无 APC**                            | 无需预算；若选 Online Open 可能另有 Wiley APC      |
 | 篇幅       | 研究论文通常 **约 8,000–10,000 词**；Notes & Commentary 较短              | 视为惯例；以官网作者页确认是否有硬性上限           |
 | 透明度     | **数据可得性声明** + 持久标识符；ORCID；可复现代码                         | PDR 不自设仓库——须自行存入 FAIR 仓库              |
 
-易变信息（现任主编、摘要/篇幅上限、投稿链接、费用/Online Open 选项、政策措辞）会变动——未直接核实的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记为 **待核实**。**请以官方期刊页面为准。**
+易变信息（现任主编、摘要/篇幅上限、投稿链接、费用/Online Open 选项、政策措辞）会变动——每项的来源、读取日期与访问方式见
+[`resources/official-source-map.md`](resources/official-source-map.md)。**请以官方期刊页面为准。**
 
 ### 文章类型
 
 - **Research Article（研究论文）**——完整原创研究或分量厚重的综述性论文；通常 **约 8,000–10,000 词**。
 - **Notes & Commentary（札记与评论）**——围绕当下人口议题的简短聚焦论证或回应。
 - **Data & Perspectives（数据与视角）**——新数据集、指标或对人口统计的新解读。
-- **Archives（档案）**——带框架解读的档案性人口文献或官方机构文本。
-- **Book Review（书评）**——对人口/发展类著作的评议（通常为约稿）。
+- **Book Review（书评）**——对人口/发展类著作的评议（由编委撰写或约稿）。
+
+PDR 曾刊载档案文献，但 **Archives 并非开放投稿的栏目**。
 
 ---
 
@@ -125,16 +126,16 @@ popdevr-rebuttal
 | `popdevr-research-design`       | 选择并辩护方法（生命表、分解、事件史、APC、预测）                 |
 | `popdevr-data-analysis`         | 率/暴露构建、不确定性、可比性、发展含义                           |
 | `popdevr-tables-figures`        | 人口金字塔、年龄模式、生存曲线、预测扇形、比较型图表             |
-| `popdevr-writing-style`         | 清晰的随笔式行文；摘要/关键词；自由格式；修回时套 APA            |
+| `popdevr-writing-style`         | 清晰的随笔式行文；摘要/关键词；自由格式；最终采用哈佛体例       |
 | `popdevr-transparency-and-data` | 数据可得性声明、FAIR 存储、DHS/普查授权、ORCID                   |
 | `popdevr-review-process`        | 编辑初筛、双向匿名评审、约 3 个月决定                            |
-| `popdevr-submission`            | ScholarOne 提交前检查（匿名化、自由格式、数据声明、无费用）       |
+| `popdevr-submission`            | Research Exchange 提交前检查（匿名化、自由格式、数据声明、无费用）       |
 | `popdevr-rebuttal`              | 面向跨学科审稿人与决策主编的 R&R 回复策略                        |
 
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 人口 + 发展数据源（HMD / HFD / WPP / IPUMS / DHS / WDI）+ R / Stata / Python 包（生命表、分解、生存分析、APC、预测）
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Wiley / 人口理事会官方链接，未核实项标记 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Wiley / 人口理事会官方链接，附读取日期与访问方式
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — 一篇虚构的 PDR 风格引言（修改前 → 修改后）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — 经网络核实的真实 PDR 论文，按主题 × 贡献组织，附姊妹刊防误用提示
 - [`resources/code/`](resources/code/) — 可复现的 Stata + Python 因果推断脚手架（外部移植、与期刊无关）
@@ -145,7 +146,7 @@ popdevr-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定主编或审稿人的口味
-- 不断言易变元数据（现任主编、确切上限、投稿链接、费用/Online Open 选项、政策措辞）——请以官网为准，未核实项标记 待核实
+- 不断言易变元数据（现任主编、确切上限、投稿链接、费用/Online Open 选项、政策措辞）——请以官网为准；来源图中列有每项的读取日期
 - 不替你判断问题是否具有广泛的人口—发展兴趣——这是研究者的判断
 - 不假定 Wiley APC 适用——标准模式下 PDR 无作者费用
 

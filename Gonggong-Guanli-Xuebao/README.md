@@ -3,18 +3,18 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-public-management/"><img src="../assets/covers/journal-of-public-management.png" alt="《公共管理学报》封面" width="150" align="right"></a>
 
-> 刊载政府管理与公共政策研究的权威学术季刊。
+> 刊载政府管理与公共政策研究的学术季刊。
 
 | 期刊概览 | |
 |---|---|
 | **学科** | 公共管理 |
 | **主办/出版** | 工业和信息化部主管 · 哈尔滨工业大学管理学院主办 |
-| **创刊** | 2003 |
+| **创刊** | 2004 |
 | **ISSN** | 1672-6162 · CN 23-1523/F |
 | **周期** | 季刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
-| **官网** | [ggglxbzz.cn](http://ggglxbzz.cn/) |
-| **核验日期** | 2026-06-17 |
+| **官网** | [gggl.cbpt.cnki.net](https://gggl.cbpt.cnki.net/portal) |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`journal-of-public-management`](../Chinese-SocialScience-Journal-Skills/skills/journal-of-public-management/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

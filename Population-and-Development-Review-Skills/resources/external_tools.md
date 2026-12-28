@@ -73,7 +73,7 @@ access terms before use, and verify any PDR-specific policy in
 ## 4. Reproducibility & data deposit
 - PDR follows **Wiley's** data-sharing framework: a **data availability statement** with persistent IDs;
   the journal **hosts no repository** — deposit in a FAIR repository (see `popdevr-transparency-and-data`)
-- Repositories: **ICPSR / openICPSR**, **Harvard Dataverse**, **Zenodo**, **OSF**; find one via
+- Repositories: **ICPSR / openICPSR**, **Harvard Dataverse**, **Zenodo**, **Dryad**; find one via
   **FAIRsharing.org** and **re3data.org**
 - **Licensed data (DHS, census microdata)**: share the **extract specification and code**, not the raw
   microdata; cite the provider's persistent access path
@@ -89,25 +89,25 @@ access terms before use, and verify any PDR-specific policy in
 
 ## 6. Writing & references
 - Reference managers: Zotero, BibTeX/BibLaTeX, EndNote — **Free Format** first round (any consistent
-  style), **APA-style** house style applied at revision
+  style), **Harvard (author-date)** house style once accepted
 - Typesetting: LaTeX (TeX Live / MacTeX / Overleaf) or Word; prepare a **double-anonymized** manuscript
   (remove all co-author identifiers) plus abstract and keywords
 
 ## 7. Process & portal
 | Item | Note |
 |------|------|
-| Submission portal | **ScholarOne Manuscripts** (confirm current link) |
+| Submission portal | **Wiley Research Exchange** (https://authors.wiley.com/journal/PADR); no longer ScholarOne |
 | Owner / publisher | **Population Council** (owner) / **Wiley** (publisher); founded **1975** |
 | Review model | **Double-anonymized** (≥2 referees), editorial/committee screen first, ~3-month decision |
-| Submission format | **Free Format** first round; APA-style at revision |
-| Article types | Research Article (~8,000–10,000 words) · Notes & Commentary · Data & Perspectives · Archives · Book Review |
+| Submission format | **Free Format** first round; Harvard style once accepted |
+| Article types | Research Article (~8,000–10,000 words) · Notes & Commentary · Data & Perspectives · Book Review (committee-written or invited) |
 | Fees | **No author fees / no APC** under the standard model (Online Open APC optional) |
 | Data policy | **Data availability statement** + persistent IDs (Wiley framework); reproducible code |
 
 ## 8. Cautions
 1. **Verify volatile specifics** (current editors, exact caps, fee/Online Open options, portal link,
    data-policy wording, Free Format scope) on the official Wiley / Population Council pages — they
-   change; unverified items are marked 待核实.
+   change; the source map gives each item's read date.
 2. **Connect population to development** — a clean estimate alone is off-fit; state the social,
    economic, or environmental meaning of the population quantity.
 3. **Match the method to the question** — life tables, decomposition, event history, APC, projections,

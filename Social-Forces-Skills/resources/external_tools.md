@@ -33,7 +33,7 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
 | Source | Provider | Typical use |
 |--------|----------|-------------|
 | Add Health | UNC / Carolina Population Center | Networks, health, adolescent-to-adult life course |
-| Survey experiments / vignettes | Author-collected (Prolife/MTurk/Qualtrics panels) | Attitudes, perceptions, mechanisms |
+| Survey experiments / vignettes | Author-collected (Prolific/MTurk/Qualtrics panels) | Attitudes, perceptions, mechanisms |
 | Digital trace / platform data | Author-collected APIs | Computational social science, diffusion, behavior |
 | Qualitative interview / ethnographic data | Author-collected | Meaning, mechanisms, lived experience |
 
@@ -65,8 +65,8 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
 ## 3. Transparency, documentation & deposit
 - **Data availability statement** is **required** for published SF papers — draft it early; describe
   availability and give access means or a unique identifier (see `sf-data-and-transparency`).
-- Public repositories where ethically feasible: **ICPSR/openICPSR**, the **Harvard Dataverse**, **OSF**,
-  Zenodo — choose one with persistent identifiers and documentation support.
+- Public repositories where ethically feasible: **ICPSR/openICPSR**, the **Harvard Dataverse**,
+  Zenodo — choose one with persistent identifiers and documentation support. OSF: no new OSF projects since 2026-11-16, and all become read-only after 2027-02-19 (https://www.cos.io/osf-changes, read 2026-12-28).
 - Confidential/restricted data: document the access process (application, enclave, provider contact)
   in the statement; provide synthetic or simulated data where feasible so code can be run.
 - Preregistration (for experiments/prospective designs): **OSF Registries**, AsPredicted — optional at
@@ -86,7 +86,7 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
   submission). Keep one consistent style.
 - **Remember references count toward the 10,000-word limit** — trim redundant citation strings and
   avoid citation padding; this is a real constraint, not a formality.
-- Typesetting: LaTeX (TeX Live / MacTeX, Overleaf) or Word/.odt; prepare a **double-anonymized**
+- File format: the main document must be **Word or .odt**, so convert a LaTeX draft before upload. Prepare a **double-anonymized**
   manuscript with all identifying information on a **separate title page**.
 
 ## 6. Process & portal
@@ -97,12 +97,13 @@ verify any SF-specific policy in [`official-source-map.md`](official-source-map.
 | Review model | **Double-anonymized** — anonymize the manuscript; separate title page |
 | Length | **≤ 10,000 words including text, endnotes, AND references**; **≤ 10 tables and figure panels** |
 | Style | **Chicago Manual of Style, 17th ed. (author-date)** at final submission |
-| Fee | **$50 non-refundable processing fee** ($20 for student-only manuscripts); **no page charges** |
+| Fee | **$50 non-refundable processing fee** ($20 for student-only manuscripts), charged even on desk rejection |
+| AI use | Disclose in the **cover letter** and in **Methods or Acknowledgements**; AI cannot be an author |
 | Data policy | **Data availability statement required**; deposit in a public repository where ethically feasible |
 
 ## 7. Cautions
 1. **Verify volatile specifics** (editor, exact caps, fee/APC, table limit, data-policy wording) on the
-   official Oxford Academic / UNC pages — they change; unverified items are marked 待核实.
+   official Oxford Academic / UNC pages — they change; unverified items are marked 需复核.
 2. **The word cap includes references** — unlike journals that exclude them, SF counts your reference
    list; this disciplines both citation breadth and prose length.
 3. **Anonymize properly** — SF is double-anonymized; move names, affiliations, acknowledgements, and

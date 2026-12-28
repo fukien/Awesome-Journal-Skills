@@ -3,7 +3,7 @@
 
 <a href="../Chinese-SocialScience-Journal-Skills/skills/journal-of-guangdong-university-of-finance-and-economics/"><img src="../assets/covers/journal-of-guangdong-university-of-finance-and-economics.png" alt="《广东财经大学学报》封面" width="150" align="right"></a>
 
-> 刊发经济理论与经管法研究的综合性财经学报。
+> 以经济理论、经济管理研究为主的综合性财经学报。
 
 | 期刊概览 | |
 |---|---|
@@ -14,7 +14,7 @@
 | **周期** | 双月刊 |
 | **收录/地位** | CSSCI · 北大中文核心 |
 | **官网** | [xb.gdufe.edu.cn](https://xb.gdufe.edu.cn/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`journal-of-guangdong-university-of-finance-and-economics`](../Chinese-SocialScience-Journal-Skills/skills/journal-of-guangdong-university-of-finance-and-economics/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

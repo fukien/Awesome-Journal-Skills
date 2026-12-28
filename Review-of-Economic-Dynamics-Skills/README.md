@@ -4,7 +4,8 @@ An opinionated, venue-specific stack of twelve Claude agent skills for authors t
 **Review of Economic Dynamics (RED)** — the journal of the **Society for Economic Dynamics (SED)**,
 published by **Elsevier** (ISSN 1094-2025, quarterly, since 1998).
 
-RED's scope is defined by **method and lens rather than subfield**: dynamic, quantitative economics —
+This pack reads RED's scope as **method and lens rather than subfield** (its own synthesis; the Guide
+invites contributions in any area of economics that meet its standards): dynamic, quantitative economics —
 dynamic general-equilibrium models, growth, business cycles, labor, monetary and fiscal policy, and
 international macro — studied through **theoretical, computational, or empirical dynamic models**.
 Heavily computational quantitative-macro work is squarely in scope. These skills encode RED's actual
@@ -13,11 +14,11 @@ norms so a manuscript clears the desk screen and respects the journal's code-fir
 ## What makes RED distinctive (and why this pack exists)
 
 - **A real per-submission fee.** The current Elsevier Guide lists USD **195** standard; USD **100** if
-  all coauthors are full-time students at submission; **waived for second-and-later resubmissions**. The
-  review process does not begin until the fee is received — unusual versus most top general-interest
-  economics journals.
+  all coauthors are full-time students at submission; the first invited resubmission pays again;
+  **waived for second-and-later resubmissions**. The
+  review process does not begin until the fee is received.
 - **Run by a scholarly community, not a generalist masthead.** The SED — the macro/dynamics community
-  behind the SED Annual Meetings — owns the journal.
+  behind the SED Annual Meetings — has RED as its official journal.
 - **Code-first replication.** A dedicated *Availability of Data and Computer Code* policy covers
   **computational as well as empirical** papers; archives are posted on the RED site and indexed as a
   citable **RePEc "Computer Codes"** series. README requirements are specific (software/OS, execution
@@ -26,7 +27,7 @@ norms so a manuscript clears the desk screen and respects the journal's code-fir
   cannot act within six weeks, and older SED newsletters report fast first-decision performance; treat
   timing as guidance, not a promised clock.
 - **Single-anonymized review** (not double-blind), with a **minimum of two referees** after an editor desk screen.
-- Coordinating Editor: **Loukas Karabarbounis** (University of Minnesota / Minneapolis Fed).
+- Coordinating Editor: **Loukas Karabarbounis** (University of Minnesota).
 
 ## The twelve skills
 
@@ -54,8 +55,8 @@ marketplace at this directory and enable the `red-skills` plugin, then invoke a 
 ## Sourcing & honesty
 
 Every venue-specific fact traces to an official SED/Elsevier page in
-[`resources/official-source-map.md`](resources/official-source-map.md) (accessed 2026-06-20). The source
-map records the active Elsevier Guide fee, the older SED fee text, the optional OA APC price-list entry,
+[`resources/official-source-map.md`](resources/official-source-map.md) (re-checked 2026-12-27). The source
+map records the active Elsevier Guide fee, the older SED fee text, the optional OA APC,
 the single-anonymized review model, and the overlapping SED/Elsevier data-policy requirements so the
 skills do not rely on stale scraper notes.
 

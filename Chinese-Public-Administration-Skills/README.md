@@ -5,13 +5,13 @@
 </p>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Journal](https://img.shields.io/badge/journal-Chinese%20Public%20Administration-c0392b)](https://www.cpaj.com.cn/)
-[![Index](https://img.shields.io/badge/index-CSSCI-1f6feb)](https://www.cpaj.com.cn/)
+[![Journal](https://img.shields.io/badge/journal-Chinese%20Public%20Administration-c0392b)](http://www.cpaj.com.cn/)
+[![Index](https://img.shields.io/badge/index-CSSCI-1f6feb)](http://www.cpaj.com.cn/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 English | [简体中文](README.zh-CN.md)
 
-Agent skill stack for manuscripts targeted at **《中国行政管理》 (Chinese Public Administration)** — a leading CSSCI journal sponsored by the Chinese Public Administration Society and one of the most authoritative outlets in China's public administration and governance field.
+Agent skill stack for manuscripts targeted at **《中国行政管理》 (Chinese Public Administration)** — a CSSCI journal of public administration and governance, sponsored by the Chinese Public Administration Society.
 
 This repository is opinionated. It is **not** a generic Chinese social-science writing toolbox. It is a **Chinese-Public-Administration-specific** stack covering governance-theory topic selection, bilingual literature review, mixed quantitative-qualitative research design and causal inference, governance / policy-process mechanism analysis, cross-context heterogeneity, CSSCI house style, grounded-yet-actionable policy implications, and review-response rebuttals.
 
@@ -19,7 +19,7 @@ This repository is opinionated. It is **not** a generic Chinese social-science w
 
 ## Why a Separate Chinese-Public-Administration Skill Stack?
 
-《中国行政管理》 imposes constraints that differ materially from economics journals (such as 《经济研究》) and from international PA journals (JPART / PAR / Governance):
+《中国行政管理》 imposes constraints that differ materially from economics journals (such as 《经济研究》) and from international PA journals (JPART / PAR / Governance). The table is this pack's reading of the journal's taste, not official text; the official rules are in [`resources/official-source-map.md`](resources/official-source-map.md):
 
 | Constraint                | Chinese Public Administration                                       | Implication                                                  |
 |---------------------------|--------------------------------------------------------------------|--------------------------------------------------------------|
@@ -116,7 +116,7 @@ cpa-rebuttal
 ### Resources
 
 - [`skills/cpa-submission/templates/manuscript_template.md`](skills/cpa-submission/templates/manuscript_template.md) — Standard PA manuscript skeleton (abstract, theory frame, design, coding / variable table, references)
-- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) — 8-section pre-submission self-check
+- [`skills/cpa-submission/templates/checklist.md`](skills/cpa-submission/templates/checklist.md) — 9-section pre-submission self-check
 - [`resources/external_tools.md`](resources/external_tools.md) — Chinese public-administration data sources (CGSS / CFPS / government open data / policy-document corpora) + Stata / Python / R / NVivo packages
 
 ---
@@ -139,7 +139,7 @@ cpa-rebuttal
 - It does not simulate reviewer preferences
 - It does not catalog 《中国行政管理》's historical rejection rate, impact factor, or other metadata
 - It does not judge whether your "theoretical contribution" is genuinely original — that is the researcher's own call
-- It does not assert volatile specifics (current editorial board, exact publication fees, word limits) — defer to the journal's official "投稿须知"
+- It does not fill gaps the journal leaves open: the official title, abstract, keyword and similarity limits are in [`resources/official-source-map.md`](resources/official-source-map.md) (checked 2026-12-27); the journal publishes no full-text word limit and no fee policy, so none is stated here
 
 ---
 

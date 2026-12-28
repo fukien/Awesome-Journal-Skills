@@ -35,16 +35,17 @@ JEP**：以**教育相关性 + 心理学理论**为门槛，强调**课堂/学�
 | 设计              | 学生**嵌套**于班级/学校；田野试验、准实验、纵向研究                              | 应在**随机化层面**进行功效与分析                          |
 | 分析              | **多层/SEM/增长**模型；效应量 + 置信区间；机制检验                                | 对聚类数据用单层 OLS 是常见的拒稿原因                     |
 | 篇幅              | 一般 **≤ 12,000 词**（不含参考文献/表/图/附录）                                  | 篇幅充足，但要物尽其用，而非综述                          |
-| 摘要              | **≤ 250 词**                                                                    | 简洁、有信息含量                                          |
+| 摘要              | **≤ 250 词**，其后附至多 5 个关键词                                              | 简洁、有信息含量                                          |
 | 文风              | **APA 第 7 版**，双倍行距                                                        | 报告中须含效应量 + 置信区间                               |
 | 评审              | **匿名评审**（作者与审稿人身份均隐去）                                            | 清除姓名、基金号、单位/校区、第一人称自引                  |
-| 出版方 / 投稿门户 | **APA** / **Editorial Manager**（`editorialmanager.com/edu`）                    | 无投稿费（同行评审免费）                                  |
+| 出版方 / 投稿门户 | **APA** / **Editorial Manager**（`editorialmanager.com/edu`）                    | 无投稿费；可选开放获取 APC 为 3,500 美元                  |
 | 透明度            | **透明与开放**小节（数据 + 材料 + 代码 + DOI）                                    | 尽早准备存储与持久标识符                                  |
-| 标准              | **JARS / JARS-REC**；**鼓励预注册**；**开放科学徽章**                            | 按研究设计逐项核对报告标准                                |
+| 标准              | **鼓励参照 JARS**（JARS-REC 需复核）；**鼓励预注册**；**开放科学徽章**                            | 按研究设计逐项核对报告标准                                |
 
 易变的具体信息（主编、确切词数/摘要词数、透明度措辞）会变化——未直接核实的条目在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标注为 **待核实**。
-**官方依据核于 2026-06；以官网为准。**
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标注为 **需复核**。
+**官方依据核于 2026-12-28；以官网为准。** 主编正在交接：Young-Suk Kim 为 2027 年候任主编，2026 年起已处理
+全部新投稿；Panayiota Kendeou 即将卸任。
 
 ---
 
@@ -127,9 +128,9 @@ jedpsych-rebuttal
 
 ### 资源
 
-- [`resources/external_tools.md`](resources/external_tools.md) —— 嵌套设计的功效（PowerUpR/`simr`/Optimal Design）、多层/SEM（`lme4`/`lavaan`/Mplus）、预注册（OSF/REES）、数据仓库（OSF/ICPSR/Dataverse/Zenodo）、JARS、`papaja`
+- [`resources/external_tools.md`](resources/external_tools.md) —— 嵌套设计的功效（PowerUpR/`simr`/Optimal Design）、多层/SEM（`lme4`/`lavaan`/Mplus）、预注册（OSF/REES）、数据仓库（ICPSR/Dataverse/Zenodo）、JARS、`papaja`
 - [`resources/code/`](resources/code/) —— 可运行的 R 骨架，用于整群设计诊断、多层/增长模型、中介分析与符合 JARS 的结果表
-- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的 APA 官方链接，含 待核实 标记
+- [`resources/official-source-map.md`](resources/official-source-map.md) —— 每条事实背后的 APA 官方链接，含 需复核 标记
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) —— 按 JEP 文风改写的引言「修改前→修改后」（虚构）
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) —— 经网络核实的真实 JEP 论文，按 方法 × 主题 排列，附姊妹刊辨析
 
@@ -139,7 +140,7 @@ jedpsych-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或审稿人的口味
-- 不断言易变的元数据（现任主编、确切词数/摘要词数、透明度措辞）——请以官网为准；未核实项标注为 待核实
+- 不断言易变的元数据（现任主编、确切词数/摘要词数、透明度措辞）——请以官网为准；未核实项在来源地图中标注为 需复核
 - 不替你判断你的发现是否足够具有教育重要性与严谨性——那是研究者的判断
 
 ---
@@ -161,7 +162,7 @@ jedpsych-rebuttal
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) —— 期刊专属技能包索引
 - [Journal of Educational Psychology（APA）](https://www.apa.org/pubs/journals/edu) —— 出版方、宗旨/范围、投稿指南
-- [APA 期刊文章报告标准（JARS）](https://apastyle.apa.org/jars) —— 必须遵循的报告标准
+- [APA 期刊文章报告标准（JARS）](https://apastyle.apa.org/jars) —— JEP 建议作者参照的报告标准
 
 ---
 

@@ -40,10 +40,11 @@ SF 的约束不同于领域刊、方法刊，也不同于它的社会学姊妹�
 | 篇幅 | **≤ 10,000 词，含正文、尾注与参考文献** | 参考文献计入——异常严格；须控制引用量 |
 | 展示 | 表格与图面板合计 **≤ 10 个**；补充材料 **≤ 10 页** | 每个展示都要物有所值 |
 | 体例 | 终稿用 **《芝加哥手册》第 17 版**（作者—年份） | **不是** ASA 体例，**也不是** AJS 自有体例 |
+| AI 使用 | 须在**投稿信**以及**方法或致谢**部分披露；AI 不得列为作者 | 涵盖文字、图像、代码、数据处理与翻译 |
 | 透明度 | **必须提供数据可得性声明**；在伦理可行时存放数据 | 是必备声明，而非编辑部复现核验 |
 
 易变的具体信息（编辑与任期、确切上限、费用/APC、摘要长度、数据政策）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **需复核**。
 **请以官方页面为准。**
 
 ### Social Forces vs. ASR vs. AJS 速览
@@ -139,7 +140,7 @@ sf-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 社会学数据源（GSS / PSID / IPUMS / LIS / Add Health / V-Dem）+ R / Stata / Python 与 CAQDAS/QCA 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Oxford Academic / UNC 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 Oxford Academic / UNC 官方 URL，未核实项标 需复核
 
 ---
 
@@ -147,7 +148,7 @@ sf-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、摘要长度、数据政策）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、费用/APC、摘要长度、数据政策）——请以官方页面为准；未核实项标 需复核
 - 不替你判断你的问题是否具有广泛的社会科学意义——那是研究者的判断
 
 ---

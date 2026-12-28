@@ -26,9 +26,9 @@ portable mechanism, comparative or longitudinal leverage, correct multilevel/mea
 Statement**, and (for statistical/computational work) a **replication package** as a condition of
 publication.
 
-**Official basis checked 2026-06** (检索于 2026-06；以官网为准). Volatile specifics
+**Official basis checked 2026-12** (检索于 2026-12；以官网为准). Volatile specifics
 (editors and term, exact caps, replication-policy dates, OA charges) change — items not directly
-confirmed are marked **待核实** in
+confirmed are marked **需复核** in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
 journal page.**
 
@@ -47,9 +47,10 @@ ESR's constraints differ from a general or US-sociology journal:
 | Review model          | **Double-blind** — completely anonymous manuscript                            | You *may* self-cite, just not identifyingly                      |
 | Length                | **Articles ~8,000 words** incl. endnotes + references; longer with justification | Endnotes and references count toward the target              |
 | Abstract              | **≤200 words**, non-identifying                                               | Tighter than journals that allow 250                            |
+| First submission      | **Format-free**; title page, cover letter, keywords, and a 50-100 word **biography per author** | House style applies later; collect the biographies early |
 | Style                 | English; **author-date** citations (e.g., "(Gans, 1962)")                     | OUP/ESR conventions                                             |
 | Transparency          | **Data Availability Statement (required)** + **replication package** for statistical work (subs. from 1 Jan 2025) | A condition of publication, not a norm |
-| Article types         | Research Articles, Comments/Replies, **Data Briefs**                          | A Data Brief showcases a data source, not a full causal argument |
+| Article types         | Research Articles, Comments/Replies, **Data Briefs** (contact the Editorial Office first) | A Data Brief showcases a data source, not a full causal argument |
 
 ---
 
@@ -133,7 +134,7 @@ eursr-rebuttal
 
 - [`resources/code/`](resources/code/) — reproducible Stata + Python causal-inference skeleton (base for the replication package)
 - [`resources/external_tools.md`](resources/external_tools.md) — European data (ESS / EU-SILC / SOEP / EVS), ISCED/ISEI/EGP harmonization, multilevel / SEM / panel software
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / ECSR URLs behind every fact, with 待核实 markers
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / ECSR URLs behind every fact, with 需复核 markers
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a before→after ESR-style introduction (fictional)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified ESR papers by method × topic
 
@@ -146,7 +147,7 @@ eursr-rebuttal
 | **European Sociological Review (ESR)** | ECSR / OUP | **This pack** — European quantitative-sociology flagship; comparative & longitudinal |
 | American Sociological Review (ASR) | ASA / SAGE | US general flagship; all methods incl. theory & qualitative; Sage Track, $25 fee |
 | American Journal of Sociology (AJS) | U. Chicago | US general; more theory/qualitative breadth |
-| European Societies | ESA / Taylor & Francis | The ESA journal; broader, not the ECSR quantitative flagship |
+| European Societies | ESA / MIT Press | The ESA journal; broader, not the ECSR quantitative flagship |
 | European Journal of Sociology | Cambridge UP | More theoretical/historical; not primarily quantitative |
 | Sociological Methods & Research | SAGE | Methods journal, not substantive quantitative articles |
 
@@ -156,7 +157,7 @@ eursr-rebuttal
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors and term, exact caps, policy dates, OA charges) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, policy dates, OA charges) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your question carries a portable, comparative mechanism — that is the researcher's call
 
 ---

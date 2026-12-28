@@ -6,7 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Journal](https://img.shields.io/badge/期刊-NEJM-b1141c)](https://www.nejm.org/)
-[![Scope](https://img.shields.io/badge/定位-临床医学顶刊-1f6feb)](https://www.nejm.org/)
+[![Scope](https://img.shields.io/badge/定位-临床医学-1f6feb)](https://www.nejm.org/)
 [![Claude Code](https://img.shields.io/badge/agent-Claude%20Code-cc785c)](https://github.com/anthropics/claude-code)
 
 [English](README.md) | 简体中文
@@ -23,16 +23,16 @@ NEJM 的约束维度与基础科学刊、乃至其临床姊妹刊都**显著不�
 
 | 维度        | NEJM 要求                                                  | 隐含含义                                       |
 |-----------|---------------------------------------------------------|--------------------------------------------|
-| 编辑底线     | 改变实践的影响力 + 严谨 + 可推广                              | 范围窄的稿件**多数不送审、直接拒稿**               |
+| 编辑底线     | 改变实践的影响力 + 严谨 + 可推广                              | 范围窄的稿件**可能不送审、直接拒稿**               |
 | 试验注册     | 入组前**前瞻性**注册（ClinicalTrials.gov/ICTRP）             | 未注册的试验通常直接失格                          |
 | 方案 + SAP  | 随试验一并提交并发表；SAP 须事先设定                          | 事后补的分析计划是可信度问题                       |
 | 报告规范     | EQUATOR：**CONSORT**（+流程图）/ STROBE / PRISMA           | RCT 没有 CONSORT 流程图即未准备好                 |
 | 摘要        | **结构化 ≤250 词**：Background/Methods/Results/Conclusions，含 NCT 号 + 资助来源 | 非结构化摘要不合体例          |
 | 统计        | **置信区间优先于裸 P 值**；ITT 为主；绝对风险 + NNT            | 只报相对风险/只报 P 会被挑出                       |
 | 图表        | Table 1（基线不放 P 值）；Kaplan–Meier 带风险人数；森林图       | 体例不对显得不专业                              |
-| 伦理与诚信   | IRB + 知情同意；**ICMJE 披露 + 数据共享声明**                | 缺披露/数据共享会卡住投稿                         |
-| 参考文献     | **Vancouver / ICMJE** 编号制，六位作者后 et al.             | 著者-年份体例必须转换                            |
-| 过度声称/因果 | 拒稿首要原因之一；观察性数据用因果语言会被挑出                  | 结论须与设计强度匹配                            |
+| 伦理与诚信   | IRB + 知情同意；**ICMJE 披露**；临床试验另需数据共享声明      | 试验缺注册或数据共享声明即不符合政策              |
+| 参考文献     | **Vancouver / ICMJE** 编号制；七位及以上作者列前三位后 et al.             | 著者-年份体例必须转换                            |
+| 过度声称/因果 | 常见风险：对观察性数据使用因果语言                  | 结论须与设计强度匹配                            |
 
 通用的"医学写作"Skill 包不会编码这些"按刊定制"的约束。
 
@@ -110,7 +110,7 @@ nejm-rebuttal        （送审之后——含统计审稿人）
 | `nejm-statistics`     | 置信区间优先于 P；ITT；多重性；预设亚组 + 交互检验；NNT             |
 | `nejm-figures-tables` | Table 1（基线不放 P）；带风险人数的 Kaplan–Meier；森林图；CONSORT |
 | `nejm-ethics`         | IRB + 知情同意；ICMJE 披露 + 署名；资助方角色；数据共享            |
-| `nejm-citation`       | Vancouver / ICMJE 编号体例；六位作者后 et al.；NLM 缩写           |
+| `nejm-citation`       | Vancouver / ICMJE 编号体例；七位及以上作者列前三位后 et al.；NLM 缩写           |
 | `nejm-submission`     | 完整临床投稿前自检清单 + 模板                                    |
 | `nejm-rebuttal`       | 决议分诊；统计审稿人回复；逐条回复信                              |
 
@@ -127,9 +127,9 @@ nejm-rebuttal        （送审之后——含统计审稿人）
 | 维度      | NEJM                       | The Lancet            | JAMA                  | BMJ                   |
 |---------|----------------------------|-----------------------|-----------------------|-----------------------|
 | 门槛      | 改变实践、决定性              | 改变实践 + 全球健康       | 改变实践、读者面广        | 严谨 + 开放科学理念       |
-| 风格      | 简洁、平实，正文约 2700 词     | 框架更宏观/带倡导          | 结构化、Key Points       | 重方法/注册             |
+| 风格      | 简洁、平实，正文上限 2700 词     | 框架更宏观/带倡导          | 结构化、Key Points       | 重方法/注册             |
 | 摘要      | 结构化 ≤250 词，四段           | 自有结构化格式            | 结构化 + Key Points      | 结构化格式              |
-| 评审      | 单盲；常有统计审稿人           | 单盲                    | 常有统计评审            | 公开同行评审（常公开）      |
+| 评审      | 作者署名可见；常有统计审稿人   | 单盲                    | 常有统计评审            | 公开同行评审（常公开）      |
 | 共性(ICMJE)| 注册 · CONSORT · 披露 · 数据共享——**四家都执行** | | | |
 
 注册、报告规范、统计与伦理这些工作在四家之间通用——但**格式与语气不通用**。Lancet 和 Cell 见 [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) 里的姊妹包；JAMA 与 BMJ 在这里是分刊比较对象，并非本仓库已打包的 skill。

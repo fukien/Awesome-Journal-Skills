@@ -1,6 +1,7 @@
 # CSCW Exemplars Library (Lasting Impact lineage + PACMHCI era)
 
-> **Verified via web search, access date 2026-07-08.** Every paper below was checked
+> **Verified via web search, access date 2026-07-08; citations, abstracts and award years rechecked
+> 2026-12-28.** Every paper below was checked
 > against the ACM Digital Library, dblp, or the official CSCW Lasting Impact Award
 > page (https://cscw.acm.org/2026/lastingimpact.html) to confirm it is genuinely a
 > CSCW paper — not a CHI, GROUP, or DIS sibling. Four of the five carry the
@@ -8,10 +9,10 @@
 > foundational; the fifth anchors the modern PACMHCI era.
 >
 > **Sibling-confusion guard:** CSCW shares authors, topics, and the ACM DL with CHI,
-> GROUP, DIS, and ICWSM. Since 2017, CSCW papers are **journal articles in PACMHCI**
+> GROUP, DIS, and ICWSM. Since December 2017, CSCW papers are **journal articles in PACMHCI**
 > (e.g., "Proc. ACM Hum.-Comput. Interact., Vol. 1, No. CSCW, Article 31"), so a
-> citation that says "In Proceedings of CSCW 2019" is already suspect. Before 2017,
-> they are conference proceedings papers. Verify era-appropriate citation form on
+> citation that says "In Proceedings of CSCW 2019" is already suspect. Through
+> CSCW 2017 (February 2017) they are conference proceedings papers. Verify era-appropriate citation form on
 > dblp before reusing any row.
 >
 > **Use principle (zero hallucination):** this file gives design positioning only.
@@ -72,9 +73,10 @@ for evidence design.
 - **Dimond, Dye (Thomas), LaRose & Bruckman, "Hollaback!: The Role of Storytelling
   Online in a Social Movement Organization," CSCW 2013.** Lasting Impact Award
   2025 (dblp: `conf/cscw/DimondDLB13`, DOI 10.1145/2441776.2441831).
-  - **The durable move:** qualitative fieldwork with an activist organization,
-    treating storytelling as *work* that the platform mediates — and handling a
-    sensitive community with visible ethical care. A model for interview-based CSCW
+  - **The durable move:** interviews with people who contributed harassment stories
+    to an activist organization's site, under Emancipatory Action Research, read
+    through the social-movement theory of *framing* — theory and method chosen for a
+    sensitive community. A model for interview-based CSCW
     papers about vulnerable or politically exposed groups.
   - **Self-check:** could a member of the community you studied read your paper
     without feeling exposed or misrepresented?
@@ -101,7 +103,7 @@ for evidence design.
 | Organizational analysis | Grudin 1988 | Proceedings era | Analytic essay from field experience |
 | Coordination concept | Dourish & Bellotti 1992 | Proceedings era | Concept development from practice |
 | Theoretical lens | Harrison & Dourish 1996 | Proceedings era | Theory for design |
-| Sensitive community study | Dimond et al. 2013 | Proceedings era | Qualitative fieldwork / interviews |
+| Sensitive community study | Dimond et al. 2013 | Proceedings era | Action research / interviews |
 | Platform trace analysis | Chandrasekharan et al. 2017 | PACMHCI journal era | Computational + causal inference |
 
 > The five rows deliberately span CSCW's methods pluralism — essayistic, conceptual,
@@ -113,8 +115,8 @@ for evidence design.
 
 ## Verification recipe before adding a row
 
-1. Find the paper on **dblp** under `conf/cscw` (pre-2017) or in **PACMHCI** with a
-   `No. CSCW` issue label (2017 onward); record the DOI.
+1. Find the paper on **dblp** under `conf/cscw` (through CSCW 2017) or in
+   **PACMHCI** in a CSCW issue (December 2017 onward); record the DOI.
 2. Confirm the venue string on the ACM DL landing page names Computer-Supported
    Cooperative Work — CHI Proceedings and PACMHCI's other tracks look nearly
    identical at a glance.

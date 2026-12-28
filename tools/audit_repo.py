@@ -14,6 +14,8 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+from venue_lib import BUNDLES, CHINA
+
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -21,10 +23,10 @@ ROOT = Path(__file__).resolve().parents[1]
 # additions. When you intentionally add/remove packs, update these three values
 # (and the README badges) in the same commit. Run `python3 tools/audit_repo.py
 # --counts` to print the live numbers to copy in.
-EXPECTED_SKILL_COUNT = 4166
-EXPECTED_PACK_COUNT = 300
+EXPECTED_SKILL_COUNT = 4202
+EXPECTED_PACK_COUNT = 303
 EXPECTED_ROOT_JOURNAL_ENTRIES = 201
-EXPECTED_VENUE_COUNT = 744
+EXPECTED_VENUE_COUNT = 740
 # Executed evidence cases under showcase/: five real MCP empirical runs plus, since
 # 2026-11-23, the pre-submission benchmark and a real-preprint pipeline run. Each is
 # committed documentation of something that was actually run; removing one silently
@@ -43,6 +45,9 @@ IMPORTED_ROOTS = {
 
 README_FILES = [ROOT / "README.md", ROOT / "README.en.md"]
 CHINESE_DEPTH_PACKS_REQUIRING_SOURCE_MAPS = {
+    "China-Journal-of-Econometrics-Skills",
+    "Statistical-Research-Skills",
+    "Journal-of-the-China-Society-for-Scientific-and-Technical-Information-Skills",
     "Accounting-Research-Skills",
     "China-Economic-Quarterly-Skills",
     "China-Industrial-Economics-Skills",
@@ -486,6 +491,28 @@ def check_source_maps(errors: list[str]) -> None:
             errors.append(f"{rel(source_map)} has no visible access/check date")
 
 
+def unsafe_yaml_scalar(value: str) -> str:
+    """Why a one-line frontmatter value is not the string it looks like, or ''.
+
+    An unquoted "...process: per-review rebuttal" is a YAML error, and " #" starts a
+    comment. Lenient readers cope; a strict one drops the whole skill, silently. Until
+    December 2026 that was true of 139 skills here. Stdlib only, so this tests the few
+    ways a one-line value can go wrong instead of parsing YAML.
+    """
+    value = value.strip()
+    if value[:1] == '"':
+        return "" if re.fullmatch(r'"(?:[^"\\]|\\.)*"', value) else "unbalanced double quotes"
+    if value[:1] == "'":
+        return "" if re.fullmatch(r"'(?:[^']|'')*'", value) else "unbalanced single quotes"
+    if value[:1] and (value[0] in "[]{}>|*&!%#`@," or re.match(r"[-?:](?:\s|$)", value)):
+        return f"starts with {value[0]!r}"
+    if re.search(r":(?:\s|$)", value):
+        return "contains ': '"
+    if re.search(r"\s#", value):
+        return "contains ' #'"
+    return ""
+
+
 def check_skill_frontmatter(errors: list[str]) -> None:
     first_party_names: dict[str, list[Path]] = {}
 
@@ -508,6 +535,15 @@ def check_skill_frontmatter(errors: list[str]) -> None:
         if is_imported_root(path):
             continue
 
+        # A description wrapped onto an unindented second line is not YAML either.
+        stray = next((ln for ln in frontmatter.splitlines() if ln.strip() and not re.match(r"[\w-]+:|\s", ln)), None)
+        if stray:
+            errors.append(f"{rel(path)}: frontmatter line belongs to no key: {stray[:50]!r}; keep the value on one line")
+        for key, value in re.findall(r"^(name|description):[ \t]*(.*)$", frontmatter, re.MULTILINE):
+            why = unsafe_yaml_scalar(value)
+            if why:
+                errors.append(f"{rel(path)}: {key} is not valid YAML ({why}); put it in double quotes")
+
         keys = FRONTMATTER_KEY_RE.findall(frontmatter)
         extra_keys = sorted(set(keys) - {"name", "description"})
         if extra_keys:
@@ -525,6 +561,54 @@ def check_skill_frontmatter(errors: list[str]) -> None:
         if len(paths) > 1:
             locations = ", ".join(rel(path) for path in paths)
             errors.append(f"duplicate first-party skill name {name!r}: {locations}")
+
+
+def unrouted_profiles(router_text: str, slugs: list[str]) -> list[str]:
+    """Profile slugs the router never names (as a whole slug, not inside a longer one)."""
+    return [s for s in slugs
+            if not re.search(rf"(?<![\w-]){re.escape(s)}(?![\w-])", router_text)]
+
+
+# A mainland serial number, "CN 11-2560/TP". Every Chinese-language journal has one.
+_CN_SERIAL = re.compile(r"\bCN\s?\d{2}-\d{4}")
+
+
+def unlabelled_china_packs(pack_text: dict[str, str]) -> list[str]:
+    """Depth packs that state a CN serial number but are not in ``venue_lib.CHINA``."""
+    return sorted(name for name, text in pack_text.items()
+                  if name not in CHINA and name not in BUNDLES and _CN_SERIAL.search(text))
+
+
+def check_china_packs(errors: list[str]) -> None:
+    """A pack missing from CHINA is indexed as international, and `--region china` skips it.
+
+    Thirteen journals were, among them 《计算机学报》 and 《中国管理科学》.
+    """
+    texts = {}
+    for source_map in sorted(ROOT.glob("*-Skills/resources/official-source-map.md")):
+        pack = source_map.parents[1]
+        readme = pack / "README.md"
+        texts[pack.name] = source_map.read_text(encoding="utf-8", errors="replace") + (
+            readme.read_text(encoding="utf-8", errors="replace") if readme.exists() else "")
+    for name in unlabelled_china_packs(texts):
+        errors.append(f"{name}: states a CN serial number but is not in venue_lib.CHINA")
+
+
+def check_bundle_routers(errors: list[str]) -> None:
+    """A bundle's router must name every profile, or it can never recommend it.
+
+    Four bundles had grown past their routers: 256 profiles were installed but unreachable.
+    """
+    for router in sorted(ROOT.glob("*/skills/*-workflow/SKILL.md")):
+        bundle = router.parents[2]
+        if bundle.name not in BUNDLES:
+            continue
+        slugs = [d.name for d in sorted(router.parents[1].iterdir())
+                 if (d / "SKILL.md").exists() and not d.name.endswith("-workflow")]
+        missing = unrouted_profiles(router.read_text(encoding="utf-8"), slugs)
+        if missing:
+            errors.append(f"{rel(router)}: does not name {len(missing)} profile(s) of the "
+                          f"bundle: {', '.join(missing[:8])}")
 
 
 def check_showcase(errors: list[str]) -> None:
@@ -855,6 +939,8 @@ def main() -> int:
     check_pack_documentation(errors)
     check_source_maps(errors)
     check_skill_frontmatter(errors)
+    check_china_packs(errors)
+    check_bundle_routers(errors)
     check_showcase(errors)
     check_hero_assets(errors)
     check_markdown_links(errors)

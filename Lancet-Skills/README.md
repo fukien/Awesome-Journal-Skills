@@ -23,11 +23,11 @@ The Lancet imposes constraints that differ materially from a basic-science journ
 
 | Constraint                | The Lancet                                                       | Implication                                                  |
 |---------------------------|------------------------------------------------------------------|--------------------------------------------------------------|
-| Editorial bar             | Clinically/public-health important, **globally relevant**, practice/policy-changing, equity-aware | Most papers are **rejected without review** if narrow or local |
+| Editorial bar             | Clinically/public-health important, **globally relevant**, practice/policy-changing, equity-aware | Many papers are **turned away after in-house assessment**; narrow or local ones are most exposed |
 | Trial registration        | **Prospective** registration (before enrollment) is mandatory; number in the abstract | A retrospectively registered trial may be ineligible          |
 | Reporting guideline        | CONSORT / STROBE / PRISMA via EQUATOR, with the **flow diagram**  | An RCT without a CONSORT flow diagram is not submission-ready  |
 | Research in context        | A **required three-part panel** with a documented systematic search | A search-free panel signals an unsystematic review            |
-| Abstract                  | Structured, ≤ ~300 words, **Background / Methods / Findings / Interpretation / Funding** | "Results / Conclusions" headings are off-style                |
+| Abstract                  | Structured, ≤300 words, **Background / Methods / Findings / Interpretation / Funding** | "Results / Conclusions" headings are off-style                |
 | Disclosures               | **Declaration of interests** + **role of the funding source** + data sharing statement | Missing funder-role / data-sharing statements block submission |
 | Equity reporting          | **SAGER** sex/gender + race/ethnicity + PROGRESS-Plus where relevant | Sex-blind reporting is a flagged omission                     |
 | Over-claiming             | Cautious language; no causal claim beyond the design             | Conclusions must not outrun the evidence                      |
@@ -124,10 +124,10 @@ lancet-rebuttal            (after review — incl. the statistical reviewer)
 
 | Dimension          | The Lancet                                  | NEJM                          | JAMA                          | BMJ                           |
 |--------------------|---------------------------------------------|-------------------------------|-------------------------------|-------------------------------|
-| Emphasis           | Global health, equity, public health, policy | Clinically definitive, US-centric | Clinical + health policy    | Generalist EBM, patient partnership |
+| Emphasis           | Global health, equity, public health, policy | Clinically definitive trials      | Clinical + health policy    | Generalist EBM, patient partnership |
 | Signature artifact | **Research in context** panel (systematic search) | None equivalent            | Structured abstract           | "What this paper adds" box    |
 | Abstract headings  | Findings / Interpretation (not Results / Conclusions) | Conclusions               | Conclusions                   | Conclusions                   |
-| Voice              | International, explicit advocacy             | Conservative                  | Methodological                | Open-access, EBM-forward      |
+| Voice              | International, explicit advocacy             | Terse, plain                  | Methodological                | Open-access, EBM-forward      |
 | When to switch     | —                                           | Definitive RCT, no equity angle | Strong stats/policy fit     | Strong patient-partnership angle |
 
 For Science, see [Science-Skills](https://github.com/brycewang-stanford/awesome-journal-skills/tree/main/Science-Skills). Within the Lancet family, consider *Lancet Global Health*, *Lancet Public Health*, a specialty title, or *EClinicalMedicine* via `lancet-fit`.

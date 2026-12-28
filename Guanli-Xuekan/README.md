@@ -8,12 +8,13 @@
 | 期刊概览 | |
 |---|---|
 | **学科** | 管理学 |
-| **主办/出版** | 河南省教育厅主管 · 新乡学院主办 |
+| **主办/出版** | 河南省教育厅主管 · 新乡学院、中国政治经济学学会主办 |
 | **创刊** | 2009 |
 | **ISSN** | 1674-6511 · CN 41-1408/F |
 | **周期** | 双月刊 |
+| **收录/地位** | CSSCI · 北大中文核心 · AMI |
 | **官网** | [xxxy.cbpt.cnki.net](https://xxxy.cbpt.cnki.net/) |
-| **核验日期** | 2026-06-17 |
+| **核验日期** | 2026-12-27 |
 
 **▶ 调用 skill —— [`journal-of-management`](../Chinese-SocialScience-Journal-Skills/skills/journal-of-management/)：** 选题契合度、框架、方法与证据门槛、写作体例与拒稿雷区。
 

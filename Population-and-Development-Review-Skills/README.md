@@ -37,15 +37,15 @@ PDR's constraints differ from a methods-forward demography or a development-econ
 | Scope                 | **Population ↔ development** — fertility, mortality, migration, ageing, **environment**, policy | The paper must connect a population process to development, not just use the data |
 | Premium on            | **Broad interest** + a clear contribution, incl. **synthetic/conceptual essays**          | A narrow estimate, or a pure framework with no payoff, is off-fit    |
 | Methods               | Life tables, decomposition, event history, APC, projections, causal — **plus** conceptual synthesis | Pick the method that answers the population-and-development question |
-| Publisher / owner     | **Wiley** (publisher) / **Population Council** (owner); founded **1975**                   | Submitted via **ScholarOne**; APA-style house referencing           |
+| Publisher / owner     | **Wiley** (publisher) / **Population Council** (owner); founded **1975**                   | Submitted via **Wiley Research Exchange** (not ScholarOne); Harvard author-date house referencing |
 | Review model          | **Double-anonymized** (≥2 referees), editorial/committee screen first, ~3-month decision   | Remove all co-author identifiers; reviewers and authors anonymous    |
-| Submission format     | **Free Format** first round — references in any consistent style; APA applied at revision  | Don't over-format the first submission; keep it consistent           |
+| Submission format     | **Free Format** first round — references in any consistent style; Harvard style once accepted | Don't over-format the first submission; keep it consistent           |
 | Fees                  | **No author fees** — no submission fee, **no APC** under the standard model                | Budget nothing; an Online Open choice may carry a separate Wiley APC |
 | Length                | Research Articles typically **~8,000–10,000 words**; Notes & Commentary short             | Treat as norms; confirm any portal cap on the author page           |
 | Transparency          | **Data availability statement** + persistent IDs; ORCID; reproducible code                 | PDR hosts no repository — you deposit in a FAIR one                  |
 
 Volatile specifics (current editors, exact abstract/length caps, portal link, fee/Online Open options,
-policy wording) change — items not directly confirmed are marked **待核实** in
+policy wording) change; the source, read date and access route of each are in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official journal
 page.**
 
@@ -54,8 +54,9 @@ page.**
 - **Research Article** — full original study or substantial synthetic essay; typically **~8,000–10,000 words**.
 - **Notes & Commentary** — short, focused argument or response on a current population question.
 - **Data & Perspectives** — a new dataset, indicator, or interpretation of population statistics.
-- **Archives** — archival population documents or official-agency texts, with framing.
-- **Book Review** — evaluative review of a population/development book (usually invited).
+- **Book Review** — evaluative review of a population/development book (committee-written or invited).
+
+Archival documents have appeared in PDR, but **Archives is not a section open to submissions**.
 
 ---
 
@@ -132,16 +133,16 @@ contribution is the framework, not a new estimate.
 | `popdevr-research-design`      | Choose and defend the method (life table, decomposition, EHA, APC, projection)   |
 | `popdevr-data-analysis`        | Rate/exposure construction, uncertainty, comparability, development meaning      |
 | `popdevr-tables-figures`       | Pyramids, age schedules, survival curves, projection fans, comparative exhibits  |
-| `popdevr-writing-style`        | Lucid essayistic prose; abstract/keywords; Free Format; APA at revision          |
+| `popdevr-writing-style`        | Lucid essayistic prose; abstract/keywords; Free Format; Harvard references at the end |
 | `popdevr-transparency-and-data` | Data availability statement, FAIR deposit, DHS/census licensing, ORCID          |
 | `popdevr-review-process`       | Editorial screen, double-anonymized review, ~3-month decision                    |
-| `popdevr-submission`           | ScholarOne preflight (anonymization, Free Format, data statement, no fees)       |
+| `popdevr-submission`           | Research Exchange preflight (anonymization, Free Format, data statement, no fees)       |
 | `popdevr-rebuttal`             | R&R response strategy for cross-field referees + the deciding editor             |
 
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — population + development data sources (HMD / HFD / WPP / IPUMS / DHS / WDI) + R / Stata / Python packages (life tables, decomposition, survival, APC, projections)
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official Wiley / Population Council URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official Wiley / Population Council URLs behind every fact, with read dates and access routes
 - [`resources/worked-examples/01-introduction.md`](resources/worked-examples/01-introduction.md) — a fictional PDR-style introduction (before → after)
 - [`resources/exemplars/library.md`](resources/exemplars/library.md) — real, web-verified PDR papers by topic × contribution, with a sibling-journal guard
 - [`resources/code/`](resources/code/) — reproducible Stata + Python causal-inference skeleton (vendored, venue-neutral)
@@ -152,7 +153,7 @@ contribution is the framework, not a new estimate.
 
 - It does not write a submittable manuscript for you
 - It does not simulate any specific editor's or reviewer's taste
-- It does not assert volatile metadata (current editors, exact caps, portal link, fee/Online Open options, policy wording) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors, exact caps, portal link, fee/Online Open options, policy wording) — verify on the official page; the source map gives each item's read date
 - It does not decide whether your question is of broad population-and-development interest — that is the researcher's call
 - It does not assume a Wiley APC applies — under the standard model PDR has no author fees
 

@@ -3,7 +3,8 @@
 > **What this file is.** A benchmark for the **kind of synthetic, critical, agenda-setting move** that
 > *Progress in Human Geography* rewards — not a citation list to copy. PiHG publishes **review essays and
 > commissioned Progress Reports**, so the exemplars below are **landmark human-geography review/theory
-> works** whose way of *re-ordering a debate* is worth studying. Access date **2026-07-16**.
+> works** whose way of *re-ordering a debate* is worth studying. Access date **2026-07-16**; titles and
+> years rechecked 2026-12-28 (McDowell entry corrected).
 >
 > **Zero-hallucination discipline.** Citations here are deliberately **coarse** (author, approximate year,
 > work) because exact issue/page is not the point and precise placement is easy to get wrong. **Many of
@@ -39,10 +40,11 @@ particular finding — is the PiHG standard (see
 - **Edward Soja — *Postmodern Geographies*; *Thirdspace*** (1989; 1996). *Move:* argues for the
   "reassertion of space" in social theory — a discipline-level agenda claim. *Study for:* staking a
   paradigm shift.
-- **Gillian Rose — *Feminism and Geography*; "situating knowledges" / reflexivity** (1993; mid-1990s).
+- **Gillian Rose — *Feminism and Geography*; "Situating knowledges" / reflexivity** (1993; 1997).
   *Move:* names the field's masculinism and reworks positionality/reflexivity as method. *Study for:* a
-  critique that changes practice, not just vocabulary. *(A related Rose essay plausibly appeared in PiHG —
-  verify on SAGE before citing as PiHG. 待核实.)*
+  critique that changes practice, not just vocabulary. *(The reflexivity essay is a PiHG paper: Rose, G. (1997)
+  "Situating knowledges: positionality, reflexivities and other tactics", PiHG 21(3): 305–320,
+  [doi:10.1191/030913297673302122](https://doi.org/10.1191/030913297673302122), checked 2026-12-27.)*
 - **Nigel Thrift — *Non-Representational Theory*; *Spatial Formations*** (2008; 1996). *Move:* consolidates
   a scattered set of ideas into a named theoretical program. *Study for:* how to *name* and bound a new
   approach.
@@ -51,8 +53,8 @@ particular finding — is the PiHG standard (see
 - **Sarah Whatmore — *Hybrid Geographies* / more-than-human geography** (2002). *Move:* pulls together
   materialist and relational strands into a "more-than-human" agenda. *Study for:* synthesizing across
   sub-fields into a forward program.
-- **Linda McDowell — *Gender, Identity and Place* / feminist economic geography** (1999). *Move:*
-  integrates feminist theory with economic geography and reviews the field's blind spots. *Study for:*
+- **Linda McDowell — *Gender, Identity and Place: Understanding Feminist Geographies*** (1999). *Move:*
+  organizes feminist geographies by spatial scale, from the body, home and workplace to the nation-state. *Study for:*
   cross-cutting a literature by an under-used lens.
 - **Tim Cresswell — *Place: A Short Introduction*; *On the Move* / mobilities** (2004; 2006). *Move:*
   synthesizes and periodizes a concept, then extends it. *Study for:* the concept-genealogy structure many
@@ -70,11 +72,11 @@ particular finding — is the PiHG standard (see
 | Harvey | Time–space compression; spatial social theory | 1973 / 1989 | books |
 | Gregory | Post-colonial / post-structural synthesis | 1994 / 2004 | books |
 | Soja | "Reassertion of space" | 1989 / 1996 | books |
-| Rose | Feminist critique; reflexivity/positionality | 1993 / mid-1990s | book / essay (PiHG? 待核实) |
+| Rose | Feminist critique; reflexivity/positionality | 1993 / 1997 | book / essay (PiHG 21(3), 1997) |
 | Thrift | Naming non-representational theory | 1996 / 2008 | books |
 | Gibson-Graham | Diverse economies re-description | 1996 | book |
 | Whatmore | More-than-human agenda | 2002 | book |
-| McDowell | Feminist economic geography synthesis | 1999 | book |
+| McDowell | Feminist geographies synthesis, body to nation | 1999 | book |
 | Cresswell | Concept genealogy (place, mobility) | 2004 / 2006 | books |
 | Tuan | Humanistic geography vocabulary | 1974 / 1977 | books |
 | Amin & Thrift | Re-imagining urban theory | 2002 | book |
@@ -87,8 +89,8 @@ Beyond free-standing review articles, PiHG's signature formats are worth studyin
 
 - **Progress Reports** — *commissioned* critical surveys of a sub-field's recent work, rotated over a
   multi-year cycle. The clearest model of "synthesize + evaluate + point forward." (Not an open route.)
-- **The Progress in Human Geography Lecture** — an invited annual lecture published in the journal;
-  a model of a discipline-level agenda argument.
+- **The Progress in Human Geography Lecture** — an annual lecture formerly published in the journal; SAGE
+  says published versions have stopped (检索于 2026-12-27). Past ones remain a model of a discipline-level agenda argument.
 
 Read a handful of **recent** Progress Reports in your sub-field on SAGE Journals to calibrate scope, tone,
 and how a report leaves readers with a "what next." (检索于 2026-07-16；以官网为准.)

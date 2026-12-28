@@ -22,7 +22,7 @@ A working list of registries, reporting standards, software, and references usef
 - [STROBE](https://www.strobe-statement.org/) — observational studies (cohort, case-control, cross-sectional).
 - [PRISMA](https://www.prisma-statement.org/) — systematic reviews & meta-analyses (+ PRISMA-P, PRISMA-Equity) — includes the **flow diagram**.
 - [SPIRIT](https://www.consort-spirit.org/) — trial protocols.
-- [STARD](https://www.equator-network.org/reporting-guidelines/stard/) — diagnostic accuracy; [TRIPOD](https://www.tripod-statement.org/) — prediction models; [SQUIRE](http://www.squire-statement.org/) — quality improvement; [CHEERS](https://www.equator-network.org/reporting-guidelines/cheers/) — economic evaluation.
+- [STARD](https://www.equator-network.org/reporting-guidelines/stard/) — diagnostic accuracy; [TRIPOD+AI](https://www.tripod-statement.org/) — prediction models (2024; replaces TRIPOD 2015); [SQUIRE](http://www.squire-statement.org/) — quality improvement; [CHEERS](https://www.equator-network.org/reporting-guidelines/cheers/) — economic evaluation.
 
 ## 3. Ethics, integrity & disclosure
 
@@ -68,6 +68,6 @@ A working list of registries, reporting standards, software, and references usef
 ## 9. Notes
 
 1. **Prospective registration** is mandatory for clinical trials; retrospective registration may make a trial ineligible — disclose timing honestly.
-2. The Lancet requires a **structured abstract** (Background, Methods, Findings, Interpretation, Funding) ≤ ~300 words, a **Research in context** panel for original Articles, a **Declaration of interests**, a **role of the funding source** statement, and a **data sharing statement** — confirm current requirements before submission.
+2. The Lancet requires a **structured abstract** (Background, Methods, Findings, Interpretation, Funding) ≤300 words, a **Research in context** panel for original Articles, a **Declaration of interests**, a **role of the funding source** statement, and a **data sharing statement** — confirm current requirements before submission.
 3. Family fit: if the work is rigorous but not practice-changing for a broad global audience, consider *Lancet Global Health*, *Lancet Public Health*, a Lancet specialty title, or *EClinicalMedicine* (open access).
 4. Keep the protocol, SAP, and de-identified data ready; editors, statistical reviewers, and the data-sharing policy can require them.

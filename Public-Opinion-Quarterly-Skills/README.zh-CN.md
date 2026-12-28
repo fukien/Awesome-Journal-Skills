@@ -36,20 +36,22 @@ POQ 的约束不同于通用社科刊或纯方法刊：
 | 回应率 | 按 **AAPOR 标准定义**（RR1–RR6）计算并展示算法 | 单给一个百分比不够 |
 | 出版方 / 隶属 | **牛津大学出版社** / **AAPOR** | 通过 **ScholarOne Manuscripts** 投稿 |
 | 评审模式 | **双盲**，通常 2–3 名审稿人 | 稿件须匿名；副主编评审中可索取代码/数据 |
-| 篇幅 | **论文 ≤ 6,500**；**研究札记 < 3,000**；**Polls in Context ≤ 2,500** 词 | 上限计正文+注释；图表/附录不计入 |
+| 篇幅 | **论文 ≤ 6,500**；**研究札记 < 3,000**；**Polls in Context ≤ 2,500** 词 | 上限计正文+注释；图表/参考文献/附录不计入 |
 | 透明度 | **可复现材料包存入 POQ 的 Harvard Dataverse**，排版前归档 | 边做边建；须复现每一张表与图 |
-| 数据声明 | 篇末须含 **数据可得性声明（DAS）** | 规划 DAS 及任何禁运/受限数据路径 |
+| 数据声明 | **录用后**篇末须含 **数据可得性声明（DAS）** | 规划 DAS 及任何禁运/受限数据路径 |
+| 首次投稿 | 任何常规引用格式均可；PDF 或 Word；所有表格须报告**精确 p 值**；每幅图的图注下须附**替代文本（alt text）** | 只标星号不够；上传前写好 alt text |
 
 易变的具体信息（编辑与任期、确切篇幅上限、栏目名称、费用/APC、禁运期、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **需复核**。
 **请以官方页面为准。**
 
 ### 五种投稿类型
 
 - **Original Articles（常规论文）**——完整研究，**≤ 6,500 词** 正文与注释；期刊主力形式。
 - **Research Notes（研究札记）**——单一发现、重要扩展或复现，**< 3,000 词**。
-- **Polls in Context（民调情境解读）**——对当下民调数据的简短、及时解读，**≤ 2,500 词**（栏目命名——
-  历史上的 "The Polls — Trends / Review" 与当前 "Poll Trends" / "Polls in Context" 之别——为 待核实）。
+- **Polls in Context（民调情境解读）**——以**二手数据分析**说明同一议题的民调结果如何随情境（时间、国家、
+  措辞、调查方式、抽样）而变化，**≤ 2,500 词**。通常不审未经联系的投稿：请先联系该栏目编辑。不适合原始数据
+  收集或因果检验。欢迎更新以往 Poll Trends 文章。
 - **Research Syntheses（研究综述）**——整合某一文献的整合性综述，**≤ 6,500 词**（含注释）。
 - **Book Reviews（书评）**——对近期相关著作的简短评介，**约 1,200 词**。
 
@@ -136,7 +138,7 @@ poq-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 调查数据源（ANES / GSS / CES / Pew / Eurobarometer / ESS）+ 复杂抽样、加权、测量与预测试工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / AAPOR 官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 OUP / AAPOR 官方 URL，未核实项标 需复核
 
 ---
 
@@ -144,7 +146,7 @@ poq-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或审稿人的口味
-- 不臆断易变元数据（现任编辑与任期、确切上限、栏目名称、费用/APC、政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任编辑与任期、确切上限、栏目名称、费用/APC、政策措辞）——请以官方页面为准；未核实项在来源表中标 需复核
 - 不替你判断你的贡献属于舆论还是调查效度——那是研究者的判断
 
 ---

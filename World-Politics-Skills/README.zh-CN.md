@@ -37,12 +37,13 @@
 | 篇幅 | **≤ 12,500 词，含注释与参考文献**；表、图、附录不计入 | 注释与参考文献占用字数；把图表外移 |
 | 在线补充材料 | **≤ 15 页**，须节制使用 | 不是无限附录——控制溢出 |
 | 摘要 | **≤ 150 词** | 问题 + 方法 + 发现 |
-| 文章类型 | **研究论文** + **综述论文**（后者通常为约稿） | 选对类型；综述论文 ≠ 书评 |
+| 文章类型 | **研究论文** + **综述论文**（后者须先向编辑提交选题提案） | 选对类型；综述论文 ≠ 书评 |
+| AI 使用 | 不鼓励用 AI 协助写作；AI“合著”稿件不予接受；其他用途须**在稿件中披露** | 在显著位置写明所用工具及用法 |
 | 数据政策 | 定量数据 → **World Politics Dataverse**，录用后、出版前提交 | 边做边建可复现包；经批准可禁限 ≤ 2 年 |
 | 不在范围 | 不发表观点/政策评论、独立的政治理论、历史类或新闻性叙述 | 这些是明确的非契合类别 |
 
 易变的具体信息（现任出版方、编辑与任期、确切上限、禁限期、政策措辞）会变化——未直接核实项在
-[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **待核实**。出版方站点
+[`resources/official-source-map.md`](resources/official-source-map.md) 中标记 **需复核**。出版方站点
 常对自动抓取返回 HTTP 403，**请以官方页面为准。**
 
 ### 三点值得内化的差异
@@ -54,14 +55,14 @@
   **比较政治与 IR 置于同等地位**，尤重二者交叉处的研究（国内制度 ↔ 国际行为）。纯 IR 理论、缺乏比较杠杆
   或实证的稿件契合度低。
 - **两种文章类型，均三向匿名。** 除研究论文外，《World Politics》发表 **综述论文**：综合一组主题相关的
-  著作**并重塑该领域的研究议程**（区别于书评；通常为约稿）。所有稿件——包括约稿——都经过三向匿名评审。
+  著作**并重塑该领域的研究议程**（区别于书评；须先向编辑提交提案）。所有稿件——包括约稿——都经过三向匿名评审。
 
 ### 两种文章类型
 
 - **研究论文（Research article）**——围绕一个能迁移的比较/IR 问题的完整原创研究（理论 + 原创实证），
   **≤ 12,500 词**，含注释与参考文献，在线补充材料 **≤ 15 页**。
 - **综述论文（Review article）**——分析并比较一组主题相关的著作，*并*推进该领域未来研究的路径。
-  **通常为约稿**；动笔前请与编辑确认（待核实）。
+  **先提案**：动笔前向执行编辑发送一至两段的提案及拟评书单。
 
 ---
 
@@ -145,7 +146,7 @@ wp-rebuttal
 ### 资源
 
 - [`resources/external_tools.md`](resources/external_tools.md) — 比较 + IR 数据源（V-Dem / Polity / COW / UCDP / ACLED / CSES / Manifesto Project）+ R / Stata / Python 与 QCA/CAQDAS 工具
-- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 PIIRS / JHU / 剑桥官方 URL，未核实项标 待核实
+- [`resources/official-source-map.md`](resources/official-source-map.md) — 每条事实背后的 PIIRS / JHU / 剑桥官方 URL，未核实项标 需复核
 
 ---
 
@@ -153,7 +154,7 @@ wp-rebuttal
 
 - 不替你写出可直接投稿的稿件
 - 不模拟任何特定编辑或评审人的口味
-- 不臆断易变元数据（现任出版方、现任编辑、确切上限、禁限期、政策措辞）——请以官方页面为准；未核实项标 待核实
+- 不臆断易变元数据（现任出版方、现任编辑、确切上限、禁限期、政策措辞）——请以官方页面为准；未核实项标 需复核
 - 不替你判断你的问题是否能跨案例迁移——那是研究者的判断
 
 ---
@@ -162,7 +163,7 @@ wp-rebuttal
 
 - [awesome-journal-skills](https://github.com/brycewang-stanford/awesome-journal-skills) — 期刊专属技能包索引
 - [World Politics（PIIRS, 普林斯顿）](https://wpj.princeton.edu/) — 期刊主页、评审指南、Dataverse
-- [World Politics（剑桥 Core）](https://www.cambridge.org/core/journals/world-politics) — 存档与作者须知
+- [World Politics（剑桥 Core）](https://www.cambridge.org/core/journals/world-politics) — 2022 年（第 74 卷）及之前的存档；现行投稿指南见 [Hopkins Press 页面](https://www.press.jhu.edu/journals/world-politics)
 
 ---
 

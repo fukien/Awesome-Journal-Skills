@@ -9,7 +9,7 @@ linguistic, plus ethnohistory, prehistory, applied), published by the **Universi
 the Wenner-Gren Foundation**. Its craft is **ethnographic and qualitative research, archival and material
 analysis, reflexivity, and ethically accountable engagement with communities**, with appropriate
 **quantitative/lab** methods in the biological and archaeological subfields — and its signature is the
-**CA✩ Treatment**, in which an accepted Major Article is published with signed Comments and the author's
+**CA✩ Treatment**, in which an accepted Major Article submitted with commentaries is published with signed Comments and the author's
 Reply. Accordingly, **this pack ships no code kit**: there is no `resources/code/` directory and nothing
 to run. The resources here are reading and modeling aids for prose, argument, evidence, and ethics.
 
@@ -19,8 +19,8 @@ to run. The resources here are reading and modeling aids for prose, argument, ev
 | --- | --- |
 | [`worked-examples/01-introduction.md`](worked-examples/01-introduction.md) | See a before→after rewrite of an anthropology-article **introduction** in CA house style — question → all-fields significance → reflexive argument → grounded finding → portable, **commentary-worthy** concept. Clearly-marked **fictional** article; no real community, site, or finding. |
 | [`exemplars/library.md`](exemplars/library.md) | Benchmark against **real, web-verified CA articles** organized by subfield × method. Positioning and craft cues only — no fabricated findings — with a sibling-journal confusion guard (CA ≠ AA / AE / *Cultural Anthropology*). |
-| [`official-source-map.md`](official-source-map.md) | **CA-specific policy & facts:** sponsor (Wenner-Gren) / publisher (UChicago Press), Editorial Manager submission, the **CA✩ Treatment**, the 6,000–10,000-word Major Article / 3,000–5,000-word Report / ≤ 200-word abstract / ≤ 800-word Discussion caps, `.doc`/`.rtf` + TIFF/EPS file rules, Chicago author-date, Wenner-Gren copyright, editors, and live-check guardrails. The authoritative pack source. |
-| [`external_tools.md`](external_tools.md) | Find archives, primary-source databases, CAQDAS, transcription/paleography tools, GIS/mapping, lab/quant packages, and reference managers (Chicago author-date) matched to your subfield. |
+| [`official-source-map.md`](official-source-map.md) | **CA-specific policy & facts:** sponsor (Wenner-Gren) / publisher (UChicago Press), Editorial Manager submission, the **CA✩ Treatment**, the 6,000–10,000-word Major Article / 3,000–5,000-word Report / ≤ 200-word abstract / ≤ 800-word Discussion caps, `.doc`/`.rtf` + TIFF/EPS file rules, CA Style Guide author-date, Wenner-Gren copyright, editors, and live-check guardrails. The authoritative pack source. |
+| [`external_tools.md`](external_tools.md) | Find archives, primary-source databases, CAQDAS, transcription/paleography tools, GIS/mapping, lab/quant packages, and reference managers (CA Style Guide author-date) matched to your subfield. |
 
 ## No empirical/code kit (predominantly qualitative venue)
 

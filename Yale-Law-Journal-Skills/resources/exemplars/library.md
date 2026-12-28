@@ -13,7 +13,8 @@
 >
 > **Use principle (zero hallucination):** this file gives **positioning only**. It does not reproduce or
 > invent holdings, arguments, or quotations — read the original before citing any proposition. For
-> YLJ-specific policy and the do-not-misattribute list, see [`../official-source-map.md`](../official-source-map.md).
+> YLJ-specific policy, see [`../official-source-map.md`](../official-source-map.md); the do-not-misattribute list is
+> at the end of this file.
 
 ---
 
@@ -65,7 +66,7 @@ generalist claim and (2) carries the argument in the text while the apparatus ca
 - **Akhil Reed Amar, "Of Sovereignty and Federalism," 96 Yale L.J. 1425 (1987).** Verified: 96 Yale
   L.J. 1425 (1987) + JSTOR Vol. 96 record + Wikipedia author entry.
   - **Why it is an exemplar:** advances a structural account of popular sovereignty and federalism
-    (the "converse-1983" model) that reframes a foundational constitutional question — an Article that
+    (including its "converse-1983" idea: state-law remedies against federal officials) that reframes a foundational constitutional question — an Article that
     reorganizes a field rather than resolving one case.
   - **Self-check:** does your structural argument give a *new organizing principle* a generalist
     constitutional reader can carry into other problems?
@@ -104,7 +105,7 @@ were verified to a *sibling* venue or could not be confirmed in YLJ. Listed only
 - **Oliver Wendell Holmes, "The Path of the Law" (1897)** — verified to be in the **Harvard Law
   Review** (10 Harv. L. Rev. 457), **not YLJ**.
 - **Ronald Coase, "The Problem of Social Cost" (1960)** — verified to be in the **Journal of Law and
-  Economics** (3 J.L. & Econ. 1), **not YLJ**. (The task seed flagged this trap explicitly.)
+  Economics** (3 J.L. & Econ. 1), **not YLJ**.
 - **Herbert Wechsler, "Toward Neutral Principles of Constitutional Law" (1959)** — verified to be in the
   **Harvard Law Review** (73 Harv. L. Rev. 1), **not YLJ**.
 - Pieces in **Yale's other student journals** (Yale Law & Policy Review, Yale Journal on Regulation, Yale

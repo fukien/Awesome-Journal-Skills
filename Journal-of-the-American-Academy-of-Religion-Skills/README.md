@@ -18,7 +18,8 @@ published by **Oxford University Press**. JAAR publishes top scholarship across 
 world religious traditions** and **the methodologies** by which religion is studied.
 
 This repository is opinionated. It is **not** a generic humanities toolbox and it is **not** a
-social-science pack relabeled — JAAR has **no datasets, statistics, or replication policy**. It is a
+social-science pack relabeled — JAAR articles are interpretive, and it has
+**no replication requirement** (sharing any data is encouraged where ethically feasible). It is a
 **JAAR-specific** stack for the academic study of religion: an argument of **broad and fundamental
 interest to the study of religion**, careful handling of **primary texts and traditions**,
 **method-conscious and reflexive** (non-confessional) scholarship, and JAAR's distinctive **in-text
@@ -40,11 +41,11 @@ JAAR's constraints differ from a specialist religion journal and from any social
 | Selectivity           | **~90% rejection** (~8 articles/issue, ~32/year)                               | Field-level significance is non-negotiable                       |
 | Length                | **~8,000–12,000 words** including references and footnotes                      | Notes count; reserve them for substance                          |
 | Abstract              | **≤ 150 words**                                                               | Concise statement of problem, argument, contribution             |
-| Citations             | **In-text author-date** (NOT footnote citations); CMOS as fallback             | Footnotes are for substantive remarks only                       |
+| Citations             | **In-text author-date**, `(Wolf 1996, 33)` (NOT footnote citations); CMOS 18th ed. | Footnotes are for substantive remarks only                       |
 | Book reviews          | **Commissioned only** (no unsolicited; none from graduate students)            | Not an entry point                                               |
 
-Volatile specifics (editors and term, exact length, CMOS edition, OA APC) change — items not directly
-confirmed are marked **待核实** in [`resources/official-source-map.md`](resources/official-source-map.md).
+Author-guideline facts were re-verified on 2026-12-27. Volatile specifics (editors, OA APC) change — items
+not directly confirmed are marked **需复核** in [`resources/official-source-map.md`](resources/official-source-map.md).
 **Verify on the official journal page.**
 
 ---
@@ -121,7 +122,7 @@ gate is always the **reframing test**: state what your article teaches the study
 | `jaar-theory-and-method`       | Method-conscious, reflexive, non-confessional framing; responsible comparison |
 | `jaar-structure-and-exposition`| Architecture of a humanities essay within the word budget                     |
 | `jaar-writing-style`           | Clear, analytic prose; gender-neutral, serial comma, italicized foreign terms |
-| `jaar-citation-and-style`      | **In-text author-date** citations; CMOS fallback; year-keyed reference list   |
+| `jaar-citation-and-style`      | **In-text author-date** citations; CMOS 18th ed.; year-keyed reference list   |
 | `jaar-review-process`          | Editor pre-screen, double-blind review, ~90% rejection, timeline              |
 | `jaar-submission`              | ScholarOne preflight (anonymized doc + title page, framing, abstract)         |
 | `jaar-revision-and-response`   | Response to readers' reports across traditions/methods                        |
@@ -129,7 +130,7 @@ gate is always the **reframing test**: state what your article teaches the study
 ### Resources
 
 - [`resources/external_tools.md`](resources/external_tools.md) — primary-source databases (ATLA / TLG / CBETA / Sefaria…), languages/transliteration, theory-and-method references, and reference managers
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official AAR / OUP URLs behind every fact, with 待核实 markers
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official AAR / OUP URLs behind every fact, with 需复核 markers
 
 ---
 
@@ -137,7 +138,7 @@ gate is always the **reframing test**: state what your article teaches the study
 
 - It does not write a submittable article for you
 - It does not simulate any specific editor's or reader's taste
-- It does not assert volatile metadata (current editors and term, exact length, CMOS edition, OA APC) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, OA APC) — verify on the official page; unverified items are marked 需复核
 - It does not decide whether your work is of broad and fundamental interest to the study of religion — that is the scholar's call
 
 ---

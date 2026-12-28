@@ -38,24 +38,26 @@ Mind's constraints differ from an empirical journal or a generic writing guide:
 | Sole criterion        | **Quality** — no area, style, or school excluded                              | Topic fashion does not help; the argument must be excellent      |
 | Publisher / owner      | **Oxford University Press** / **Mind Association**                            | Submitted via **ScholarOne**, not Editorial Manager / OUP-other  |
 | Review model          | **Triple-anonymous**                                                          | Editors *and* referees are blind; prepare for anonymous review   |
-| Preparation gate      | Papers **not prepared for anonymous refereeing will not be read**             | Strip self-identifying references and acknowledgements           |
-| Length                | Articles **~8,000 words total**; abstract **50–200 words** (published)        | One clean thesis beats three half-defended ones                  |
-| Submission limit      | **One article per corresponding author per 12 months**                        | Choose your strongest paper                                      |
-| Review-copy format    | **Line numbering required**; Word or PDF + high-res images                    | Add line numbers (LaTeX `lineno` / Word) before upload           |
-| Style                 | **MIND house style** (MIND Stylesheet), applied at acceptance                 | A generic Chicago/APA export is not the house style              |
+| Preparation gate      | Editorial office **checks anonymization and line numbers** before assigning an editor | Third-person self-citation; no acknowledgements or funding |
+| Length                | **No formal limit** (8,000-word cap dropped), but length must be **proportionate**; abstract **50–200 words** | One clean thesis beats three half-defended ones |
+| Submission limit      | **One article per corresponding author per 12 months**; uninvited resubmissions not read | Choose your strongest paper                           |
+| Review-copy format    | **Continuous line numbering required**; PDF or Word, ideally one file         | Add line numbers (LaTeX `lineno` / Word) before upload           |
+| Style                 | **MIND house style** at acceptance; any consistent format at submission        | A generic Chicago/APA export is not the house style              |
 | Fee                   | **No submission fee** stated; optional OA charge after acceptance             | Do not budget a submission fee                                   |
 
 Volatile specifics (editors and term, exact caps, OA charges, house-style details, accepted content
-types) change — items not directly confirmed are marked **待核实** in
+types) change — items not directly confirmed are listed under "Not verified / live-check items" in
 [`resources/official-source-map.md`](resources/official-source-map.md). **Verify on the official
 journal page.**
 
 ### Content types Mind publishes
 
-- **Articles** — original, free-standing arguments, **~8,000 words**; the main format.
-- **Discussions** — short, sharply targeted responses to a specific published paper.
-- **Book reviews** — evaluative summaries of recent books in the discipline.
-- **Critical notices** — longer engagements with a book that develop the author's **own** ideas.
+- **Articles** — original, free-standing arguments; no formal limit, ~8,000 words as the benchmark; the
+  main format.
+- **Discussions** — short discussions of work previously published **in Mind**; about 4,000 words at most.
+- **Book reviews** — evaluative summaries of recent books; **commissioned only**, ≤ 4,000 words.
+- **Critical notices** — longer engagements with a book that develop the author's **own** ideas;
+  **commissioned only**, ≤ 6,000 words.
 
 ---
 
@@ -130,17 +132,17 @@ answering the strongest objection is much of the contribution, so expect to revi
 | `mind-thesis-and-argument`             | State the thesis; build a valid, sound argument (premises → conclusion)        |
 | `mind-objections-and-replies`          | Anticipate the strongest objection; rebut, concede-and-limit, or bite it      |
 | `mind-conceptual-analysis-and-method`  | Precise concepts, distinctions, thought experiments, parsimony, method         |
-| `mind-structure-and-exposition`        | Architect the paper so the argument unfolds clearly within ~8,000 words        |
+| `mind-structure-and-exposition`        | Architect the paper so the argument unfolds clearly at a proportionate length  |
 | `mind-writing-style`                   | Clear prose for a broad readership; gloss technical material informally        |
-| `mind-citation-and-style`              | MIND house style / Stylesheet; line numbering; anonymized references           |
+| `mind-citation-and-style`              | MIND house style; line numbering; anonymized references                        |
 | `mind-review-process`                  | Triple-anonymous review, quality-only criterion, expert referees, expectations |
-| `mind-submission`                      | ScholarOne preflight (anonymization, word/abstract caps, line numbers, rules)  |
+| `mind-submission`                      | ScholarOne preflight (anonymization, length, abstract, line numbers, rules)    |
 | `mind-revision-and-response`           | Answer expert referee objections without diluting the thesis                   |
 
 ### Resources
 
-- [`resources/external_tools.md`](resources/external_tools.md) — philosophy reference works (SEP / IEP / PhilPapers / JSTOR), logic and argument-mapping tools, LaTeX `lineno`, the MIND Stylesheet
-- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / Mind URLs behind every fact, with 待核实 markers on unverified items
+- [`resources/external_tools.md`](resources/external_tools.md) — philosophy reference works (SEP / IEP / PhilPapers / JSTOR), logic and argument-mapping tools, LaTeX `lineno`, the MIND house style
+- [`resources/official-source-map.md`](resources/official-source-map.md) — official OUP / Mind URLs behind every fact, with unverified items listed separately
 
 ---
 
@@ -149,7 +151,7 @@ answering the strongest objection is much of the contribution, so expect to revi
 - It does not write a submittable article — let alone the philosophy — for you
 - It does not simulate any specific editor's or referee's taste
 - It does not treat philosophy as empirical: there is **no data, no statistics, no archives** here
-- It does not assert volatile metadata (current editors and term, exact caps, OA charges, house-style details) — verify on the official page; unverified items are marked 待核实
+- It does not assert volatile metadata (current editors and term, exact caps, OA charges, house-style details) — verify on the official page; unverified items are listed in the source map
 - It does not decide whether your thesis is significant or your argument sound — that is the philosopher's work
 
 ---

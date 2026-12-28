@@ -68,8 +68,8 @@ licenses and current access terms before use, and verify any JMF-specific policy
 - Preregistration / pre-analysis plans: **OSF Registries**, AsPredicted (share an anonymized link for
   double-blind review); register confirmatory vs. exploratory analyses
 - Power for multilevel/dyadic/longitudinal designs: simulation-based power (`simr` in R), APIM power
-- Replication / data-sharing package destined for an approved repository (e.g., **OSF**, **ICPSR**,
-  Harvard Dataverse), with a data availability statement (see `jmf-transparency-and-data-policy`)
+- Replication / data-sharing package destined for a public repository (e.g., **ICPSR**,
+  Harvard Dataverse, Zenodo), with a data availability statement (see `jmf-transparency-and-data-policy`)
 - Many family datasets carry **restricted-use** agreements (PSID, Add Health, Fragile Families): plan
   for access instructions and synthetic/derived data rather than redistributing restricted files
 
@@ -85,7 +85,7 @@ licenses and current access terms before use, and verify any JMF-specific policy
 - Typesetting: Word (JMF requests a Microsoft Word document, 12-pt font) or LaTeX→Word; prepare an
   **anonymized** manuscript (no names, affiliations, contact info, acknowledgements) for double-blind
   review; write a **structured abstract** (~200–225 words; Objective / Background / Method / Results /
-  Conclusion / Implications)
+  Conclusion, plus optional Implications)
 - Use **bias-free language** per APA guidelines
 
 ## 6. Process & portal
@@ -95,8 +95,10 @@ licenses and current access terms before use, and verify any JMF-specific policy
 | Owner / publisher | **NCFR** (National Council on Family Relations) / **Wiley** |
 | Review model | **Double-blind anonymous** — anonymize the manuscript |
 | Article formats | Original research (quantitative / qualitative / multi-method); **brief reports** (≤ 25 pp.) for focused contributions, replications, innovative designs, important null findings |
-| Length | Article manuscript **≤ 35 pages** (incl. abstract, text, tables, figures); **Brief Report ≤ 25 pages** |
+| Length | Article manuscript **≤ 35 pages** (incl. abstract, text, tables, figures; reference list not counted); **Brief Report ≤ 25 pages**; online appendix ≤ 10 pages |
 | Style | **Modified APA**; structured abstract ~200–225 words; bias-free language |
+| AI use | Any use to develop the manuscript must be described in the **Methods** section (Wiley's JMF author page) |
+| ORCID / preprints | ORCID **required** and preprints **accepted**, per Wiley's JMF listing |
 | Data policy | Replication-level detail; Wiley Data Availability Statement; document shared/restricted data access path |
 
 ## 7. Cautions
