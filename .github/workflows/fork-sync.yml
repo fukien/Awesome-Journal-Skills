@@ -5,8 +5,7 @@ on:
     - cron: '0 0 * * *'
   workflow_dispatch:
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   sync:
@@ -14,7 +13,7 @@ jobs:
     steps:
       - name: Sync upstream
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ secrets.FORK_SYNC_TOKEN }}
         run: |
           gh api -X POST "repos/$GITHUB_REPOSITORY/merge-upstream" \
             -f branch=main
