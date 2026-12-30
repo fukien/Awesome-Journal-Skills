@@ -33,7 +33,10 @@ import json
 import re
 
 from venue_lib import (
+    BREADTH_DISCIPLINE,
+    BREADTH_LANE,
     DISPLAY_NAMES,
+    VENUE_IDS,
     BUNDLES,
     CHINA,
     CONFERENCE_ALIASES,
@@ -50,6 +53,8 @@ from venue_lib import (
     h1_display_name,
     identity_keys,
     index_digest,
+    pack_dirs,
+    pack_path,
     is_depth_pack,
     normalize_identity,
     only_acronym_in_common,
@@ -128,8 +133,7 @@ def collect() -> list[dict]:
     by_owner: dict[str, dict] = {}
 
     # --- depth packs --------------------------------------------------------
-    for plugin in sorted(ROOT.glob("*/.claude-plugin/plugin.json")):
-        pack = plugin.parent.parent
+    for pack in pack_dirs():
         if not is_depth_pack(pack):
             continue
         name = pack.name
@@ -138,7 +142,8 @@ def collect() -> list[dict]:
         lane = THEORY.get(name) or (
             "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical"
         )
-        source_map = f"{name}/resources/official-source-map.md"
+        folder = pack.relative_to(ROOT).as_posix()
+        source_map = f"{folder}/resources/official-source-map.md"
         scope = depth_scope_text(pack)
         vid = slugify(name.replace("-Skills", ""))
         snippet = depth_title_snippet(pack, display)
@@ -160,7 +165,7 @@ def collect() -> list[dict]:
             "tier": TIER.get(name, "field"),
             "ranking_labels": ";".join(ranking_labels(scope)),
             "scope_keywords": "",
-            "pack_dir": name,
+            "pack_dir": folder,
             "profile_path": "",
             "source_map": source_map if (ROOT / source_map).exists() else "",
             "_scope": scope,
@@ -170,11 +175,11 @@ def collect() -> list[dict]:
     # --- breadth-bundle venue profiles -------------------------------------
     dropped = 0
     for bundle_name, meta in sorted(BUNDLES.items()):
-        bundle = ROOT / bundle_name
+        bundle = pack_path(bundle_name)
         if not bundle.is_dir():
             continue
         for skill in sorted((bundle / "skills").glob("*/SKILL.md")):
-            slug = skill.parent.name
+            slug = VENUE_IDS.get(skill.parent.name, skill.parent.name)
             # the bundle's own router skill is not a venue
             if slug.endswith("-journal-workflow") or slug.endswith("-workflow"):
                 continue
@@ -205,15 +210,16 @@ def collect() -> list[dict]:
                 if len(same) == 1:          # only a certain match hands its names over
                     by_owner[same[0]]["_aliases"] += [display, *aliases]
                 continue
-            disc = discipline_of(
+            venue_id = f"{slug}-cn" if any(r["venue_id"] == slug for r in records) else slug
+            disc = BREADTH_DISCIPLINE.get(venue_id) or discipline_of(
                 "-".join(w.capitalize() for w in slug.split("-")), meta["discipline"]
             )
-            lane = "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical"
+            lane = BREADTH_LANE.get(venue_id) or (
+                "interpretive/theory" if disc in NON_EMPIRICAL_DISCIPLINES else "empirical")
             scope = breadth_scope_text(skill)
             owner = f"{bundle_name}/{slug}"
             for key in keys:
                 seen.setdefault(key, (owner, long_names))
-            venue_id = f"{slug}-cn" if any(r["venue_id"] == slug for r in records) else slug
             records.append({
                 "venue_id": venue_id,
                 "display_name": display,
@@ -227,8 +233,8 @@ def collect() -> list[dict]:
                 "tier": TIER.get(slug, "field"),
                 "ranking_labels": ";".join(ranking_labels(scope)),
                 "scope_keywords": "",
-                "pack_dir": bundle_name,
-                "profile_path": f"{bundle_name}/skills/{slug}/SKILL.md",
+                "pack_dir": bundle.relative_to(ROOT).as_posix(),
+                "profile_path": skill.relative_to(ROOT).as_posix(),
                 "source_map": "",
                 "_scope": scope,
             })

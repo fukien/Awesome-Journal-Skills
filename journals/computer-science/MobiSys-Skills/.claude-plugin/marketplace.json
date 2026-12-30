@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "mobisys-skills",
+  "version": "1.5.1",
+  "description": "Depth pack for ACM MobiSys mobile-systems planning, single-blind HotCRP submission, the two-round rebuttal and shepherded conditional acceptance, ACM artifact badges, on-device reproducibility, and ACM Digital Library camera-ready work.",
+  "owner": {
+    "name": "Bryce Wang",
+    "email": "brycew6m@stanford.edu"
+  },
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "mobisys-skills",
+      "version": "1.5.1",
+      "source": "./",
+      "description": "Twelve MobiSys-specific skills for mobile systems, applications, and services submission strategy, grounded in the official MobiSys 2027 (Ho Chi Minh City, single-blind) CFP, organizing-committee and mobisys27.hotcrp.com deadline pages, the latest artifact-evaluation call, ACM Digital Library, and dblp.",
+      "author": {
+        "name": "Bryce Wang",
+        "email": "brycew6m@stanford.edu"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/brycewang-stanford/awesome-journal-skills",
+      "repository": "https://github.com/brycewang-stanford/awesome-journal-skills",
+      "keywords": [
+        "mobisys",
+        "hotcrp",
+        "author-rebuttal",
+        "camera-ready",
+        "reproducibility",
+        "academic-writing"
+      ],
+      "category": "academic",
+      "skills": [
+        "./skills/mobisys-submission",
+        "./skills/mobisys-author-response",
+        "./skills/mobisys-camera-ready",
+        "./skills/mobisys-artifact-evaluation",
+        "./skills/mobisys-reproducibility",
+        "./skills/mobisys-supplementary",
+        "./skills/mobisys-review-process",
+        "./skills/mobisys-writing-style",
+        "./skills/mobisys-related-work",
+        "./skills/mobisys-experiments",
+        "./skills/mobisys-workflow",
+        "./skills/mobisys-topic-selection"
+      ]
+    }
+  ]
+}

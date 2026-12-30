@@ -1,0 +1,22 @@
+# ICLR ML Reproducibility Code Adapter
+
+This directory points ICLR authors to the repo-level ML conference methods kit.
+It is not the economics Stata/DiD/IV/RDD code library; it is a lightweight
+artifact/reproducibility scaffold for AI/ML conference papers.
+
+## Shared Kit
+
+- [`../shared/ml-conference-methods/README.md`](../shared/ml-conference-methods/README.md)
+- [`../shared/ml-conference-methods/experiment-matrix.md`](../shared/ml-conference-methods/experiment-matrix.md)
+- [`../shared/ml-conference-methods/reproducibility-artifact-checklist.md`](../shared/ml-conference-methods/reproducibility-artifact-checklist.md)
+- [`../shared/ml-conference-methods/code/check_repro_package.py`](../shared/ml-conference-methods/code/check_repro_package.py)
+
+## Typical Use
+
+```bash
+python3 ../shared/ml-conference-methods/code/check_repro_package.py /path/to/anonymous-repro-package
+```
+
+Use the script as a smoke check only. Venue-specific policy still comes from
+`../official-source-map.md`, the current official CFP, and the ICLR skills for
+experiments, reproducibility, supplementary material, and submission.

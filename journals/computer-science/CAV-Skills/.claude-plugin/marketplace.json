@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cav-skills",
+  "version": "1.5.1",
+  "description": "Depth pack for CAV (Computer Aided Verification): the three CAV 2027 LNCS submission categories, two-stage reviewing with rebuttal, partial double-anonymity, AEC artifact badges (mandatory for tool papers), verification-tool reproducibility, and the LNCS camera-ready.",
+  "owner": {
+    "name": "Bryce Wang",
+    "email": "brycew6m@stanford.edu"
+  },
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "cav-skills",
+      "version": "1.5.1",
+      "source": "./",
+      "description": "Twelve CAV-specific skills for the International Conference on Computer Aided Verification and its Springer LNCS proceedings, grounded in the CAV 2027 (Amsterdam) call, the LNCS proceedings, i-cav.org, and dblp.",
+      "author": {
+        "name": "Bryce Wang",
+        "email": "brycew6m@stanford.edu"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/brycewang-stanford/awesome-journal-skills",
+      "repository": "https://github.com/brycewang-stanford/awesome-journal-skills",
+      "keywords": [
+        "cav",
+        "computer-aided-verification",
+        "formal-methods",
+        "lncs",
+        "artifact-evaluation",
+        "tool-paper"
+      ],
+      "category": "academic",
+      "skills": [
+        "./skills/cav-submission",
+        "./skills/cav-author-response",
+        "./skills/cav-camera-ready",
+        "./skills/cav-artifact-evaluation",
+        "./skills/cav-reproducibility",
+        "./skills/cav-supplementary",
+        "./skills/cav-review-process",
+        "./skills/cav-writing-style",
+        "./skills/cav-related-work",
+        "./skills/cav-experiments",
+        "./skills/cav-workflow",
+        "./skills/cav-topic-selection"
+      ]
+    }
+  ]
+}

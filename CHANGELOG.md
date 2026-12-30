@@ -9,6 +9,110 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [1.5.1] — 2026-12-29
+
+### Added
+
+- **27 more venues have a subject vocabulary**, 730 of 740 in all: 23 conferences such as CHES, PETS,
+  ECIR, ECML PKDD, TEI, RO-MAN and SIGDIAL, and *Chem*, *Laser & Photonics Reviews*, *PMLA* and *Philosophy &
+  Public Affairs*. Before, a title alone could hardly reach them. Results on the test papers are level
+  (top 10 for 72.0% with title and abstract).
+
+## [1.5.0] — 2026-12-29
+
+### Added
+
+- **The matcher knows what 125 Chinese journals publish.** Their subject vocabularies come from 47,455
+  article titles read from the journals' issue lists, or from a public literature platform where a site
+  could not be read (`tools/site_topics.py`). On 625 held-out Chinese titles the true journal is in the
+  top 10 for 55.2%; on the packs' prose alone it is 27.5%. English results moved by less than 1.5 points
+  (`eval/RESULTS.md`).
+- **近年选题 in 125 Chinese journal guides**: four to six subjects each journal has printed lately, counted
+  from titles, with examples, the source page, the years covered and the years missing.
+- **Submission requirements on the website.** The page of each of the 293 venues with a full pack now
+  shows its fees, length limits, review mode, AI and preprint policy, required statements, template and
+  portal, with the official source and the date it was checked. Items the venue does not state are
+  listed as such. The free text is in Chinese on the Chinese pages (`tools/site_rules.zh.json`).
+- **Three comparison pages**: fees; length, abstract and keywords; peer review, AI and preprints.
+
+### Changed
+
+- **The pre-submission check reads Chinese manuscripts.** Of 134 errors planted in Chinese LaTeX, Markdown
+  and Word files it finds 132 (90 before); on 20 more papers written to break the change, 51 of 56 (30
+  before), with 3 findings outside the list of planted errors instead of 55. It now reads numbers next to
+  Chinese characters, author-year and full-width citations, 作者简介 and 基金 lines, captions and headings
+  without spaces, and says so when the text layer of a PDF is damaged. Results on the English benchmark
+  are the same (45 of 47).
+- **37 packs have a Chinese README written in Chinese.** The old ones were a template half in English.
+- **33 economics and management packs have their own README, worked example and tool list.** The old ones
+  were one template with the journal's name filled in. The new worked examples are invented papers, marked
+  as such, whose arithmetic and design were refereed by a second reader.
+- **37 one-page conference guides have shorter skill names**, such as `ieee-icassp` for
+  `ieee-international-conference-on-acoustics-speech-and-signal-processing`. Agents such as Codex drop
+  a skill whose name is over 64 characters. Website addresses are unchanged.
+- The website finds venues by more of the names people type: a year (`AAAI-26`) or 期刊 after the name, spaces
+  between Chinese characters, `T-PAMI`, 柳叶刀, English names of Chinese journals. It says so when a
+  filter hides the result or the search data does not load.
+- Venue pages show the full name behind an acronym, the Chinese introduction on Chinese pages where the
+  pack has one, and short labels for the skills; instructions meant for the agent are left out. Text in
+  the other language is marked.
+
+### Fixed
+
+- **103 statements about what Chinese journals print** that their own titles contradict, such as
+  a listed subject that no recent title touches. The evidence is in the titles counted above.
+- 236 venues of the bundles have the discipline they belong to: the *American Economic Review* was
+  `social-science`, *Nature Communications* `communication`.
+- About 250 statements such as "the single most common reason for rejection" that no source supports now
+  say "a common reason". Statements with official figures behind them, such as CHI's, are unchanged.
+- Preregistration advice names OSF Registries, which stay open; OSF projects take no new entries.
+- Install commands that name a folder (`marketplace add ./…`, `--plugin-dir ./…`) and commands that run
+  `check_repro_package.py` use the paths of the `journals/` layout and of an installed pack.
+- Links from one pack to another work after an install: they point to GitHub.
+- "Often considered together" and the resubmission ladder no longer take an acronym with another
+  meaning for a journal (JEL codes, ASR as speech recognition). ICML and CHI, which had dropped out,
+  are back.
+- Three names: *Governance*, *Language*, and *IEEE Symposium on Security and Privacy*.
+
+## [1.4.0] — 2026-12-28
+
+### Added
+
+- **A searchable website**, built by `tools/gen_site.py`: type a journal name, acronym or Chinese name and
+  get its install command. Each of the 740 venues has its own page in Chinese and in English.
+
+### Changed
+
+- **Packs moved to `journals/<discipline>/<Pack>/`.** The repository root had 513 folders, so the
+  README started 24 screens down the page; it now has 9. Install commands and plugin names are
+  unchanged. Links to a pack's old folder on GitHub no longer work: open the discipline page or
+  `CATALOG.md` instead.
+- **The 201 navigation folders at the root are gone.** Their publisher, ISSN, founding year and website
+  are now on the discipline pages, from `shared-resources/journal-selection/journal-facts.json`.
+  97 of the folders led to a one-page guide without mentioning that the journal has a full pack.
+- **README rewritten**, from 2,300 lines to under 200 in each language. The discipline table, the eleven
+  discipline pages and `CATALOG.md` are generated from the venue index, so they cannot disagree.
+- **New banner and a StatsPAI brand strip** at the top of both READMEs.
+- **Both READMEs now show how to run the analysis with StatsPAI**: a runnable example, a
+  table from common referee questions to the functions that answer them, and the plugin
+  install lines. The header, footer and banners read Stanford REAP × StatsPAI. CoPaper.AI
+  is one line at the foot of the page.
+- The QJE, 管理世界 and 经济研究 pack READMEs have a short section on running the
+  estimates with StatsPAI. No skill changed, and the venue index skips the section, so
+  journal matching is unaffected.
+- Corrected two outdated statements about StatsPAI: it has 2,000+ functions, not 900+, and
+  its JOSS paper is published, not in submission.
+- `audit_repo.py` accepts links to the seven other public StatsPAI repositories the
+  READMEs now point to, and checks the two StatsPAI logo files.
+- **Posters** in `assets/social/` show the current counts and the StatsPAI logo.
+
+### Fixed
+
+- 《管理世界》 shows its cover again, and NeurIPS is no longer listed as "NeurIPS (NIPS)".
+- `audit_repo.py` no longer reports folders that git ignores as misplaced.
+
+## [1.3.0] — 2026-12-28
+
 ### Added
 
 - **Every paper in the 293 exemplar libraries checked** for existence, authors, venue,
@@ -97,6 +201,14 @@ project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Fixed
 
+- **Four reported defects in `preflight.py`.** `--online` asks doi.org about a DOI that Crossref does
+  not hold, so arXiv, Zenodo and ICPSR DOIs are no longer called unresolvable; it reads a
+  `\bibitem` that spans several lines as one entry; `--compare` without `--venue` uses the venue
+  of the previous report, and warns when the two runs used different rules; the portal
+  checklist prints the note of each rule.
+- **Fourteen depth packs were missing from both READMEs**, among them *Harvard Law Review*,
+  *Psychological Review* and *Annual Review of Sociology*. The roadmap lists now name all 52
+  humanities and social-science packs and all 31 Chinese ones.
 - **The Stata, Python and R templates run.** They had never been executed end to end. Run on
   simulated data with a known effect, most Stata files stopped with an error, and several
   gave a biased or mislabelled result: treatment cohorts dated after rows were dropped,

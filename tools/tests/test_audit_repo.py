@@ -1,6 +1,6 @@
 """Unit tests for the two `audit_repo` checks that guard the front page.
 
-Both exist because the front page is maintained by hand and nothing was watching it.
+Both exist because nothing was watching the front page.
 
 **Hero assets.** The two READMEs open with a banner. In August 2026 `assets/banner-en.png` was
 overwritten by a screenshot of a bot-check interstitial — captured at exactly the
@@ -10,9 +10,8 @@ signal was the file size, because a mostly-white error page compresses to a tent
 what the artwork does.
 
 **README parity.** `README.en.md` exists so a reader without Chinese sees the same
-catalogue — the same 1,017 pack entries, the same cover wall. The two files are 2,250
-hand-maintained lines each, and a card added to one and not the other is invisible in
-review. They are in parity today; the check is what keeps them there.
+catalogue. The text of both files is written by hand, and a link added to one and not the
+other is invisible in review.
 
 These tests build PNGs and READMEs from scratch rather than reading the committed ones,
 so a test failure means the *rule* changed.
@@ -187,6 +186,45 @@ class TestOwnRepoUrls(unittest.TestCase):
         self.assertEqual(errors, [])
 
 
+class TestStaleReferences(unittest.TestCase):
+    """The move to journals/ broke 239 install commands that no link check read."""
+
+    PACK = "journals/economics-business/Quarterly-Journal-of-Economics-Skills"
+
+    def problems(self, text: str) -> list[int]:
+        return [lineno for lineno, _ in audit_repo.stale_references(text)]
+
+    def test_a_folder_in_an_install_command_must_exist(self):
+        for command in ("/plugin marketplace add ./", "claude --plugin-dir ./"):
+            self.assertEqual(self.problems(f"```\n{command}{self.PACK}\n```"), [])
+            self.assertEqual(self.problems(f"```\n{command}Quarterly-Journal-of-Economics-Skills\n```"), [2])
+
+    def test_a_page_of_this_repository_must_exist(self):
+        url = "https://github.com/brycewang-stanford/Awesome-Journal-Skills/tree/main/"
+        self.assertEqual(self.problems(f"[a]({url}{self.PACK}), <{url}README.md#x>."), [])
+        self.assertEqual(self.problems(f"[a]({url}Quarterly-Journal-of-Economics-Skills)"), [1])
+
+    def test_an_in_page_link_must_meet_a_heading(self):
+        text = "[a](#omitted-do-not-attribute-to-jbf) [b](#二-要求) [c](#gone) [d](#here)\n" \
+               "## Omitted (do not attribute to _JBF_)\n## 二. 要求\n<a id=\"here\"></a>\n```\n# gone\n```\n"
+        self.assertEqual([p for _, p in audit_repo.stale_references(text)], ["no heading for the link #gone"])
+
+    def test_a_repeated_heading_gets_a_number(self):
+        self.assertEqual(audit_repo.heading_anchors("## A b\n## A b\n"), {"a-b", "a-b-1"})
+
+    def test_a_skill_name_over_64_characters_fails(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("a" * 64, "b" * 65):
+                skill = Path(tmp) / "Pack/skills" / name / "SKILL.md"
+                skill.parent.mkdir(parents=True)
+                skill.write_text(f"---\nname: {name}\ndescription: x\n---\n", encoding="utf-8")
+            errors: list[str] = []
+            with mock.patch.object(audit_repo, "ROOT", Path(tmp)):
+                audit_repo.check_skill_frontmatter(errors)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("65 characters", errors[0])
+
+
 class TestReadmeParity(unittest.TestCase):
     """The English README must present the same catalogue as the Chinese one."""
 
@@ -213,6 +251,10 @@ class TestReadmeParity(unittest.TestCase):
     def test_the_language_specific_banner_is_not_a_difference(self):
         # The one asset that is *supposed* to differ.
         self.assertNotIn("banner", " ".join(self.run_check(self.ZH, self.EN)))
+
+    def test_each_readme_may_link_the_website_in_its_own_language(self):
+        site = audit_repo.WEBSITE
+        self.assertEqual(self.run_check(f"{self.ZH}[a]({site})\n", f"{self.EN}[b]({site}en/)\n"), [])
 
     def test_a_pack_card_added_to_only_one_readme_fails(self):
         zh = self.ZH + '<a href="Management-Science-Skills/">new</a>\n'

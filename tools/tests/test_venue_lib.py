@@ -20,6 +20,29 @@ import venue_lib as v
 import gen_venue_index as g  # noqa: E402
 
 
+class TestToolNotesAreNotScope(unittest.TestCase):
+    def test_statspai_block_is_cut_and_the_rest_is_kept(self):
+        text = ("## Quick Start\n\n<!-- BEGIN statspai-run (note) -->\n### Run\nstatspai\n"
+                "<!-- END statspai-run -->\n\n---\n\n## Workflow\n")
+        self.assertEqual(v.TOOL_NOTES_RE.sub("", text),
+                         "## Quick Start\n\n---\n\n## Workflow\n")
+
+    def test_no_pack_scope_mentions_the_block(self):
+        marked = [p for p in v.pack_dirs()
+                  if "BEGIN statspai-run" in v.read(p / "README.md")]
+        self.assertTrue(marked)
+        for pack in marked:
+            with self.subTest(pack=pack.name):
+                self.assertNotIn("statspai-plugin", v.depth_scope_text(pack))
+
+
+class TestRecentSubjectsAreNotScope(unittest.TestCase):
+    def test_the_section_is_cut_and_its_neighbours_are_kept(self):
+        for heading in ("近年选题（按标题统计）", "Recent subjects, counted from titles"):
+            text = f"---\na: 1\n---\n## 选题偏好\n甲\n\n## {heading}\n\n- **乙**\n\n## 方法与证据\n丙\n"
+            self.assertEqual(v.scope_body(text), "## 选题偏好\n甲\n\n## 方法与证据\n丙\n")
+
+
 class TestTokenize(unittest.TestCase):
     def test_drops_stopwords_and_short_words(self):
         self.assertEqual(v.tokenize("The and of a minimum wage"), ["minimum", "wage"])
@@ -279,7 +302,7 @@ class TestCommittedIndex(unittest.TestCase):
                  for name in (row["display_name"], *row["aliases"].split(";"))}
         lost = []
         for bundle, meta in v.BUNDLES.items():
-            for skill in (v.ROOT / bundle / "skills").glob("*/SKILL.md"):
+            for skill in (v.pack_path(bundle) / "skills").glob("*/SKILL.md"):
                 name = v.h1_display_name(v.read(skill), "")
                 if (name and not skill.parent.name.endswith("-workflow")
                         and (meta["region"], v.name_key(name)) not in names):
@@ -292,7 +315,7 @@ class TestCommittedIndex(unittest.TestCase):
 
     def test_every_chinese_depth_pack_states_its_chinese_name(self):
         missing = [r["venue_id"] for r in self.rows.values()
-                   if r["pack_dir"] in v.CHINA and not re.search("[一-鿿]", r["aliases"])]
+                   if r["pack_dir"].rsplit("/", 1)[-1] in v.CHINA and not re.search("[一-鿿]", r["aliases"])]
         self.assertEqual(missing, [])
 
 
@@ -482,6 +505,17 @@ class TestDisciplineOf(unittest.TestCase):
     def test_management_science_is_an_operations_journal(self):
         self.assertEqual(v.discipline_of("Management-Science-Skills"), "operations")
 
+    def test_stated_labels_name_venues_that_exist_and_reach_the_index(self):
+        with (v.ROOT / "shared-resources/journal-selection/venue-index.tsv").open(encoding="utf-8") as handle:
+            index = {row["venue_id"]: row for row in csv.DictReader(handle, delimiter="\t")}
+        wrong = {venue: label for venue, label in v.BREADTH_DISCIPLINE.items()
+                 if index.get(venue, {}).get("discipline") != label}
+        self.assertEqual(wrong, {})
+        # Each was filed by one word of its name, or by nothing but its bundle.
+        self.assertEqual(index["nature-communications"]["discipline"], "natural-science")
+        self.assertEqual(index["american-economic-review"]["discipline"], "economics")
+        self.assertEqual({v for v, row in index.items() if row["discipline"] == "social-science"}, set())
+
 
 class TestExecutionBridgeScope(unittest.TestCase):
     """Which disciplines the StatsPAI / Stata execution bridge is actually for.
@@ -532,6 +566,28 @@ class TestCssciLabel(unittest.TestCase):
 
     def test_a_source_journal(self):
         self.assertEqual(v.ranking_labels("收录：CSSCI 来源期刊（2025–2026）。不是综述刊。"), ["CSSCI"])
+
+
+class TestStatedNames(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        with (v.ROOT / "shared-resources/journal-selection/venue-index.tsv").open(encoding="utf-8") as handle:
+            cls.rows = {r["venue_id"]: r for r in csv.DictReader(handle, delimiter="\t")}
+
+    def test_a_shortened_skill_name_keeps_the_venue_id(self):
+        # The id is the website address and the key of the gold set and topic-postings.tsv.
+        skills = v.pack_path("Computer-Science-Conference-Skills") / "skills"
+        for skill, venue_id in v.VENUE_IDS.items():
+            with self.subTest(skill=skill):
+                self.assertLessEqual(len(skill), 64)
+                self.assertTrue((skills / skill / "SKILL.md").exists())
+                self.assertIn(venue_id, self.rows)
+                self.assertNotIn(skill, self.rows)
+
+    def test_names_the_folder_gets_wrong(self):
+        names = {r["display_name"] for r in self.rows.values() if r["pack_dir"].split("/")[-1] in v.DISPLAY_NAMES}
+        self.assertEqual(names, set(v.DISPLAY_NAMES.values()))
+        self.assertLessEqual({"Governance", "Language", "IEEE Symposium on Security and Privacy"}, names)
 
 
 if __name__ == "__main__":

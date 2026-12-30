@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "sigcomm-skills",
+  "version": "1.5.1",
+  "description": "Depth pack for ACM SIGCOMM manuscript planning, HotCRP submission, SIGCOMM 2027's no-response review, shepherded PACMNET publication and journal-only option, reproducibility, ACM artifact badges, and final-version preparation.",
+  "owner": {
+    "name": "Bryce Wang",
+    "email": "brycew6m@stanford.edu"
+  },
+  "metadata": {
+    "pluginRoot": "./"
+  },
+  "plugins": [
+    {
+      "name": "sigcomm-skills",
+      "version": "1.5.1",
+      "source": "./",
+      "description": "Twelve SIGCOMM-specific skills for the ACM networking flagship: single-deadline venue strategy, double-blind HotCRP submission (SIGCOMM 2027, February 2, 2027 AoE deadline), no-response collaborative review, PACMNET publication and the journal-only option, measurement-grade evaluation, and ACM artifact badges.",
+      "author": {
+        "name": "Bryce Wang",
+        "email": "brycew6m@stanford.edu"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/brycewang-stanford/awesome-journal-skills",
+      "repository": "https://github.com/brycewang-stanford/awesome-journal-skills",
+      "keywords": [
+        "sigcomm",
+        "hotcrp",
+        "shepherding",
+        "camera-ready",
+        "reproducibility",
+        "networking"
+      ],
+      "category": "academic",
+      "skills": [
+        "./skills/sigcomm-submission",
+        "./skills/sigcomm-author-response",
+        "./skills/sigcomm-camera-ready",
+        "./skills/sigcomm-artifact-evaluation",
+        "./skills/sigcomm-reproducibility",
+        "./skills/sigcomm-supplementary",
+        "./skills/sigcomm-review-process",
+        "./skills/sigcomm-writing-style",
+        "./skills/sigcomm-related-work",
+        "./skills/sigcomm-experiments",
+        "./skills/sigcomm-workflow",
+        "./skills/sigcomm-topic-selection"
+      ]
+    }
+  ]
+}

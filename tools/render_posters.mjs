@@ -38,7 +38,7 @@ const { chromium } = loadPlaywright();
 // --- deck + output paths (overridable via argv) ---
 const htmlPath = process.argv[2]
   ? path.resolve(process.argv[2])
-  : path.join(repoRoot, '社媒文件/6.24 小红书/light-blue-posters.html');
+  : path.join(repoRoot, 'assets/social/xiaohongshu-ajs/light-blue-posters.html');
 const outDir = process.argv[3] ? path.resolve(process.argv[3]) : path.dirname(htmlPath);
 
 // Semantic export names for the AJS Xiaohongshu deck. Falls back to "<id>.png"
@@ -48,7 +48,7 @@ const NAME_MAP = {
   'poster-02': '02-workflow-atlas.png',
   'poster-03': '03-discipline-map.png',
   'poster-04': '04-journal-cover-wall.png',
-  'poster-05': '05-copaper-cta.png',
+  'poster-05': '05-cta.png',
 };
 
 const browser = await chromium.launch();

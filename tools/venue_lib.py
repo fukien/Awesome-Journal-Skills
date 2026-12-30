@@ -76,7 +76,58 @@ CHINA = {
 }
 
 # The folder name is the display name, except where the journal calls itself otherwise.
-DISPLAY_NAMES = {"China-Rural-Economy-Skills": "Chinese Rural Economy"}
+DISPLAY_NAMES = {
+    "China-Rural-Economy-Skills": "Chinese Rural Economy",
+    "Governance-Journal-Skills": "Governance",
+    "IEEE-SP-Skills": "IEEE Symposium on Security and Privacy",
+    "Language-Linguistic-Society-Skills": "Language",
+}
+
+# Agents such as Codex drop a skill whose name is longer than 64 characters, so these guides are
+# named by acronym. The venue keeps the id it had: the website address, the gold set and
+# topic-postings.tsv (whose rows follow the order of the ids) all use it.
+VENUE_IDS = {
+    "acm-chiir":
+        "acm-sigir-conference-on-human-information-interaction-and-retrieval",
+    "acm-hpdc":
+        "acm-international-symposium-on-high-performance-parallel-and-distributed-computing",
+    "acm-ieee-models":
+        "acm-ieee-international-conference-on-model-driven-engineering-languages-and-systems",
+    "acm-mobilehci":
+        "acm-international-conference-on-mobile-human-computer-interaction",
+    "acm-tei":
+        "acm-international-conference-on-tangible-embedded-and-embodied-interaction",
+    "acm-ubicomp":
+        "acm-international-joint-conference-on-pervasive-and-ubiquitous-computing",
+    "acm-wisec":
+        "acm-conference-on-security-and-privacy-in-wireless-and-mobile-networks",
+    "cp-conference":
+        "international-conference-on-principles-and-practice-of-constraint-programming",
+    "cpaior-conference":
+        "integration-of-constraint-programming-artificial-intelligence-and-operations-research",
+    "dars-symposium":
+        "international-symposium-on-distributed-autonomous-robotic-systems",
+    "ecml-pkdd-conference":
+        "european-conference-on-machine-learning-and-principles-and-practice-of-knowledge-discovery",
+    "esem-symposium":
+        "international-symposium-on-empirical-software-engineering-and-measurement",
+    "ieee-case":
+        "ieee-international-conference-on-automation-science-and-engineering",
+    "ieee-ro-man":
+        "ieee-international-conference-on-robot-and-human-interactive-communication",
+    "ieee-saner":
+        "ieee-international-conference-on-software-analysis-evolution-and-reengineering",
+    "kr-conference":
+        "international-conference-on-principles-of-knowledge-representation-and-reasoning",
+    "lrec-coling-conference":
+        "joint-international-conference-on-computational-linguistics-language-resources-and-evaluation",
+    "raid-symposium":
+        "international-symposium-on-research-in-attacks-intrusions-and-defenses",
+    "sat-conference":
+        "international-conference-on-theory-and-applications-of-satisfiability-testing",
+    "sc-conference":
+        "international-conference-for-high-performance-computing-networking-storage-and-analysis",
+}
 
 # Indicative tier for well-known flagships (approximate; not a ranking claim). Keyed by pack
 # directory, or by venue_id where the venue's index row is a profile inside a bundle.
@@ -247,6 +298,16 @@ CONFERENCE_ALIASES: dict[str, tuple[str, ...]] = {
 # states in a form `venue_aliases` does not read. Keyed like TIER.
 STATED_ALIASES: dict[str, tuple[str, ...]] = {
     "NeurIPS-Skills": ("NIPS",),
+    "DAC-Skills": ("Design Automation Conference",),
+    "EuroSys-Skills": ("European Conference on Computer Systems",),
+    "FSE-Skills": ("ESEC/FSE",),
+    "ICALP-Skills": ("International Colloquium on Automata, Languages, and Programming",),
+    "IMC-Skills": ("ACM Internet Measurement Conference", "Internet Measurement Conference"),
+    "MobiCom-Skills": ("International Conference on Mobile Computing and Networking",),
+    "MobiSys-Skills": ("International Conference on Mobile Systems, Applications, and Services",),
+    "SenSys-Skills": (
+        "ACM/IEEE International Conference on Embedded Artificial Intelligence and Sensing Systems",),
+    "SoCC-Skills": ("ACM Symposium on Cloud Computing",),
     "AEJ-Applied-Economics-Skills": ("AEJ: Applied",),
     "AEJ-Economic-Policy-Skills": ("AEJ: Policy",),
     "AEJ-Macroeconomics-Skills": ("AEJ: Macro",),
@@ -254,14 +315,17 @@ STATED_ALIASES: dict[str, tuple[str, ...]] = {
     "AER-Insights-Skills": ("American Economic Review: Insights", "AERI"),
     "Annals-of-the-American-Association-of-Geographers-Skills": ("Annals of the AAG",),
     "British-Journal-of-Political-Science-Skills": ("BJPS",),
-    "Governance-Journal-Skills": ("Governance",),
-    "Language-Linguistic-Society-Skills": ("Language",),
     "MIS-Quarterly-Skills": ("MISQ", "Management Information Systems Quarterly"),
     "Manufacturing-and-Service-Operations-Management-Skills": ("MSOM",),
-    "NEJM-Skills": ("New England Journal of Medicine",),
+    "Lancet-Skills": ("柳叶刀",),
+    "NEJM-Skills": ("New England Journal of Medicine", "新英格兰医学杂志"),
     "Review-of-Accounting-Studies-Skills": ("RAST",),
     "Review-of-Economic-Studies-Skills": ("REStud",),
+    "american-economic-review": ("美国经济评论",),
+    "ieee-transactions-on-pattern-analysis-and-machine-intelligence": ("T-PAMI", "IEEE TPAMI"),
+    "journal-of-shanghai-university-of-sport": ("上海体育学院学报",),       # its former name
     "journal-of-the-acm": ("JACM",),
+    "the-bmj": ("BMJ", "British Medical Journal"),
     "the-astrophysical-journal": ("ApJ",),
     "the-astrophysical-journal-letters": ("ApJL",),
     "ieee-automatic-speech-recognition-and-understanding-workshop": (
@@ -468,6 +532,145 @@ DISC: list[tuple[str, str]] = [
     ("Language-Linguistic-Society", "linguistics"),
     ]
 
+# Breadth profiles whose name says too little or the wrong thing: the name rules above read
+# "Nature Communications" as communication studies and could not place 《科研管理》 at all.
+# Keyed by ``venue_id``. A profile in neither place takes its bundle's discipline.
+_BREADTH_DISCIPLINES: dict[str, str] = {
+    "accounting": """
+        auditing-and-economics-research auditing-research""",
+    "finance": """
+        securities-market-herald""",
+    "economics": """
+        american-economic-review brookings-papers-on-economic-activity
+        china-economic-studies economic-aspects economic-problems economic-review-cn
+        economic-science economist-cn inquiry-into-economic-issues
+        journal-of-zhongnan-university-of-economics-and-law modern-economic-science
+        nankai-economic-studies reform reform-of-economic-system
+        research-on-economics-and-management shanghai-journal-of-economics
+        south-china-journal-of-economics comparative-economic-and-social-systems
+        contemporary-economy-of-japan""",
+    "economics/international": """
+        asia-pacific-economic-review journal-of-international-trade world-economic-papers
+        world-economic-studies international-economic-review-cn""",
+    "economics/macro": """
+        macroeconomics""",
+    "economics/IO": """
+        industrial-economics-research""",
+    "economics/agricultural": """
+        issues-in-agricultural-economy journal-of-agrotechnical-economics""",
+    "economics/public": """
+        tax-research public-finance-research social-security-studies""",
+    "management": """
+        business-management-journal chinese-journal-of-management
+        east-china-economic-management foreign-economics-and-management
+        journal-of-business-economics journal-of-management-cn
+        journal-of-macro-quality-research scientific-decision-making""",
+    "management/OR": """
+        journal-of-industrial-engineering-and-engineering-management
+        systems-engineering-theory-and-practice management-science-cn
+        frontiers-of-engineering-management-science-and-technology""",
+    "innovation/science-policy": """
+        bulletin-of-chinese-academy-of-sciences china-soft-science
+        forum-on-science-and-technology-in-china research-and-development-management
+        science-and-technology-progress-and-policy science-of-science-and-management-of-st
+        science-research-management scientific-management-research soft-science
+        studies-in-science-of-science""",
+    "public-admin": """
+        e-government journal-of-public-management""",
+    "sport-science": """
+        journal-of-physical-education journal-of-xian-physical-education-university""",
+    "cs-ai": """
+        acm-asia-conference-on-computer-and-communications-security
+        ieee-international-conference-on-robot-and-human-interactive-communication
+        financial-cryptography-and-data-security integration-of-constraint-programming-artificial-intelligence-and-operations-research international-semantic-web-conference
+        ieee-transactions-on-pattern-analysis-and-machine-intelligence
+        journal-of-machine-learning-research journal-of-the-acm nature-machine-intelligence
+        siam-journal-on-computing""",
+    "engineering": """
+        ieee-journal-on-selected-areas-in-communications ieee-transactions-on-communications
+        ieee-transactions-on-wireless-communications science-robotics""",
+    "history": """
+        history-and-theory journal-of-social-history past-and-present
+        the-journal-of-modern-history the-journal-of-roman-studies
+        the-william-and-mary-quarterly""",
+    "art-history": """
+        art-history october the-burlington-magazine""",
+    "philosophy": """
+        analysis ethics nous philosophy-and-public-affairs
+        the-journal-of-aesthetics-and-art-criticism the-journal-of-philosophy
+        the-philosophical-review""",
+    "religion": """
+        harvard-theological-review history-of-religions the-journal-of-religion""",
+    "linguistics": """
+        journal-of-linguistics linguistic-inquiry natural-language-and-linguistic-theory""",
+    "humanities/literature": """
+        comparative-literature modern-language-quarterly new-literary-history
+        the-classical-quarterly""",
+    "chemistry": """
+        accounts-of-chemical-research acs-catalysis acs-central-science
+        angewandte-chemie-international-edition chem chemical-reviews
+        chemical-society-reviews coordination-chemistry-reviews jacs-au nature-catalysis
+        nature-chemistry nature-reviews-chemistry nature-synthesis""",
+    "materials-science": """
+        acs-energy-letters acs-nano advanced-energy-materials advanced-functional-materials
+        energy-and-environmental-science joule matter nature-energy nature-materials
+        nature-nanotechnology nature-reviews-materials npj-computational-materials""",
+    "mathematics": """
+        acta-mathematica advances-in-mathematics
+        communications-on-pure-and-applied-mathematics duke-mathematical-journal
+        foundations-of-computational-mathematics geometry-and-topology
+        inventiones-mathematicae journal-of-the-american-mathematical-society siam-review""",
+    "physics": """
+        annual-review-of-astronomy-and-astrophysics astronomy-and-astrophysics
+        astrophysical-journal-letters classical-and-quantum-gravity
+        journal-of-high-energy-physics living-reviews-in-relativity
+        monthly-notices-of-the-royal-astronomical-society nature-astronomy nature-photonics
+        nature-physics nature-reviews-physics new-journal-of-physics physics-reports
+        prx-quantum reports-on-progress-in-physics reviews-of-modern-physics
+        the-astronomical-journal the-astrophysical-journal""",
+    "earth-science": """
+        atmospheric-chemistry-and-physics earths-future geophysical-research-letters
+        journal-of-geophysical-research-atmospheres nature-reviews-earth-and-environment
+        reviews-of-geophysics the-cryosphere bulletin-of-the-american-meteorological-society
+        communications-earth-and-environment earth-system-science-data geology
+        global-biogeochemical-cycles journal-of-climate journal-of-hydrology
+        limnology-and-oceanography water-resources-research""",
+    "environment": """
+        nature-climate-change nature-sustainability nature-water one-earth water-research
+        annual-review-of-environment-and-resources environment-international
+        environmental-health-perspectives environmental-pollution
+        journal-of-cleaner-production resources-conservation-and-recycling""",
+    "environment/ecology": """
+        annual-review-of-ecology-evolution-and-systematics ecology-letters
+        functional-ecology global-ecology-and-biogeography journal-of-ecology
+        molecular-ecology nature-ecology-and-evolution trends-in-ecology-and-evolution""",
+    "agriculture": """
+        agricultural-and-forest-meteorology agriculture-ecosystems-and-environment
+        agronomy-for-sustainable-development food-chemistry forest-ecology-and-management
+        nature-food soil-biology-and-biochemistry trends-in-food-science-and-technology""",
+    "life-sciences": """
+        current-biology elife genome-biology immunity journal-of-experimental-medicine
+        molecular-biology-and-evolution nature-biotechnology nature-genetics
+        nature-immunology nature-methods nature-microbiology nature-neuroscience
+        nature-structural-and-molecular-biology neuron nucleic-acids-research plos-biology
+        science-immunology science-signaling the-embo-journal the-isme-journal
+        trends-in-cognitive-sciences annual-review-of-plant-biology nature-plants
+        new-phytologist the-plant-journal""",
+    "medicine": """
+        annals-of-internal-medicine blood circulation diabetes-care european-heart-journal
+        gastroenterology gut journal-of-clinical-investigation journal-of-clinical-oncology
+        journal-of-the-american-college-of-cardiology molecular-psychiatry nature-medicine
+        nature-reviews-drug-discovery plos-medicine science-translational-medicine the-bmj""",
+    "natural-science": """
+        nature-communications""",
+}
+BREADTH_DISCIPLINE = {venue: label for label, venues in _BREADTH_DISCIPLINES.items()
+                      for venue in venues.split()}
+
+# Theoretical linguistics; *Language* itself takes both kinds of paper.
+BREADTH_LANE = dict.fromkeys(("journal-of-linguistics", "linguistic-inquiry",
+                              "natural-language-and-linguistic-theory"), "interpretive/theory")
+
 # Ranking / indexing labels. Only recorded when the pack's OWN text asserts them —
 # this layer never invents a bibliometric claim.
 RANKING_PATTERNS: list[tuple[str, str]] = [
@@ -565,6 +768,29 @@ def read(path: Path, limit: int | None = None) -> str:
     except OSError:
         return ""
     return text[:limit] if limit else text
+
+
+def pack_dirs(root: Path | None = None) -> list[Path]:
+    """Every installable pack, by name: ``journals/<section>/<Pack>`` plus the root toolkit.
+
+    The order is by pack name, not by path, so generated files do not depend on which
+    discipline folder a pack sits in.
+    """
+    root = root or ROOT
+    plugins = [*root.glob("*/.claude-plugin/plugin.json"),
+               *root.glob("journals/*/*/.claude-plugin/plugin.json")]
+    return sorted((p.parent.parent for p in plugins), key=lambda p: p.name)
+
+
+def pack_path(name: str) -> Path:
+    """Directory of a pack given its folder name; a non-existent path if there is none."""
+    return next((p for p in pack_dirs() if p.name == name), ROOT / "journals" / name)
+
+
+def pack_of(path: Path) -> str:
+    """Folder name of the pack that holds ``path`` (first path component outside packs)."""
+    parts = path.relative_to(ROOT).parts
+    return parts[2] if parts[0] == "journals" and len(parts) > 2 else parts[0]
 
 
 def is_depth_pack(pack: Path) -> bool:
@@ -900,6 +1126,24 @@ SCOPE_CHARS_README = 6000
 SCOPE_CHARS_AIMS = 4000
 SCOPE_CHARS_PROFILE = 12000
 
+# Some pack READMEs carry a section on running the analysis with StatsPAI. It says nothing
+# about the venue, and indexing it reordered the keywords of thirty venues that had not
+# changed, so the marked block is cut out before the README is read for scope.
+TOOL_NOTES_RE = re.compile(
+    r"<!-- BEGIN statspai-run\b.*?<!-- END statspai-run -->\n*", re.S)
+
+
+# The guides of the Chinese journals list what the journal has recently printed, counted from
+# the same titles that ``topic-postings.tsv`` is built from. Read here as well, those titles
+# would speak twice.
+RECENT_SUBJECTS_RE = re.compile(
+    r"^## (?:近年选题（按标题统计）|Recent subjects, counted from titles)\n.*?(?=^## |\Z)",
+    re.M | re.S)
+
+
+def scope_body(skill_md: str) -> str:
+    return RECENT_SUBJECTS_RE.sub("", strip_frontmatter(skill_md))
+
 
 def depth_scope_text(pack: Path) -> str:
     """Scope-describing prose for a depth pack: every skill, the README, and aims/scope.
@@ -914,10 +1158,10 @@ def depth_scope_text(pack: Path) -> str:
         limit = (SCOPE_CHARS_FIT_SKILL
                  if any(h in skill.parent.name for h in SCOPE_SKILL_HINTS)
                  else SCOPE_CHARS_PER_SKILL)
-        parts.append(strip_frontmatter(body)[:limit])
+        parts.append(scope_body(body)[:limit])
     readme = pack / "README.md"
     if readme.exists():
-        parts.append(read(readme, SCOPE_CHARS_README))
+        parts.append(TOOL_NOTES_RE.sub("", read(readme))[:SCOPE_CHARS_README])
     sm = pack / "resources" / "official-source-map.md"
     if sm.exists():
         # Aims/scope section only — never the volatile-facts sections.
@@ -934,7 +1178,7 @@ def depth_scope_text(pack: Path) -> str:
 def breadth_scope_text(skill_path: Path) -> str:
     body = read(skill_path)
     return (frontmatter_description(body) + "\n"
-            + strip_frontmatter(body)[:SCOPE_CHARS_PROFILE])
+            + scope_body(body)[:SCOPE_CHARS_PROFILE])
 
 
 # --- keyword derivation -----------------------------------------------------
@@ -1068,7 +1312,7 @@ def _skill_slugs() -> set[str]:
     took roughly half of every English pack's keyword budget.
     """
     slugs: set[str] = set()
-    for skill in ROOT.glob("*/skills/*/SKILL.md"):
+    for skill in (s for pack in pack_dirs() for s in pack.glob("skills/*/SKILL.md")):
         parts = skill.parent.name.split("-")
         for cut in range(2, len(parts) + 1):
             slugs.add("-".join(parts[:cut]))
